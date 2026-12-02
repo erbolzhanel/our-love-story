@@ -1,78 +1,58 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="kk">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#3b1828">
-  <title>Біздің кішкентай әлем</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#240d18">
+  <title>Ербол ♥ Жанель</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="floating-hearts" aria-hidden="true">
-    <span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span>
-  </div>
-
-  <header class="hero">
-    <nav><span class="logo">♡ БІЗДІҢ ӘЛЕМ</span><a href="#story">Біздің тарих</a></nav>
-    <div class="hero-content">
-      <p class="eyebrow">ЕКЕУІМІЗГЕ АРНАЛҒАН ЖЕКЕ БЕТ</p>
-      <h1>Біздің кішкентай<br><em>әлеміміз</em></h1>
-      <p class="subtitle">Ең әдемі естеліктер — бірге болған сәттер.</p>
-      <a class="button" href="#story">Естеліктерге саяхат ↓</a>
-    </div>
-    <div class="hero-note">♡</div>
-  </header>
-
   <main>
-    <section class="intro section">
-      <p class="eyebrow">ҚУАНЫШТЫ СӘТТЕР</p>
-      <h2>Бұл жерде <em>біздің тарихымыз</em> сақталады</h2>
-      <p class="muted">Әрбір сурет, әрбір сөз және әрбір естелік — өз алдына бір әлем.</p>
+    <section class="hero" id="home">
+      <div class="photo-placeholder" aria-label="Екеуіңнің ортақ суреттеріңе арналған орын">
+        <div class="photo-note">Мұнда екеуіңнің бірге түскен суреттерің орналасады</div>
+      </div>
+      <div class="shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">БІЗДІҢ ӘҢГІМЕ</p>
+        <h1>Ербол <span>♥</span> Жанель</h1>
+        <p class="slogan">Біздің махаббат кез келген қарсылықтан күшті.</p>
+        <a class="button" href="#story">Біздің тарихымыз <span>↓</span></a>
+      </div>
+      <div class="floating-hearts" aria-hidden="true"></div>
     </section>
 
-    <section id="story" class="section story">
-      <div class="section-heading"><p class="eyebrow">01 / ТАРИХЫМЫЗ</p><h2>Бәрі қалай <em>басталды?</em></h2></div>
-      <div class="story-card">
-        <div class="story-date">БІЗ ҮШІН ЕРЕКШЕ КҮН</div>
-        <h3>Алғаш танысқан күніміз</h3>
-        <p>Осы жерге танысқан күндерің мен сол күн туралы қысқаша естелікті жаз.</p>
+    <section class="story section" id="story">
+      <p class="eyebrow">БӘРІ ҚАЛАЙ БАСТАЛДЫ</p>
+      <h2>Біздің тарихымыз</h2>
+      <div class="timeline">
+        <article class="milestone">
+          <div class="date">26.08.2026</div>
+          <h3>Алғаш танысқан күніміз</h3>
+          <p>Екі адамның жолы түйіскен ерекше күн.</p>
+        </article>
+        <article class="milestone">
+          <div class="date">03.10.2026</div>
+          <h3>Біздің бірге болған күніміз</h3>
+          <p>Ортақ тарихымыздың жаңа тарауы басталған күн.</p>
+        </article>
       </div>
-      <div class="story-card">
-        <div class="story-date">ҰМЫТЫЛМАС СӘТ</div>
-        <h3>Алғашқы кездесуіміз</h3>
-        <p>Екеуіңнің есіңде қалған жылы сәтті осында сипатта.</p>
-      </div>
-    </section>
-
-    <section class="section gallery">
-      <div class="section-heading"><p class="eyebrow">02 / ФОТОАЛЬБОМ</p><h2>Біздің <em>естеліктер</em></h2></div>
-      <p class="muted">Төмендегі үлгі суреттердің орнына өз фотоларыңды қой.</p>
-      <div class="photo-grid">
-        <figure><img src="photos/photo1.jpg" alt="Біздің естелік 1"><figcaption>Ең жылы сәттер</figcaption></figure>
-        <figure><img src="photos/photo2.jpg" alt="Біздің естелік 2"><figcaption>Бірге өткізген күн</figcaption></figure>
-        <figure><img src="photos/photo3.jpg" alt="Біздің естелік 3"><figcaption>Бақытты естелік</figcaption></figure>
-      </div>
-    </section>
-
-    <section class="section letter">
-      <p class="eyebrow">03 / ЖҮРЕКТЕН ШЫҚҚАН СӨЗ</p>
-      <div class="letter-card">
-        <div class="big-heart">♡</div>
-        <h2>Саған арналған <em>хат</em></h2>
-        <p>Сен менің өмірімдегі ерекше жансың. Бірге өткізген әр күніміз жүрегімде әдемі естелік болып сақталсын. Алдымызда әлі талай қуанышты сәттер болсын.</p>
-        <p class="signature">Ізгі тілекпен, ♥</p>
+      <div class="counter-card">
+        <span>Бірге жазып келе жатқан тарихымыз</span>
+        <strong id="daysTogether">—</strong>
+        <small>күн</small>
       </div>
     </section>
 
-    <section class="section counter">
-      <p class="eyebrow">04 / БІРГЕ ӨТКЕН УАҚЫТ</p>
-      <h2>Біздің әр күніміз — <em>қымбат</em></h2>
-      <div id="counter" class="counter-number">Күндерімізді есептеу үшін күнді енгіз</div>
-      <p class="muted">Төмендегі файлдағы күнді өздеріңе маңызды күнге ауыстыруға болады.</p>
+    <section class="letter section">
+      <p class="eyebrow">ЖҮРЕКТЕН ШЫҚҚАН СӨЗ</p>
+      <h2>Саған айтарым бар...</h2>
+      <p class="letter-text">Кейбір адамдар өміріңе жай ғана келмейді. Олар күндеріңе мағына, жүрегіңе жылулық сыйлайды. Сен — менің өмірімдегі сондай жансың.</p>
+      <div class="signature">Ізгі сезіммен, Ербол ♥</div>
     </section>
+    <footer>Ербол ♥ Жанель · Біздің кішкентай әлеміміз</footer>
   </main>
-
-  <footer><span>♡</span><p>Бұл кішкентай әлем — екеуіңнің естеліктерің үшін.</p></footer>
   <script src="script.js"></script>
 </body>
 </html>
