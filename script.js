@@ -1,7 +1,13 @@
-const startDate = new Date(2026, 9, 3); // 03.10.2026
-const today = new Date();
-const days = Math.max(0, Math.floor((new Date(today.getFullYear(), today.getMonth(), today.getDate()) - startDate) / 86400000));
-document.getElementById('daysTogether').textContent = days;
+// Күндерді жергілікті уақытпен есептеу
+function daysSince(year, month, day) {
+  const start = new Date(year, month - 1, day);
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  return Math.max(0, Math.floor((today - start) / 86400000));
+}
+
+document.getElementById('daysKnown').textContent = daysSince(2026, 8, 26);
+document.getElementById('daysTogether').textContent = daysSince(2026, 10, 3);
 
 const container = document.querySelector('.floating-hearts');
 function makeHeart(){
