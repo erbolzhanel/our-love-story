@@ -105,3 +105,5 @@ h1 strong{color:#e9c28d}
  .story-start{padding-top:25px}
  .couple-names{font-size:18px;letter-spacing:.08em}
 }
+
+.story-date{font:600 clamp(30px,5vw,42px) 'Cormorant Garamond',serif;letter-spacing:.08em;color:#bd805c;margin:0 0 12px;font-variant-numeric:tabular-nums}
