@@ -1,25 +1,145 @@
 <!DOCTYPE html>
-<html lang="kk"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>Ербол ♥ Жанель — Біздің кішкентай әлеміміз</title><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/><style>:root{--card:#fffdfb;--ink:#2f2422;--soft:#8a6f6a;--rose:#d95b78;--brown:#5D4037;--border:rgba(180,110,120,.16);--sh:0 14px 36px rgba(66,36,34,.07)}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Montserrat,sans-serif;background:linear-gradient(180deg,#fff6f1 0%,#ffe9e6 40%,#ffddd8 100%);color:var(--ink);line-height:1.65;overflow-x:hidden}h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif}
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ербол ♥ Жанель</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Montserrat,sans-serif;background:linear-gradient(180deg,#fff6f1,#ffe9e6,#ffddd8);color:#2f2422;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond',serif}
 .floating{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
 .p{position:absolute;top:-40px;opacity:.75;animation:fall linear infinite}
-@keyframes fall{0%{transform:translateY(-40px) rotate(0deg);opacity:0}10%{opacity:.9}90%{opacity:.8}100%{transform:translateY(110vh) rotate(360deg);opacity:0}}
+@keyframes fall{0%{transform:translateY(-40px) rotate(0);opacity:0}10%{opacity:.9}100%{transform:translateY(110vh) rotate(360deg);opacity:0}}
 .heart-shape{width:18px;height:18px;background:#ff6b8a;transform:rotate(45deg);position:relative;border-radius:3px}
 .heart-shape:before,.heart-shape:after{content:"";width:18px;height:18px;background:#ff6b8a;border-radius:50%;position:absolute}
 .heart-shape:before{left:-9px;top:0}.heart-shape:after{top:-9px;left:0}
-.flower{width:20px;height:20px;position:relative}
-.flower i{position:absolute;width:9px;height:9px;background:#ffb6c9;border-radius:50%}
-.flower i:nth-child(1){left:5px;top:0}.flower i:nth-child(2){right:0;top:5px}.flower i:nth-child(3){left:5px;bottom:0}.flower i:nth-child(4){left:0;top:5px}.flower b{position:absolute;width:7px;height:7px;background:#ffca3a;border-radius:50%;left:6px;top:6px}
-.star{width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-bottom:14px solid #ffd166;position:relative}
-.star:after{content:"";position:absolute;left:-9px;top:5px;border-left:9px solid transparent;border-right:9px solid transparent;border-top:14px solid #ffd166}
-.note{font-family:serif;font-size:22px;color:#c77dff;line-height:1}
-.leaf{width:18px;height:22px;background:#a8d5a2;border-radius:0 50% 0 50%;transform:rotate(30deg)}
-.snow{width:14px;height:14px;position:relative}
-.snow:before,.snow:after{content:"";position:absolute;background:#aee7ff;left:6px;top:0;width:2px;height:14px}
-.snow:after{transform:rotate(90deg)}
-.snow i{position:absolute;background:#aee7ff;left:6px;top:0;width:2px;height:14px;transform:rotate(45deg)}
-.moon{width:20px;height:20px;border-radius:50%;background:#ffe9a8;box-shadow:-6px 3px 0 0 #ffdf7e inset}
-.music-btn{position:fixed;top:20px;right:20px;z-index:1000;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:rgba(255,253,251,.92);color:var(--brown);font-size:18px;cursor:pointer;box-shadow:var(--sh);display:flex;align-items:center;justify-content:center}.music-btn.playing{background:var(--rose);color:#fff}section{padding:72px 18px;max-width:920px;margin:0 auto;position:relative;z-index:2}
-#story{padding-bottom:12px !important}
-#time{padding-top:12px !important}
-.section-tag{display:inline-block;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#8c6258;font-weight:600;margin-bottom:10px}.section-title{font-size:clamp(2rem,5vw,3rem);font-weight:600;line-height:1.18;margin-bottom:14px;color:var(--brown)}.section-title em{font-style:italic;color:var(--rose)}.section-subtitle{color:var(--soft);max-width:540px;margin:0 auto 36px;font-size:.95rem}.center{text-align:center}
-.hero{min-height:100vh;background:linear-gradient(rgba(255,246,241,.38),rgba(255,233,230,.45)),url('cover.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 20px;position:relative;z-index:2}.monogram{font-family:'Cormorant Garamond',serif;font-size:1.6rem;letter-spacing:4px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5);margin-bottom:8px}.names-badge{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:#fff;margin-bottom:22px;background:rgba(0,0,0,.25);padding:6px 14px;border-radius:999px;backdrop-filter:blur(4px)}.hero h1{font-size:clamp(2.4rem,6vw,4rem);font-weight:600;max-width:780px;line-height:1.15;margin-bottom:16px;color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.6)}.hero h1 em{color:#ffd1dc;font-style:italic}.hero p{color:#fff;font-size:1.02rem;max-width:500px;margin-bottom:30px;background:rgba(0,0,0,.28);padding:8px 16px;border-radius:12px;backdrop-filter:blur(4px)}.cities-pill{display:inline-flex;gap:10px;padding:8px 22px;border-radius:999px;background:rgba(255,255,255,.92);border:1px solid var(--border);font-size:12px;letter-spacing:2.5px;box-shadow:var(--sh);margin-bottom:34px}.scroll-down{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--border);background:var(--card);color:var(--rose);text-decoration:none;font-size:18px}.timer-wrapper{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:32px 20px;max-width:660px;margin:0 auto 28px;box-shadow:var(--sh)}.timer-label{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#8c6258;margin-bottom:18px}.timer-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:16px}.timer-num{display:block;font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:700;color:var(--brown);line-height:1.1}.timer-unit{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--soft)}.timer-since{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.05rem;color:var(--soft)}.milestones-stack{display:flex;flex-direction:column;gap:20px;max-width:660px;margin:0 auto}.milestone-card{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:34px 24px;text-align:center;box-shadow:var(--sh)}.milestone-date{display:block;font-family:'Cormorant Garamond',serif;font-size:2.3rem;font-weight:700;letter-spacing:2px;color:#C62828;margin-bottom:8px}.milestone-title{font-family:'Cormorant Garamond',serif;font-size:1.65rem;font-weight:700;color:#5D4037;margin-bottom:6px}.milestone-desc{font-size:.96rem;font-weight:500;color:#111}.distance-card{background:var(--card);border:1px solid var(--border);border-radius:26px;padding:36px 22px;max-width:660px;margin:0 auto;box-shadow:var(--sh)}.map-frame{width:100%;height:340px;border-radius:18px;overflow:hidden;border:1px solid var(--border);margin:18px auto 24px}.cities-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 10px}.city-col{text-align:center;min-width:100px}.city-pink-dot{width:12px;height:12px;border-radius:50%;background:var(--rose);margin:0 auto 8px}.city-title{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:700;color:var(--brown)}.city-person{font-size:.85rem;color:var(--soft)}.km-center{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:#8c6258;white-space:nowrap}.album-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px;max-width:780px;margin:0 auto}.photo-card{background:var(--card);border-radius:18px;padding:10px 10px 16px;border:1px solid var(--border);box-shadow:var(--sh)}.photo-frame{width:100%;aspect-ratio:4/5;border-radius:12px;overflow:hidden;background:#f5ebe6;margin-bottom:10px;display:flex;align-items:center;justify-content:center}.photo-frame img{width:100%;height:100%;object-fit:cover;display:block}.photo-caption{font-size:.88rem;color:var(--brown);font-weight:500;text-align:center}.letter-box{background:var(--card);border:1px solid var(--border);border-radius:26px;padding:42px 28px;max-width:660px;margin:0 auto;box-shadow:var(--sh)}.letter-flower{font-size:1.5rem;color:var(--rose);margin-bottom:14px;display:block}.letter-text{font-size:1rem;line-height:1.85;margin-bottom:22px}.letter-sign{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-style:italic;color:var(--brown);font-weight:700}.surprise-btn{margin-top:
+.flower{width:20px;height:20px;position:relative}.flower i{position:absolute;width:9px;height:9px;background:#ffb6c9;border-radius:50%}.flower i:nth-child(1){left:5px;top:0}.flower i:nth-child(2){right:0;top:5px}.flower i:nth-child(3){left:5px;bottom:0}.flower i:nth-child(4){left:0;top:5px}.flower b{position:absolute;width:7px;height:7px;background:#ffca3a;border-radius:50%;left:6px;top:6px}
+.star{width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-bottom:14px solid #ffd166;position:relative}.star:after{content:"";position:absolute;left:-9px;top:5px;border-left:9px solid transparent;border-right:9px solid transparent;border-top:14px solid #ffd166}
+.note{font-size:22px;color:#c77dff}.leaf{width:18px;height:22px;background:#a8d5a2;border-radius:0 50% 0 50%;transform:rotate(30deg)}
+section{padding:60px 18px;max-width:920px;margin:0 auto;position:relative;z-index:2;text-align:center}
+#story{padding-bottom:12px}#time{padding-top:12px}
+.tag{font-size:11px;letter-spacing:3px;color:#8c6258;font-weight:600}
+.title{font-size:clamp(2rem,5vw,3rem);color:#5D4037;line-height:1.2;margin:10px 0 14px}.title em{color:#d95b78;font-style:italic}
+.sub{color:#8a6f6a;max-width:540px;margin:0 auto 30px;font-size:.95rem}
+.hero{min-height:100vh;background:linear-gradient(rgba(255,246,241,.35),rgba(255,233,230,.45)),url('cover.jpg');background-size:cover;background-position:center;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.6);max-width:780px;line-height:1.15}.hero h1 em{color:#ffd1dc}
+.hero p{color:#fff;background:rgba(0,0,0,.28);padding:8px 16px;border-radius:12px;margin:16px 0 22px}
+.pill{display:inline-flex;gap:10px;padding:8px 22px;border-radius:999px;background:rgba(255,255,255,.92);font-size:12px;letter-spacing:2.5px;margin-bottom:20px}
+.card{background:#fffdfb;border:1px solid rgba(180,110,120,.16);border-radius:24px;padding:30px 20px;max-width:660px;margin:0 auto 20px;box-shadow:0 14px 36px rgba(66,36,34,.07)}
+.timer{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0}
+.num{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:#5D4037;display:block}.unit{font-size:9px;letter-spacing:2px;color:#8a6f6a}
+.date{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:700;color:#C62828;display:block}
+.album{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px;max-width:780px;margin:0 auto}
+.photo{background:#fffdfb;border-radius:16px;padding:10px;border:1px solid rgba(180,110,120,.16)}.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block}.photo p{font-size:.85rem;margin-top:8px}
+.btn{margin-top:20px;padding:13px 26px;border-radius:999px;border:none;background:#d95b78;color:#fff;font-size:.9rem;cursor:pointer}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;padding:20px;z-index:99}.modal.open{display:flex}.modal div{background:#fff;padding:30px;border-radius:20px;max-width:380px;text-align:center}
+footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:center}
+</style>
+</head>
+<body>
+<div class="floating" id="floating"></div>
+<header class="hero">
+<div style="color:#fff;font-size:1.4rem;letter-spacing:4px;text-shadow:0 2px 10px rgba(0,0,0,.5)">Е ♥ Ж</div>
+<div style="color:#fff;font-size:12px;letter-spacing:4px;background:rgba(0,0,0,.25);padding:6px 14px;border-radius:999px;margin:10px 0 18px">ЕРБОЛ ✦ ЖАНЕЛЬ</div>
+<h1>Бір кездейсоқ кездесу — <em>бүкіл бір тарих.</em></h1>
+<p>Екі қалада басталған бір-біріне деген ерекше сезім.</p>
+<div class="pill">ALMATY ♥ QYZYLORDA</div>
+</header>
+
+<section id="story">
+<span class="tag">БӘРІ ОСЫ ЖЕРДЕН БАСТАЛДЫ</span>
+<h2 class="title">Уақыт өтеді, <em>естелік қалады.</em></h2>
+<p class="sub">Кейбір күндер күнтізбеде ғана қалмайды. Олар жүректе өз орнын табады.</p>
+<div class="card">
+<div class="tag">БІРГЕ ӨТКІЗГЕН УАҚЫТЫМЫЗ</div>
+<div class="timer"><div><span class="num" id="months">00</span><span class="unit">АЙ</span></div><div><span class="num" id="days">00</span><span class="unit">КҮН</span></div><div><span class="num" id="hours">00</span><span class="unit">САҒАТ</span></div><div><span class="num" id="minutes">00</span><span class="unit">МИНУТ</span></div><div><span class="num" id="seconds">00</span><span class="unit">СЕКУНД</span></div></div>
+<div style="font-family:'Cormorant Garamond',serif;font-style:italic;color:#8a6f6a">03 қазан 2026 жылдан бері ♡</div>
+</div>
+<div class="card"><span class="date">26.08.2026</span><h3>Алғашқы танысқан күн</h3><p>Екі жолдың тоғысқан сәті.</p></div>
+<div class="card"><span class="date">03.10.2026</span><h3>Ортақ тарихымыздың бастауы</h3><p>Жаңа естеліктерге басталған күн.</p></div>
+</section>
+
+<section id="time">
+<div class="card">
+<span class="tag">ҚАНША ШАҚЫРЫМ БОЛСА ДА</span>
+<h2 class="title">Екі қала, <em>бір жүрек.</em></h2>
+<p class="sub">Арамызда қанша шақырым болса да, жүрегіміз бір-біріне жақын.</p>
+<div style="display:flex;justify-content:space-between;align-items:center">
+<div><div style="font-size:1.3rem;font-weight:700">Алматы</div><div>Ербол</div></div>
+<div style="font-size:1.2rem">≈ 1 200 км ♥</div>
+<div><div style="font-size:1.3rem;font-weight:700">Қызылорда</div><div>Жанель</div></div>
+</div>
+</div>
+</section>
+
+<section>
+<span class="tag">БІЗДІҢ СӘТТЕР</span>
+<h2 class="title">Естеліктер <em>альбомы</em></h2>
+<div class="album" id="albumGrid">
+<div class="photo"><img data-index="1"><p>Жанға жақын сәт</p></div>
+<div class="photo"><img data-index="2"><p>Саған арналған гүлдер</p></div>
+<div class="photo"><img data-index="3"><p>Қол ұстасқан әр сәт</p></div>
+<div class="photo"><img data-index="4"><p>Кешкі сапарлар</p></div>
+<div class="photo"><img data-index="5"><p>Бірге жүрген жолдар</p></div>
+<div class="photo"><img data-index="6"><p>Жылы естелік</p></div>
+<div class="photo"><img data-index="7"><p>Кішкентай қуаныштар</p></div>
+<div class="photo"><img data-index="8"><p>Тағы бір әдемі күн</p></div>
+</div>
+</section>
+
+<section>
+<span class="tag">ЖҮРЕКТЕН ШЫҚҚАН СӨЗ</span>
+<h2 class="title">Саған <em>арналған хат</em> ♡</h2>
+<div class="card">
+<p style="line-height:1.85">Кейбір адамдар өміріңе жай ғана келмейді. Олар күндеріңе мағына, жүрегіңе жылулық сыйлайды. Біздің әрбір ортақ сәтіміз — бағалы естелік. Ал алда әлі талай әдемі күндер бар деп сенемін.</p>
+<div style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-style:italic;font-weight:700;margin-top:16px">Ізгі сезіммен, Ербол ♥</div>
+<button class="btn" onclick="document.getElementById('m').classList.add('open')">Кішкентай тосынсыйды ашу ✨</button>
+</div>
+</section>
+
+<footer>ЕРБОЛ ♥ ЖАНЕЛЬ · БІЗДІҢ КІШКЕНТАЙ ӘЛЕМІМІЗ</footer>
+
+<div class="modal" id="m" onclick="if(event.target==this)this.classList.remove('open')"><div><div style="font-size:2rem">♥</div><h3>Саған арналған сөз</h3><p style="margin-top:10px">Сен бар жерде — менің ең әдемі естеліктерім бар. ♥</p><button class="btn" onclick="document.getElementById('m').classList.remove('open')">Жабу</button></div></div>
+
+<script>
+var box=document.getElementById("floating");
+var types=["heart","flower","star","note","leaf"];
+function makeOne(){
+var el=document.createElement("div");el.className="p";
+var t=types[Math.floor(Math.random()*types.length)];
+el.style.left=Math.random()*100+"vw";
+var dur=6+Math.random()*7;el.style.animationDuration=dur+"s";
+if(t==="heart")el.innerHTML='<div class="heart-shape"></div>';
+if(t==="flower")el.innerHTML='<div class="flower"><i></i><i></i><i></i><i></i><b></b></div>';
+if(t==="star")el.innerHTML='<div class="star"></div>';
+if(t==="note")el.innerHTML='<div class="note">♪</div>';
+if(t==="leaf")el.innerHTML='<div class="leaf"></div>';
+box.appendChild(el);setTimeout(function(){el.remove()},(dur+5)*1000);
+}
+for(var i=0;i<18;i++){setTimeout(makeOne,i*400)}
+setInterval(makeOne,2000);
+
+var start=new Date("2026-10-03T00:00:00");
+function upd(){
+var d=new Date()-start;if(d<0)d=0;
+var s=Math.floor(d/1000),m=Math.floor(s/60),h=Math.floor(m/60),dd=Math.floor(h/24);
+document.getElementById("months").textContent=String(Math.floor(dd/30)).padStart(2,"0");
+document.getElementById("days").textContent=String(dd%30).padStart(2,"0");
+document.getElementById("hours").textContent=String(h%24).padStart(2,"0");
+document.getElementById("minutes").textContent=String(m%60).padStart(2,"0");
+document.getElementById("seconds").textContent=String(s%60).padStart(2,"0");
+}
+upd();setInterval(upd,1000);
+
+document.querySelectorAll("#albumGrid img").forEach(function(img){
+var idx=img.getAttribute("data-index");
+var cands=["photo"+idx+".jpg","photo"+idx+".jpeg","photo"+idx+".png",idx+".jpg"];
+var k=0;
+function nxt(){if(k>=cands.length){img.parentElement.style.display="none";return}img.src=cands[k++]}
+img.onerror=nxt;nxt();
+});
+</script>
+</body>
+</html>
