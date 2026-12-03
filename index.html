@@ -311,7 +311,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding: 8px 10px 14px;
+      padding: 8px 10px 6px;
     }
 
     .city-col {
@@ -346,12 +346,6 @@
       font-size: 1.25rem;
       color: #8c6258;
       white-space: nowrap;
-    }
-
-    .map-note {
-      font-size: 0.82rem;
-      color: #9a8681;
-      margin-top: 6px;
     }
 
     /* Album */
@@ -558,8 +552,6 @@
           <div class="city-person">Жанель</div>
         </div>
       </div>
-
-      <p class="map-note">Картадағы сызық екі қаланың бағытын көрсетеді.</p>
     </div>
   </section>
 
@@ -639,58 +631,4 @@
     map.fitBounds([almaty, kyzylorda], { padding: [35, 35] });
 
     // Сурет файлдарын табу (табылмаса бос белгі көрсетпеу)
-    document.querySelectorAll("#albumGrid img[data-index]").forEach((img) => {
-      const i = img.getAttribute("data-index");
-      const candidates = [
-        `photo${i}.jpg`, `photo${i}.jpeg`, `photo${i}.png`, `photo${i}.webp`,
-        `${i}.jpg`, `${i}.jpeg`, `${i}.png`, `${i}.webp`,
-        `images/photo${i}.jpg`, `images/photo${i}.jpeg`, `images/photo${i}.png`,
-        `images/${i}.jpg`, `images/${i}.jpeg`, `images/${i}.png`,
-        `img/photo${i}.jpg`, `img/${i}.jpg`, `img/${i}.png`
-      ];
-      let idx = 0;
-      function tryNext() {
-        if (idx >= candidates.length) {
-          img.parentElement.style.display = "none";
-          return;
-        }
-        img.src = candidates[idx++];
-      }
-      img.onerror = tryNext;
-      tryNext();
-    });
-
-    // Таймер: 03.10.2026
-    const startDate = new Date("2026-10-03T00:00:00");
-    function updateTimer() {
-      const now = new Date();
-      let diff = Math.max(0, now - startDate);
-      const totalSeconds = Math.floor(diff / 1000);
-      const totalMinutes = Math.floor(totalSeconds / 60);
-      const totalHours = Math.floor(totalMinutes / 60);
-      const totalDays = Math.floor(totalHours / 24);
-      document.getElementById("months").textContent = String(Math.floor(totalDays / 30)).padStart(2, "0");
-      document.getElementById("days").textContent = String(totalDays % 30).padStart(2, "0");
-      document.getElementById("hours").textContent = String(totalHours % 24).padStart(2, "0");
-      document.getElementById("minutes").textContent = String(totalMinutes % 60).padStart(2, "0");
-      document.getElementById("seconds").textContent = String(totalSeconds % 60).padStart(2, "0");
-    }
-    updateTimer();
-    setInterval(updateTimer, 1000);
-
-    // Модаль терезе
-    const modal = document.getElementById("surpriseModal");
-    document.getElementById("openSurprise").addEventListener("click", () => modal.classList.add("open"));
-    document.getElementById("closeSurprise").addEventListener("click", () => modal.classList.remove("open"));
-    modal.addEventListener("click", (e) => { if (e.target === modal) modal.classList.remove("open"); });
-
-    // Музыка батырмасы
-    const musicBtn = document.getElementById("musicBtn");
-    const bgMusic = document.getElementById("bgMusic");
-    musicBtn.addEventListener("click", () => {
-      if (bgMusic.paused) { bgMusic.play().catch(() => {}); musicBtn.classList.add("playing"); }
-      else { bgMusic.pause(); musicBtn.classList.remove("playing"); }
-    });
-  </script>
-</body>
-</html>
+    document.querySelectorAll("#albumGrid img
