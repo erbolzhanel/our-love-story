@@ -73,7 +73,6 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 .leaflet-div-icon{background:transparent;border:none}
 @keyframes spinMusic{from{transform:rotate(0)}to{transform:rotate(360deg)}}
 #musicBtn.playing{animation:spinMusic 3s linear infinite}
-/* --- БІЗДІҢ АСПАНЫМЫЗ --- */
 .sky-sec{max-width:920px;margin:10px auto;padding:8px 18px 28px}
 .sky-box{position:relative;height:480px;border-radius:28px;overflow:hidden;background:radial-gradient(ellipse at 50% 120%,#2a1a4a 0%,#1a1033 45%,#0b0620 100%);box-shadow:0 20px 50px rgba(20,10,40,.5);cursor:pointer}
 .sky-moon{position:absolute;top:28px;right:32px;width:62px;height:62px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff9c4,#ffe27a);box-shadow:0 0 30px #ffe27a,0 0 80px #ffe27a;z-index:2}
@@ -91,17 +90,34 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 .sky-bottom b{font-size:1.1rem;display:block}
 .sky-msg{position:absolute;left:50%;top:62%;transform:translate(-50%,0);background:rgba(255,255,255,.96);color:#5D4037;padding:12px 18px;border-radius:16px;font-family:'Caveat',cursive;font-size:1.5rem;line-height:1.2;z-index:10;max-width:85%;box-shadow:0 10px 30px rgba(0,0,0,.4);display:none;text-align:center}
 .sky-hint{position:absolute;left:0;right:0;bottom:62px;text-align:center;color:rgba(255,255,255,.75);font-size:11px;letter-spacing:2px;z-index:5;pointer-events:none}
-/* --- САҒЫНҒАНДА БАС --- */
 .miss-sec{max-width:920px;margin:0 auto;padding:10px 18px 40px;text-align:center;position:relative;z-index:2}
 .miss-card{background:linear-gradient(135deg,#fff0f3,#ffe9e6);border:1px solid #ffd1dc;border-radius:28px;padding:36px 22px;max-width:660px;margin:0 auto;box-shadow:0 16px 36px rgba(217,91,120,.18);position:relative;overflow:hidden}
-.miss-card::before{content:"💌";position:absolute;top:14px;right:18px;font-size:28px;opacity:.5}
-.miss-card::after{content:"💌";position:absolute;bottom:14px;left:18px;font-size:28px;opacity:.5;transform:scaleX(-1)}
-.miss-btn{background:linear-gradient(135deg,#d95b78,#ff8fa3);color:#fff;border:none;padding:16px 32px;border-radius:999px;font-size:1.05rem;font-weight:600;cursor:pointer;box-shadow:0 10px 25px rgba(217,91,120,.4);transition:.2s;margin:18px 0 8px}
-.miss-btn:active{transform:scale(.96)}
+.miss-btn{background:linear-gradient(135deg,#d95b78,#ff8fa3);color:#fff;border:none;padding:16px 32px;border-radius:999px;font-size:1.05rem;font-weight:600;cursor:pointer;box-shadow:0 10px 25px rgba(217,91,120,.4);margin:18px 0 8px}
 .miss-text{min-height:72px;display:flex;align-items:center;justify-content:center;font-family:'Caveat',cursive;font-size:1.9rem;line-height:1.25;color:#5D4037;padding:6px 10px}
 .miss-count{font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:6px}
 .fall-heart{position:fixed;top:-30px;z-index:999;pointer-events:none;animation:fallHeart 2.8s ease-in forwards}
 @keyframes fallHeart{0%{transform:translateY(0) rotate(0);opacity:1}100%{transform:translateY(110vh) rotate(340deg);opacity:0}}
+.wish-sec{max-width:920px;margin:0 auto;padding:10px 18px 30px;position:relative;z-index:2;text-align:center}
+.wish-feature{background:#fff;border:1px solid #ffd1dc;border-radius:24px;padding:26px 22px;max-width:660px;margin:0 auto 18px;box-shadow:0 14px 30px rgba(217,91,120,.15);position:relative;min-height:160px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.wish-feature::before{content:"📌";position:absolute;top:-4px;left:50%;transform:translateX(-50%);font-size:24px}
+.wish-feature-text{font-family:'Caveat',cursive;font-size:2rem;line-height:1.2;color:#5D4037;min-height:70px;display:flex;align-items:center;justify-content:center}
+.wish-feature-name{margin-top:10px;font-weight:700;color:#d95b78;font-size:.95rem}
+.wish-dots{display:flex;gap:6px;justify-content:center;margin-top:10px;flex-wrap:wrap}
+.wish-dots span{width:8px;height:8px;border-radius:50%;background:#ffd1dc;cursor:pointer}
+.wish-dots span.active{background:#d95b78;transform:scale(1.3)}
+.wish-form{background:#fffdfb;border:1px solid #ffd1dc;border-radius:22px;padding:22px;max-width:660px;margin:0 auto 20px;text-align:left;box-shadow:0 10px 26px rgba(66,36,34,.08)}
+.wish-form label{font-size:11px;letter-spacing:2px;color:#8a6f6a;font-weight:700}
+.wish-form input,.wish-form textarea{width:100%;border:1.5px solid #ffd1dc;border-radius:14px;padding:12px 14px;font-family:Montserrat,sans-serif;font-size:.95rem;margin:6px 0 14px;outline:none;background:#fff}
+.wish-form input:focus,.wish-form textarea:focus{border-color:#d95b78}
+.wish-wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px;max-width:800px;margin:0 auto}
+.wish-card{padding:18px 14px 14px;border-radius:10px;box-shadow:0 8px 20px rgba(66,36,34,.12);position:relative;text-align:left;transform:rotate(-1.5deg);transition:.25s}
+.wish-card:nth-child(even){transform:rotate(1.5deg)}
+.wish-card:hover{transform:rotate(0) scale(1.04);z-index:3}
+.wish-card::before{content:"♥";position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:#fff;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;color:#d95b78;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.wish-card p{font-family:'Caveat',cursive;font-size:1.4rem;line-height:1.15;color:#4a2f2b;min-height:60px}
+.wish-card b{display:block;margin-top:10px;font-size:.82rem;color:#5D4037}
+.wish-card span{font-size:10px;letter-spacing:1px;color:#8a6f6a}
+.wish-wa-btn{flex:1;padding:14px 8px;border-radius:14px;border:none;font-weight:700;font-size:.85rem;cursor:pointer;color:#fff}
 </style>
 </head>
 <body>
@@ -182,7 +198,6 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 </section>
 
-<!-- ✨ БІЗДІҢ АСПАНЫМЫЗ - АЛЬБОМНЫҢ АСТЫНДА ✨ -->
 <div class="sky-sec">
 <div class="sky-box" id="skyBox">
 <div class="sky-moon"></div>
@@ -209,7 +224,37 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 </section>
 
-<!-- 💌 САҒЫНҒАНДА БАС - ЕҢ АСТЫНДА 💌 -->
+<!-- ✨ ІЗГІ НИЕТ ТІЛЕУШІЛЕР - ЕКЕУІНЕ ДЕ ✨ -->
+<div class="wish-sec" id="wishes">
+<span class="tag">ЖАҚЫНДАРЫМЫЗДАН ЖЫЛЫ СӨЗ</span>
+<h2 class="title">Ізгі ниет <em>тілеушілер ✨</em></h2>
+<p class="sub">Жақындарымыздың жылы тілектері осында жиналады. Сіз де өз тілегіңізді қалдырыңыз ♥</p>
+
+<div class="wish-feature" id="wishFeature">
+<div class="wish-feature-text" id="wishFeatureText">Бақытты болыңдар, балапандарым! ♥</div>
+<div class="wish-feature-name" id="wishFeatureName">— Анашым</div>
+<div class="wish-dots" id="wishDots"></div>
+<div style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:8px">ТІЛЕК ӘР 5 СЕКУНД САЙЫН АУЫСАДЫ ✨</div>
+</div>
+
+<div class="wish-form">
+<label>АТЫ-ЖӨНІҢІЗ *</label>
+<input id="wishName" placeholder="Мысалы: Айжан апай">
+<label>ІЗГІ ТІЛЕГІҢІЗ *</label>
+<textarea id="wishText" rows="3" placeholder="Мысалы: Ербол мен Жанель, бақытты болыңдар! Тойларыңда билейік! ♥"></textarea>
+<label>КІМГЕ ЖІБЕРЕСІЗ? 💚</label>
+<div style="display:flex;gap:8px;margin-top:6px;flex-wrap:wrap">
+<button class="wish-wa-btn" id="wishErbol" style="background:#3b82f6">💙 Ерболға</button>
+<button class="wish-wa-btn" id="wishZhanel" style="background:#ec4899">💖 Жанельге</button>
+<button class="wish-wa-btn" id="wishBoth" style="background:#25D366;flex-basis:100%">💚 Екеуімізге бірден жіберу ✨</button>
+</div>
+<p style="font-size:11px;color:#8a6f6a;text-align:center;margin-top:10px">Екеуіне де басқан кезде екі чат ашылады, екеуіне де жібересің ♥</p>
+</div>
+
+<div style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-bottom:12px">БАРЛЫҚ ТІЛЕКТЕР — <span id="wishTotal">0</span> ТІЛЕК ♥</div>
+<div class="wish-wall" id="wishWall"></div>
+</div>
+
 <div class="miss-sec">
 <div class="miss-card">
 <span class="tag">МЕНІ САҒЫНСАҢ...</span>
@@ -264,7 +309,6 @@ mb.onclick=function(){
 if(bg.paused){ bg.play(); mb.classList.add("playing"); }
 else{ bg.pause(); mb.classList.remove("playing"); }
 };
-// --- АСПАН ---
 var skyBox=document.getElementById("skyBox"), skyStars=document.getElementById("skyStars"), skyMsg=document.getElementById("skyMsg");
 var skyTexts=["Сен менің ең жарық жұлдызымсың ✨","Бір аспан, екі жүрек, бір махаббат ♥","Қайда болсаң да, мен сол аспанға қараймын 🌙","26.08.2026 — Біз танысқан күн ♥","Сен күлгенде, жұлдыздар да күледі ✨","Арамыз алыс болса да, аспанымыз бір 💫"];
 for(var i=0;i<70;i++){
@@ -295,7 +339,6 @@ skyBox.appendChild(sh);setTimeout(function(){sh.remove()},1300);
 setInterval(shootingStar,4000);
 setTimeout(shootingStar,1500);
 skyBox.onclick=function(){showSky(skyTexts[Math.floor(Math.random()*skyTexts.length)])};
-// --- САҒЫНҒАНДА БАС ---
 var missWords=["Сағындым... дәл қазір қасыңда болғым кеп тұр 🥺","Сен ойлаған сайын, жүрегім жылдам соғады ♥","Арамыз алыс болса да, ойымда әр секунд сенсің","Сенің күлкіңді естігенше, күнім толық емес","Қазір аспанға қарашы, біз бір аспанға қарап тұрмыз ✨","Мен сені ойламайтын бір минут та жоқ","Сен менің ең әдемі естелігімсің","Дауысыңды естігім келіп тұр... хабарласшы? 🥹","Сен бар кезде бәрі әдемі, сен жоқта бәрі сұр","Ертең сені көретін күнге бір күн жақындадық ♥","Құшақтағым келіп тұр, қатты-қатты!","Сен менің тыныштығымсың, қуанышымсың","Бүгін де сен туралы 100 рет ойладым","Сен ұйықтап жатсаң да, мен сені ойлап отырмын 🌙","Сені жақсы көремін. Бүгін де, ертең де, әрқашан","Сенің бір ауыз сөзің менің бүкіл күнімді жасайды","Қызылордадан Алматыға дейінгі ең жылы сезім - сенсің","Сен менің бақытымның себебісің","Сағындым деген сөз аздық етеді, қатты сағындым!","Жанель, сен - менің ең жақсы таңдауымсың ♥"];
 var missCount=0, lastMiss=-1;
 document.getElementById("missBtn").onclick=function(){
@@ -310,6 +353,62 @@ h.style.left=Math.random()*100+"vw";h.style.fontSize=(16+Math.random()*22)+"px";
 document.body.appendChild(h);(function(el){setTimeout(function(){el.remove()},3000)})(h);
 }
 };
+// --- ТІЛЕКТЕР - ЕКЕУІНЕ ДЕ ---
+var wishes=[
+{name:"Анашым", text:"Бақытты болыңдар, балапандарым! ♥"},
+{name:"Айжан апай", text:"Махаббаттарың мәңгі болсын! Тойларыңда билейік!"},
+{name:"Достарың", text:"Ербол + Жанель = мәңгілік ♥ Біз сендермен біргеміз!"},
+{name:"Әпкесі", text:"Жанель, сен ең бақытты қыз болуға лайықсың!"},
+{name:"Бауырлар", text:"Алыс болсаңдар да, жүректерің бірге. Аман болыңдар!"},
+{name:"Ата-әже", text:"Немерелеріміз көп болсын, ұзақ ғұмыр тілейміз!"}
+];
+var wishColors=["#ffe9e6","#fff3d6","#e8d5ff","#d6f0ff","#d6ffe9","#ffd6e8"];
+var wishIdx=0;
+function renderWishes(){
+var wall=document.getElementById("wishWall"); wall.innerHTML="";
+wishes.slice().reverse().forEach(function(w,idx){
+var card=document.createElement("div"); card.className="wish-card";
+card.style.background=wishColors[idx%wishColors.length];
+card.innerHTML='<p>'+w.text+'</p><b>— '+w.name+'</b><span>♥ ІЗГІ ТІЛЕК</span>';
+wall.appendChild(card);
+});
+document.getElementById("wishTotal").textContent=wishes.length;
+var dots=document.getElementById("wishDots"); dots.innerHTML="";
+wishes.forEach(function(_,i){
+var d=document.createElement("span"); if(i===wishIdx) d.className="active";
+d.onclick=function(){showWish(i)}; dots.appendChild(d);
+});
+}
+function showWish(i){
+wishIdx=i % wishes.length;
+document.getElementById("wishFeatureText").textContent=wishes[wishIdx].text;
+document.getElementById("wishFeatureName").textContent="— "+wishes[wishIdx].name;
+renderWishes();
+}
+function getWishData(){
+var n=document.getElementById("wishName").value.trim();
+var t=document.getElementById("wishText").value.trim();
+if(!n || !t){ alert("Аты-жөніңіз бен тілегіңізді жазыңызшы ♥"); return null; }
+return {n:n, t:t};
+}
+function sendWish(phone, who){
+var d=getWishData(); if(!d) return;
+var msg = "Сәлем " + who + "! Мен Ербол мен Жанельге тілек қалдырғым келеді ♥\n\nАтым: " + d.n + "\nТілегім: " + d.t;
+window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(msg), "_blank");
+}
+document.getElementById("wishErbol").onclick=function(){ sendWish("77077740310", "Ербол"); };
+document.getElementById("wishZhanel").onclick=function(){ sendWish("77073824207", "Жанель"); };
+document.getElementById("wishBoth").onclick=function(){
+var d=getWishData(); if(!d) return;
+var msg = "Сәлем Ербол мен Жанель! Мен сендерге тілек қалдырғым келеді ♥\n\nАтым: " + d.n + "\nТілегім: " + d.t;
+window.open("https://wa.me/77077740310?text=" + encodeURIComponent(msg), "_blank");
+setTimeout(function(){
+window.open("https://wa.me/77073824207?text=" + encodeURIComponent(msg), "_blank");
+}, 800);
+alert("Екеуімізге де чат ашылды! Екеуіне де бірдей тілекті жіберіп қойшы ♥");
+};
+renderWishes(); showWish(0);
+setInterval(function(){ wishIdx=(wishIdx+1)%wishes.length; showWish(wishIdx); },5000);
 </script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
