@@ -214,3 +214,66 @@ body{color:#542c2b;background:#fff8f0}
 @media(prefers-reduced-motion:reduce){
  .ambient-particle{animation:none!important;display:none}
 }
+
+
+/* FINAL DESIGN: strong plum, berry and champagne palette */
+:root{--ink:#3e2039;--muted:#76516e;--pink:#d94f83;--gold:#d6a65d}
+body{background:#fff8f3;color:#3e2039}
+.hero{background:#321a35}
+.hero-shade{background:linear-gradient(90deg,rgba(34,17,39,.83) 0%,rgba(49,23,49,.64) 48%,rgba(49,23,49,.10) 100%),linear-gradient(0deg,rgba(27,13,31,.35),transparent 45%)}
+.hero-content{width:min(600px,86%);max-width:600px;margin:0 auto;text-align:center;padding:28px 22px;background:rgba(34,17,39,.20);border:1px solid rgba(239,205,159,.34);border-radius:26px;backdrop-filter:blur(2px)}
+.hero-kicker{font:700 clamp(13px,2vw,17px) Manrope,sans-serif;letter-spacing:.22em;color:#f6d9ad;margin:0 0 24px;text-shadow:0 2px 12px #160d1a}
+.name-heart{color:#f0c27b}
+h1.hero-poem{font-family:'Cormorant Garamond',serif;font-size:clamp(52px,9vw,90px);line-height:.96;letter-spacing:-.02em;margin:0 0 22px;color:#fff8f0;text-shadow:0 3px 22px #160d1a}
+h1.hero-poem span{color:#fff8f0}
+h1.hero-poem em{color:#ffb7cf}
+h1.hero-poem strong{color:#f1cb8d}
+h1.hero-poem .last-line{color:#fff8f0}
+.hero-sub{font:500 clamp(15px,2vw,19px)/1.6 Manrope,sans-serif;color:#fff0df;margin:0}
+.scroll-cue{border-color:#f1cb8d;color:#fff5e9}
+.hero-bottom{color:#f5dcb8}
+.section{color:#3e2039}
+.time-section{background:linear-gradient(180deg,#fff7f1 0%,#f9e7f0 100%)}
+.time-card{background:linear-gradient(135deg,#482642,#713455 65%,#963f62);border:1px solid #d6a65d;box-shadow:0 18px 42px #48264230}
+.time-heading,.clock-unit span,.since{color:#f8dfc6}
+.clock-unit strong{color:#fff8f1}
+.eyebrow{color:#a43d69}
+h2{color:#45213d}
+h2 span{color:#8d3c68}
+h2 em{color:#d94f83}
+.section-lead{color:#76516e}
+.milestones{display:grid;grid-template-columns:1fr;gap:22px;max-width:760px;margin:32px auto 0}
+.milestone-card{
+ min-height:190px;padding:28px 22px;border-radius:25px;text-align:center;
+ display:flex;flex-direction:column;justify-content:center;align-items:center;
+ background:linear-gradient(135deg,#fffdf9 0%,#f9e5ee 55%,#f4d4e2 100%);
+ border:1px solid #d9a5bd;box-shadow:0 16px 36px rgba(81,35,65,.13),inset 0 0 0 4px rgba(255,255,255,.62);
+ position:relative;overflow:hidden
+}
+.milestone-card:before{content:"✧";position:absolute;top:13px;right:19px;color:#bd8a48;font-size:24px}
+.milestone-card:after{content:"✦";position:absolute;bottom:12px;left:19px;color:#bd8a48;font-size:17px}
+.milestone-date{font:700 clamp(44px,8vw,64px)/1 'Cormorant Garamond',serif;letter-spacing:.06em;color:#73345c}
+.milestone-card h3{font:700 clamp(25px,4vw,32px)/1.1 'Cormorant Garamond',serif;color:#49213f;margin:13px 0 7px}
+.milestone-card p{font:500 16px/1.5 Manrope,sans-serif;color:#79536e;margin:0}
+.story-start{display:contents}
+.music-button{background:#482642;color:#fff4e7;border:1px solid #e8c68e}
+footer{background:#321a35;color:#f8dfc6}
+@media(max-width:650px){
+ .hero{min-height:690px;height:94svh}
+ .hero-photo{object-position:68% center}
+ .hero-content{width:88%;padding:25px 16px;margin:0 auto}
+ h1.hero-poem{font-size:clamp(45px,11.5vw,66px);line-height:.98}
+ .hero-kicker{font-size:12px;letter-spacing:.17em}
+ .hero-sub{font-size:14px}
+ .milestone-card{min-height:180px;padding:25px 16px}
+ .milestone-date{font-size:clamp(43px,11vw,57px)}
+}
+
+/* Visible floating stars, hearts and snow; behind content, above background */
+.ambient-effects{position:fixed;inset:0;z-index:12;pointer-events:none;overflow:hidden}
+.ambient-particle{position:absolute;top:-10vh;left:var(--x);font-size:var(--size);color:var(--tone);opacity:0;
+ text-shadow:0 0 10px currentColor;animation:ambient-fall var(--duration) linear var(--delay) infinite}
+.ambient-particle.star{filter:drop-shadow(0 0 7px #f4d18c)}
+.ambient-particle.heart{filter:drop-shadow(0 0 6px #e88aaa)}
+.ambient-particle.snow{filter:drop-shadow(0 0 7px #b7d9ef)}
+@keyframes ambient-fall{0%{transform:translate3d(0,-10vh,0) rotate(0);opacity:0}12%{opacity:.82}85%{opacity:.68}100%{transform:translate3d(var(--drift),112vh,0) rotate(300deg);opacity:0}}
