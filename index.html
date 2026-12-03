@@ -42,7 +42,6 @@
       font-family: 'Cormorant Garamond', serif;
     }
 
-    /* Music Button */
     .music-btn {
       position: fixed;
       top: 20px;
@@ -243,7 +242,7 @@
       color: var(--text-light-muted);
     }
 
-    /* TWO MILESTONE CARDS — EXACT REQUESTED COLORS ON CREAM BACKGROUND */
+    /* Two Milestone Cards */
     .milestones-stack {
       display: flex;
       flex-direction: column;
@@ -267,8 +266,8 @@
       font-weight: 700;
       letter-spacing: 2px;
       color: #C62828;
-      text-shadow: none;
       -webkit-text-fill-color: #C62828;
+      text-shadow: none;
       margin-bottom: 8px;
       line-height: 1.15;
     }
@@ -278,8 +277,8 @@
       font-size: 1.65rem;
       font-weight: 700;
       color: #5D4037;
-      text-shadow: none;
       -webkit-text-fill-color: #5D4037;
+      text-shadow: none;
       margin-bottom: 6px;
       line-height: 1.25;
     }
@@ -289,8 +288,8 @@
       font-size: 0.96rem;
       font-weight: 500;
       color: #111111;
-      text-shadow: none;
       -webkit-text-fill-color: #111111;
+      text-shadow: none;
     }
 
     /* Distance Card */
@@ -367,7 +366,7 @@
       aspect-ratio: 4 / 5;
       border-radius: 12px;
       overflow: hidden;
-      background: rgba(0, 0, 0, 0.2);
+      background: rgba(0, 0, 0, 0.25);
       margin-bottom: 10px;
     }
 
@@ -506,7 +505,6 @@
       <div class="timer-since">03 қазан 2026 жылдан бері ♡</div>
     </div>
 
-    <!-- Екі карточка: Қызыл дата, Қоңыр тақырып, Қара сипаттама -->
     <div class="milestones-stack">
       <div class="milestone-card">
         <span class="milestone-date">26.08.2026</span>
@@ -540,15 +538,15 @@
     <span class="section-tag">БІЗДІҢ СӘТТЕР</span>
     <h2 class="section-title">Естеліктер <em>альбомы</em></h2>
     <p class="section-subtitle">Қарапайым сәттердің өзі біз үшін ерекше.</p>
-    <div class="album-grid">
-      <div class="photo-card"><div class="photo-frame"><img src="photo1.jpg" alt="Құшақтасқан сәт" onerror="this.style.display='none'"></div><div class="photo-caption">Жанға жақын сәт</div></div>
-      <div class="photo-card"><div class="photo-frame"><img src="photo2.jpg" alt="Гүлдер" onerror="this.style.display='none'"></div><div class="photo-caption">Саған арналған гүлдер</div></div>
-      <div class="photo-card"><div class="photo-frame"><img src="photo3.jpg" alt="Қол ұстасқан сәт" onerror="this.style.display='none'"></div><div class="photo-caption">Қол ұстасқан әр сәт</div></div>
-      <div class="photo-card"><div class="photo-frame"><img src="photo4.jpg" alt="Кешкі сапар" onerror="this.style.display='none'"></div><div class="photo-caption">Кешкі сапарлар</div></div>
-      <div class="photo-card"><div class="photo-frame"><img src="photo5.jpg" alt="Күндізгі сапар" onerror="this.style.display='none'"></div><div class="photo-caption">Бірге жүрген жолдар</div></div>
-      <div class="photo-card"><div class="photo-frame"><img src="photo6.jpg" alt="Селфи" onerror="this.style.display='none'"></div><div class="photo-caption">Жылы естелік</div></div>
-      <div class="photo-card"><div class="photo-frame"><img src="photo7.jpg" alt="Бірге ас ішкен сәт" onerror="this.style.display='none'"></div><div class="photo-caption">Кішкентай қуаныштар</div></div>
-      <div class="photo-card"><div class="photo-frame"><img src="photo8.jpg" alt="Ортақ естелік" onerror="this.style.display='none'"></div><div class="photo-caption">Тағы бір әдемі күн</div></div>
+    <div class="album-grid" id="albumGrid">
+      <div class="photo-card"><div class="photo-frame"><img data-index="1" alt="Құшақтасқан сәт"></div><div class="photo-caption">Жанға жақын сәт</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="2" alt="Гүлдер"></div><div class="photo-caption">Саған арналған гүлдер</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="3" alt="Қол ұстасқан сәт"></div><div class="photo-caption">Қол ұстасқан әр сәт</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="4" alt="Кешкі сапар"></div><div class="photo-caption">Кешкі сапарлар</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="5" alt="Күндізгі сапар"></div><div class="photo-caption">Бірге жүрген жолдар</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="6" alt="Селфи"></div><div class="photo-caption">Жылы естелік</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="7" alt="Бірге ас ішкен сәт"></div><div class="photo-caption">Кішкентай қуаныштар</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="8" alt="Ортақ естелік"></div><div class="photo-caption">Тағы бір әдемі күн</div></div>
     </div>
   </section>
 
@@ -578,6 +576,31 @@
   </div>
 
   <script>
+    // Суреттердің кең таралған жолдарын автоматты түрде табу
+    document.querySelectorAll("#albumGrid img[data-index]").forEach((img) => {
+      const i = img.getAttribute("data-index");
+      const candidates = [
+        `photo${i}.jpg`, `photo${i}.jpeg`, `photo${i}.png`, `photo${i}.webp`,
+        `${i}.jpg`, `${i}.jpeg`, `${i}.png`, `${i}.webp`,
+        `images/photo${i}.jpg`, `images/photo${i}.jpeg`, `images/photo${i}.png`,
+        `images/${i}.jpg`, `images/${i}.jpeg`, `images/${i}.png`,
+        `img/photo${i}.jpg`, `img/${i}.jpg`, `img/${i}.png`
+      ];
+
+      let idx = 0;
+      function tryNext() {
+        if (idx >= candidates.length) {
+          img.style.display = "none";
+          return;
+        }
+        img.src = candidates[idx++];
+      }
+
+      img.onerror = tryNext;
+      tryNext();
+    });
+
+    // Таймер: 03.10.2026
     const startDate = new Date("2026-10-03T00:00:00");
     function updateTimer() {
       const now = new Date();
@@ -595,11 +618,13 @@
     updateTimer();
     setInterval(updateTimer, 1000);
 
+    // Модаль терезе
     const modal = document.getElementById("surpriseModal");
     document.getElementById("openSurprise").addEventListener("click", () => modal.classList.add("open"));
     document.getElementById("closeSurprise").addEventListener("click", () => modal.classList.remove("open"));
     modal.addEventListener("click", (e) => { if (e.target === modal) modal.classList.remove("open"); });
 
+    // Музыка батырмасы
     const musicBtn = document.getElementById("musicBtn");
     const bgMusic = document.getElementById("bgMusic");
     musicBtn.addEventListener("click", () => {
