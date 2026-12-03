@@ -47,8 +47,8 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </style>
 </head>
 <body>
-<button id="musicBtn" style="position:fixed;top:16px;right:16px;z-index:1000;width:58px;height:58px;border:none;background:none;padding:0;cursor:pointer">
-<img src="music-icon.png" style="width:58px;height:58px;border-radius:50%;object-fit:cover;box-shadow:0 6px 16px rgba(0,0,0,.35);display:block">
+<button id="musicBtn" style="position:fixed;top:14px;right:14px;z-index:1000;width:74px;height:74px;border:none;background:none;padding:0;cursor:pointer">
+<img src="musicicon.png" style="width:74px;height:74px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 8px 20px rgba(0,0,0,.45);display:block">
 </button>
 <audio id="bgMusic" loop><source src="music.mp3" type="audio/mpeg"></audio>
 <div class="floating" id="floating"></div>
@@ -179,10 +179,10 @@ var curve=getCurve(almaty,kyzylorda,2.2);
 L.polyline(curve,{color:"#d95b78",weight:3,dashArray:"8,8"}).addTo(map);
 var last=curve[curve.length-1], prev=curve[curve.length-4];
 var ang=Math.atan2(last[1]-prev[1],last[0]-prev[0])*180/Math.PI;
-var arrow=L.divIcon({className:"",html:'<div style="font-size:28px;transform:rotate('+(ang+45)+'deg)">➤</div>',iconSize:[28,28],iconAnchor:[14,14]});
-L.marker(curve[curve.length-2],{icon:arrow,interactive:false}).addTo(map);
-var heart=L.divIcon({className:"",html:'<div class="heart-beat">❤️</div>',iconSize:[40,40],iconAnchor:[20,20]});
-L.marker(curve[Math.floor(curve.length/2)],{icon:heart,interactive:false}).addTo(map);
+var arrow=L.divIcon({className:"",html:'<div style="font-size:30px;line-height:1;transform:rotate('+(ang+45)+'deg);text-shadow:0 2px 6px rgba(0,0,0,.4)">➤</div>',iconSize:[30,30],iconAnchor:[15,15]});
+L.marker(curve[curve.length-2],{icon:arrow,interactive:false,zIndexOffset:1000}).addTo(map);
+var heart=L.divIcon({className:"",html:'<div class="heart-beat">❤️</div>',iconSize:[44,44],iconAnchor:[22,22]});
+L.marker(curve[Math.floor(curve.length/2)],{icon:heart,interactive:false,zIndexOffset:1000}).addTo(map);
 map.fitBounds([almaty,kyzylorda],{padding:[40,40]});
 }catch(e){ document.getElementById("map").innerHTML="<p style='padding:140px 0'>Алматы ♥ Кызылорда<br>≈ 1 200 км</p>"; }
 </script>
