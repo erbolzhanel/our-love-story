@@ -1,361 +1,45 @@
 <!DOCTYPE html>
 <html lang="kk">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#1b1110">
-<title>Ербол ♥ Жанель — Біздің кішкентай әлеміміз</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
-
-<style>
-*{box-sizing:border-box}
-:root{--bg:#1b1110;--cream:#f4e9dc;--muted:#c3aa98;--gold:#d4ad7a;--rose:#d99b9d}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif;font-weight:300}
-a{color:inherit;text-decoration:none}
-.top-nav{height:68px;position:absolute;z-index:5;top:0;left:0;width:100%;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;border-bottom:1px solid #ffffff20}
-.brand{font-family:"Playfair Display",serif;font-size:23px;letter-spacing:2px}
-.brand span{color:var(--rose)}
-.nav-links{display:flex;gap:25px;font-size:12px;color:#f2e5d9}
-.nav-links a:hover{color:var(--gold)}
-.hero{min-height:100svh;position:relative;display:grid;place-items:center;text-align:center;overflow:hidden;padding:110px 20px 70px}
-.hero-photo{position:absolute;inset:0;background:url("images/cover.jpg") center 42%/cover no-repeat}
-.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,#120b0ac0,#120b0a45 36%,#120b0a9c 78%,var(--bg))}
-.hero-copy{position:relative;z-index:1;max-width:760px;width:100%}
-.music-player{display:flex;flex-direction:column;align-items:center;margin:0 auto 34px}
-.music-ornament{color:var(--gold);font-family:"Playfair Display",serif;font-size:18px;letter-spacing:4px;margin-bottom:13px}
-.music-ornament span{font-size:12px;letter-spacing:3px}
-.music-title{color:#f4e2ca;font-family:"Playfair Display",serif;font-size:clamp(20px,4vw,27px);letter-spacing:.28em;line-height:1.5}
-.music-subtitle{color:#e2c5a9;font-family:"Great Vibes",cursive;font-size:25px;margin-top:3px}
-.music-button{width:54px;height:54px;margin-top:19px;border:1px solid #d6b45c;border-radius:50%;background:#190f0c66;color:#e8c76a;font-size:19px;cursor:pointer;box-shadow:0 0 24px #d4ad7a30;transition:.3s}
-.music-button:hover{background:var(--gold);color:#211613;transform:scale(1.06)}
-.music-button.playing{animation:glow 1.8s infinite}
-@keyframes glow{50%{box-shadow:0 0 30px #d4ad7a90}}
-.eyebrow{font-size:10px;letter-spacing:.24em;color:var(--gold);font-weight:600}
-h1,h2,h3,.clock-unit strong{font-family:"Playfair Display",serif;font-weight:400}
-h1{font-size:clamp(48px,10vw,100px);line-height:1.02;margin:28px 0 18px}
-h1 em,h2 em{color:var(--gold);font-weight:400}
-.hero-sub{font-size:15px;color:#f0e4d9;margin:0 0 34px}
-.pill,.surprise-btn{display:inline-block;border:1px solid #d4ad7a99;border-radius:40px;padding:14px 23px;font-size:12px;background:#1b111066;color:var(--cream);cursor:pointer;transition:.25s}
-.pill:hover,.surprise-btn:hover{background:var(--gold);color:#211613}
-.pill span{margin-left:12px}
-.hero-bottom{position:absolute;bottom:34px;z-index:1;font-size:9px;letter-spacing:.3em;color:#ead8c7}
-.hero-bottom span{color:var(--rose);padding:0 12px}
-.section{padding:100px 22px;text-align:center;max-width:1000px;margin:auto}
-h2{font-size:clamp(37px,7vw,62px);line-height:1.12;margin:16px 0 20px}
-.section-lead{color:var(--muted);font-size:14px;line-height:1.8;max-width:560px;margin:0 auto 42px}
-.time-card{max-width:760px;margin:auto;background:linear-gradient(145deg,#34231e,#211614);border:1px solid #d4ad7a45;border-radius:18px;padding:30px 20px;box-shadow:0 22px 60px #0004}
-.time-heading,.distance-note{font-size:9px;letter-spacing:.22em;color:var(--gold)}
-.clock-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:28px 0 18px}
-.clock-unit{border-right:1px solid #ffffff20;display:flex;flex-direction:column;gap:8px}
-.clock-unit:last-child{border:0}
-.clock-unit strong{font-size:clamp(29px,6vw,52px);font-variant-numeric:tabular-nums;color:#f3dfc8}
-.clock-unit span{font-size:9px;letter-spacing:.16em;color:var(--muted)}
-.since{font-size:11px;color:var(--muted);margin:0}
-.milestones{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:30px auto 0;max-width:760px}
-.milestones article{padding:24px;border:1px solid #ffffff20;border-radius:14px;background:#ffffff06}
-.milestones article span{font-size:10px;color:var(--gold);letter-spacing:.15em}
-.milestones h3{font-size:21px;margin:12px 0 6px}
-.milestones p{font-size:12px;color:var(--muted);margin:0}
-.distance{max-width:none;background:linear-gradient(180deg,#211614,#2b1c18,#1b1110)}
-.route-card{max-width:720px;margin:42px auto 0;padding:38px 25px;border:1px solid #d4ad7a55;border-radius:20px;background:radial-gradient(ellipse at center,#3b2922,#211614 70%)}
-.city-row{display:flex;align-items:center;justify-content:space-between;gap:15px}
-.city-row>div:not(.route-line){display:flex;flex-direction:column;gap:7px;min-width:90px}
-.pin{color:var(--rose);font-size:18px}
-.city-row b{font-family:"Playfair Display",serif;font-size:21px;font-weight:400}
-.city-row small{color:var(--muted);font-size:11px}
-.route-line{height:1px;background:linear-gradient(90deg,var(--gold),var(--rose));flex:1;position:relative}
-.route-heart{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#30201c;color:var(--rose);padding:0 12px;font-size:24px;animation:pulse 1.5s infinite}
-@keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.25)}}
-.route-caption{font-family:"Playfair Display",serif;font-size:19px;line-height:1.6;margin:42px 0 30px;color:#f0dfcf}
-.distance-value{font-family:"Playfair Display",serif;font-size:52px;color:var(--gold);margin-top:8px}
-.distance-value small{font-size:17px}
-.distance-foot{font-size:10px;color:var(--muted)}
-.gallery-section{max-width:1100px}
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;text-align:left}
-.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:13px;background:#2a1c18;min-height:220px;cursor:pointer}
-.gallery figure.wide{grid-column:span 2}
-.gallery img{width:100%;height:100%;min-height:250px;max-height:460px;object-fit:cover;display:block;transition:transform .5s}
-.gallery figure.wide img{max-height:520px}
-.gallery figure:hover img{transform:scale(1.035)}
-.gallery figcaption{position:absolute;bottom:0;left:0;right:0;padding:35px 18px 16px;background:linear-gradient(transparent,#100a09c9);font-family:"Playfair Display",serif;font-size:18px}
-.letter-section{padding-bottom:115px}
-.letter-card{max-width:650px;margin:35px auto 25px;padding:42px 35px;background:#f0e3d3;color:#3a2820;border-radius:5px;box-shadow:0 20px 55px #0004;transform:rotate(-.5deg)}
-.envelope{font-size:30px;color:#a65c5c}
-.letter-card p{font-family:"Playfair Display",serif;font-size:19px;line-height:1.9}
-.sign{text-align:right;font-family:"Playfair Display",serif;font-style:italic;color:#80594a}
-.surprise-message{font-family:"Playfair Display",serif;color:var(--gold);font-size:21px;margin-top:25px;animation:fade .7s}
-@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
-footer{text-align:center;padding:27px 15px;border-top:1px solid #ffffff18;color:#bda797;font-size:9px;letter-spacing:.2em}
-footer span{color:var(--rose);padding:0 7px}
-.lightbox{position:fixed;inset:0;background:#090605f2;z-index:20;display:none;align-items:center;justify-content:center;flex-direction:column;padding:55px 18px 25px}
-.lightbox.open{display:flex}
-.lightbox img{max-width:min(92vw,850px);max-height:78vh;object-fit:contain;border-radius:8px}
-.lightbox p{color:var(--cream);font-family:"Playfair Display",serif}
-.close-lightbox{position:absolute;right:22px;top:12px;border:0;background:none;color:white;font-size:40px;cursor:pointer}
-@media(max-width:650px){
-.top-nav{height:58px;padding:0 18px}
-.nav-links{gap:11px;font-size:9px}
-.brand{font-size:19px}
-.hero{min-height:92svh;padding-top:100px}
-.hero-photo{background-position:51% center}
-.music-player{margin-bottom:25px}
-.music-title{letter-spacing:.18em}
-.music-subtitle{font-size:23px}
-.section{padding:75px 17px}
-.clock-grid{gap:3px}
-.clock-unit strong{font-size:29px}
-.clock-unit span{font-size:7px;letter-spacing:.08em}
-.time-card{padding:25px 10px}
-.milestones{grid-template-columns:1fr}
-.route-card{padding:30px 14px}
-.city-row b{font-size:17px}
-.route-caption{font-size:17px}
-.gallery{gap:9px}
-.gallery figure{min-height:160px}
-.gallery img{min-height:180px}
-.gallery figure.wide img{max-height:350px}
-.letter-card{padding:30px 22px}
-.letter-card p{font-size:17px}
-}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
-</style>
-</head>
-
-<body>
-
-<nav class="top-nav">
-  <a class="brand" href="#home">E <span>♥</span> Ж</a>
-  <div class="nav-links">
-    <a href="#story">Тарихымыз</a>
-    <a href="#map">Қашықтық</a>
-    <a href="#gallery">Естеліктер</a>
-    <a href="#letter">Хат</a>
-  </div>
-</nav>
-
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff1eb"><title>Ербол ♥ Жанель — Біздің кішкентай әлеміміз</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head><body>
+<button class="music-button" id="musicToggle" aria-label="Әуенді қосу">♫</button>
+<audio id="loveMusic" preload="metadata"><source src="sen-turaly.mp3" type="audio/mpeg"></audio>
 <main>
-<section class="hero" id="home">
-  <div class="hero-photo"></div>
-  <div class="hero-overlay"></div>
-
-  <div class="hero-copy">
-    <div class="music-player">
-      <div class="music-ornament">♫ <span>───── ♡ ─────</span></div>
-      <div class="music-title">OUR LITTLE MELODY</div>
-      <div class="music-subtitle">Біздің естеліктеріміздің әуені ♡</div>
-      <button id="musicToggle" class="music-button" aria-label="Әуенді қосу">▶</button>
-      <audio id="loveMusic" preload="metadata">
-        <source src="sen-turaly.mp3" type="audio/mpeg">
-      </audio>
-    </div>
-
-    <p class="eyebrow">ЕРБОЛ & ЖАНЕЛЬ · 03.10.2026</p>
-    <h1>Біздің <em>кішкентай</em><br>әлеміміз</h1>
-    <p class="hero-sub">Екі қала. Екі жүрек. Бір ортақ оқиға.</p>
-    <a class="pill" href="#story">Біздің тарихымыз <span>↓</span></a>
-  </div>
-
-  <div class="hero-bottom">ALMATY <span>♥</span> QYZYLORDA</div>
-</section>
-
-<section class="section intro" id="story">
-  <p class="eyebrow">БӘРІ ОСЫ ЖЕРДЕН БАСТАЛДЫ</p>
-  <h2>Уақыт өтеді,<br><em>естелік қалады.</em></h2>
-  <p class="section-lead">Кейбір күндер күнтізбеде ғана қалмайды. Олар жүректе өз орнын табады.</p>
-
-  <div class="time-card">
-    <div class="time-heading">БІРГЕ ӨТКІЗГЕН УАҚЫТЫМЫЗ</div>
-    <div class="clock-grid">
-      <div class="clock-unit"><strong id="months">00</strong><span>АЙ</span></div>
-      <div class="clock-unit"><strong id="days">00</strong><span>КҮН</span></div>
-      <div class="clock-unit"><strong id="hours">00</strong><span>САҒАТ</span></div>
-      <div class="clock-unit"><strong id="minutes">00</strong><span>МИНУТ</span></div>
-      <div class="clock-unit"><strong id="seconds">00</strong><span>СЕКУНД</span></div>
-    </div>
-    <p class="since">03 қазан 2026 жылдан бері</p>
-  </div>
-
-  <div class="milestones">
-    <article>
-      <span>26.08.2026</span>
-      <h3>Алғаш танысқан күн</h3>
-      <p>Екі жолдың тоғысқан сәті.</p>
-    </article>
-    <article>
-      <span>03.10.2026</span>
-      <h3>Ортақ тарихтың бастауы</h3>
-      <p>Жаңа естеліктерге басталған күн.</p>
-    </article>
-  </div>
-</section>
-
-<section class="section distance" id="map">
-  <p class="eyebrow">ҚАНША ШАҚЫРЫМ БОЛСА ДА</p>
-  <h2>Екі қала,<br><em>бір жүрек.</em></h2>
-
-  <div class="route-card">
-    <div class="city-row">
-      <div><span class="pin">●</span><b>Алматы</b><small>Ербол</small></div>
-      <div class="route-line"><span class="route-heart">♥</span></div>
-      <div><span class="pin">●</span><b>Қызылорда</b><small>Жанель</small></div>
-    </div>
-    <div class="route-caption">Арамызда қанша шақырым болса да,<br>жүрегіміз бір-біріне жақын.</div>
-    <div class="distance-note">ҚАЛАЛАР АРАСЫНДАҒЫ ЖОЛ</div>
-    <div class="distance-value">≈ 1 200 <small>км</small></div>
-    <p class="distance-foot">Шамамен алынған арақашықтық</p>
-  </div>
-</section>
-
-<section class="section gallery-section" id="gallery">
-  <p class="eyebrow">БІЗДІҢ СӘТТЕР</p>
-  <h2>Естеліктер <em>альбомы</em></h2>
-  <p class="section-lead">Қарапайым сәттердің өзі біз үшін ерекше.</p>
-
-  <div class="gallery">
-    <figure class="wide"><img src="images/hug.jpg" alt="Құшақтасқан сәт"><figcaption>Жанға жақын сәт</figcaption></figure>
-    <figure><img src="images/car-night.png" alt="Кешкі сапар"><figcaption>Кешкі сапарлар</figcaption></figure>
-    <figure><img src="images/car-day.png" alt="Күндізгі сапар"><figcaption>Бірге жүрген жолдар</figcaption></figure>
-    <figure><img src="images/hands.jpg" alt="Қол ұстасқан сәт"><figcaption>Қол ұстасқан әр сәт</figcaption></figure>
-    <figure><img src="images/food.jpg" alt="Бірге тамақтанған сәт"><figcaption>Кішкентай қуаныштар</figcaption></figure>
-    <figure class="wide"><img src="images/flowers.jpg" alt="Гүлдер"><figcaption>Саған арналған гүлдер</figcaption></figure>
-    <figure><img src="images/selfie.jpg" alt="Ортақ селфи"><figcaption>Жылы естелік</figcaption></figure>
-    <figure><img src="images/memory.jpg" alt="Ортақ сурет"><figcaption>Тағы бір әдемі күн</figcaption></figure>
-  </div>
-</section>
-
-<section class="section letter-section" id="letter">
-  <p class="eyebrow">ЖҮРЕКТЕН ШЫҚҚАН СӨЗ</p>
-  <h2>Саған <em>арналған хат</em></h2>
-
-  <div class="letter-card">
-    <div class="envelope">♥</div>
-    <p>Кейбір адамдар өміріңе жай ғана келмейді. Олар күндеріңе мағына, жүрегіңе жылулық сыйлайды. Біздің әрбір ортақ сәтіміз — бағалы естелік. Ал алда әлі талай әдемі күндер бар деп сенемін.</p>
-    <div class="sign">Ізгі сезіммен, Ербол ♥</div>
-  </div>
-
-  <button class="surprise-btn" id="surpriseBtn">Кішкентай тосынсыйды ашу ✨</button>
-  <p class="surprise-message" id="surpriseMessage" hidden>Сен бар жерде — менің ең әдемі естеліктерім бар. ♥</p>
-</section>
-</main>
-
-<footer>ЕРБОЛ ♥ ЖАНЕЛЬ <span>·</span> БІЗДІҢ КІШКЕНТАЙ ӘЛЕМІМІЗ</footer>
-
-<div class="lightbox" id="lightbox">
-  <button class="close-lightbox" id="closeLightbox" aria-label="Жабу">×</button>
-  <img id="lightboxImage" src="" alt="">
-  <p id="lightboxCaption"></p>
-</div>
-
-<script>
-// УАҚЫТ ЕСЕПТЕГІШІ
-const startDate = new Date(2026, 9, 3, 0, 0, 0);
-
-function updateTimer() {
-  const now = new Date();
-
-  let months = (now.getFullYear() - startDate.getFullYear()) * 12
-    + now.getMonth() - startDate.getMonth();
-
-  let anniversary = new Date(startDate);
-  anniversary.setMonth(startDate.getMonth() + months);
-
-  if (now < anniversary) {
-    months--;
-    anniversary = new Date(startDate);
-    anniversary.setMonth(startDate.getMonth() + months);
-  }
-
-  const difference = Math.max(0, now - anniversary);
-  const days = Math.floor(difference / 86400000);
-  const hours = Math.floor((difference % 86400000) / 3600000);
-  const minutes = Math.floor((difference % 3600000) / 60000);
-  const seconds = Math.floor((difference % 60000) / 1000);
-
-  document.getElementById("months").textContent = String(Math.max(0, months)).padStart(2, "0");
-  document.getElementById("days").textContent = String(days).padStart(2, "0");
-  document.getElementById("hours").textContent = String(hours).padStart(2, "0");
-  document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
-  document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
-}
-
-updateTimer();
-setInterval(updateTimer, 1000);
-
-
-// МУЗЫКА
-const music = document.getElementById("loveMusic");
-const musicToggle = document.getElementById("musicToggle");
-
-musicToggle.addEventListener("click", async () => {
-  if (music.paused) {
-    try {
-      await music.play();
-      musicToggle.textContent = "Ⅱ";
-      musicToggle.classList.add("playing");
-    } catch (error) {
-      alert("Музыка файлы табылмады. sen-turaly.mp3 атауын тексер.");
-    }
-  } else {
-    music.pause();
-    musicToggle.textContent = "▶";
-    musicToggle.classList.remove("playing");
-  }
-});
-
-music.addEventListener("ended", () => {
-  musicToggle.textContent = "▶";
-  musicToggle.classList.remove("playing");
-});
-
-
-// ГАЛЕРЕЯ
-const lightbox = document.getElementById("lightbox");
-const lightboxImage = document.getElementById("lightboxImage");
-const lightboxCaption = document.getElementById("lightboxCaption");
-
-document.querySelectorAll(".gallery figure").forEach(figure => {
-  figure.addEventListener("click", () => {
-    const img = figure.querySelector("img");
-    const caption = figure.querySelector("figcaption");
-
-    lightboxImage.src = img.src;
-    lightboxImage.alt = img.alt;
-    lightboxCaption.textContent = caption.textContent;
-    lightbox.classList.add("open");
-  });
-});
-
-function hideLightbox() {
-  lightbox.classList.remove("open");
-  lightboxImage.src = "";
-}
-
-document.getElementById("closeLightbox").addEventListener("click", hideLightbox);
-
-lightbox.addEventListener("click", event => {
-  if (event.target === lightbox) hideLightbox();
-});
-
-document.addEventListener("keydown", event => {
-  if (event.key === "Escape") hideLightbox();
-});
-
-
-// ТОСЫНСЫЙ
-const surpriseBtn = document.getElementById("surpriseBtn");
-const surpriseMessage = document.getElementById("surpriseMessage");
-
-surpriseBtn.addEventListener("click", () => {
-  surpriseMessage.hidden = !surpriseMessage.hidden;
-  surpriseBtn.textContent = surpriseMessage.hidden
-    ? "Кішкентай тосынсыйды ашу ✨"
-    : "Жасыру ♡";
-});
-</script>
-
-</body>
-</html>
+<section class="hero"><img class="hero-photo" src="images/hug.jpg" alt="Ортақ естелік"><div class="hero-shade"></div>
+<div class="hero-top">Е <span>♥</span> Ж</div><div class="hero-content"><div class="heart-line">────── ♡ ──────</div>
+<p class="hero-kicker">ЕРБОЛ & ЖАНЕЛЬ</p><h1><span>Біздің</span><br><em>кішкентай</em><br><strong>әлеміміз</strong></h1>
+<p class="hero-sub">Екі қала. Екі жүрек. Бір ортақ оқиға.</p><a class="scroll-cue" href="#time">↓</a></div>
+<div class="hero-bottom">ALMATY <span>♥</span> QYZYLORDA</div></section>
+<section class="section time-section" id="time"><p class="eyebrow">БӘРІ ОСЫ ЖЕРДЕН БАСТАЛДЫ</p>
+<h2><span>Уақыт өтеді,</span><br><em>естелік қалады.</em></h2><p class="section-lead">Кейбір күндер күнтізбеде ғана қалмайды. Олар жүректе өз орнын табады.</p>
+<div class="time-card"><div class="time-heading">БІРГЕ ӨТКІЗГЕН УАҚЫТЫМЫЗ</div><div class="clock-grid">
+<div class="clock-unit"><strong id="months">00</strong><span>АЙ</span></div><div class="clock-unit"><strong id="days">00</strong><span>КҮН</span></div>
+<div class="clock-unit"><strong id="hours">00</strong><span>САҒАТ</span></div><div class="clock-unit"><strong id="minutes">00</strong><span>МИНУТ</span></div>
+<div class="clock-unit"><strong id="seconds">00</strong><span>СЕКУНД</span></div></div><p class="since">03 қазан 2026 жылдан бері ♡</p></div>
+<div class="milestones"><article><span>26.08.2026</span><h3>Алғаш танысқан күн</h3><p>Екі жолдың тоғысқан сәті.</p></article>
+<article><span>03.10.2026</span><h3>Ортақ тарихтың бастауы</h3><p>Жаңа естеліктерге басталған күн.</p></article></div></section>
+<section class="section map-section" id="map"><p class="eyebrow">ҚАНША ШАҚЫРЫМ БОЛСА ДА</p><h2><span>Екі қала,</span><br><em>бір жүрек.</em></h2>
+<p class="section-lead">Арамызда қанша шақырым болса да, жүрегіміз бір-біріне жақын.</p><div class="map-card"><div id="loveMap"></div>
+<div class="map-legend"><div><i></i><b>Алматы</b><small>Ербол</small></div><div class="map-distance">≈ 1 200 <small>км</small></div>
+<div><i></i><b>Қызылорда</b><small>Жанель</small></div></div><p class="map-note">Картадағы сызық екі қаланың бағытын көрсетеді.</p></div></section>
+<section class="section gallery-section" id="gallery"><p class="eyebrow">БІЗДІҢ СӘТТЕР</p><h2><span>Естеліктер</span> <em>альбомы</em></h2>
+<p class="section-lead">Қарапайым сәттердің өзі біз үшін ерекше.</p><div class="gallery">
+<figure class="photo-main"><img src="images/hug.jpg" alt="Құшақтасқан сәт"><figcaption>Жанға жақын сәт</figcaption></figure>
+<figure><img src="images/flowers.jpg" alt="Гүлдер"><figcaption>Саған арналған гүлдер</figcaption></figure>
+<figure><img src="images/hands.jpg" alt="Қол ұстасқан сәт"><figcaption>Қол ұстасқан әр сәт</figcaption></figure>
+<figure><img src="images/car-night.png" alt="Кешкі сапар"><figcaption>Кешкі сапарлар</figcaption></figure>
+<figure><img src="images/car-day.png" alt="Күндізгі сапар"><figcaption>Бірге жүрген жолдар</figcaption></figure>
+<figure><img src="images/selfie.jpg" alt="Селфи"><figcaption>Жылы естелік</figcaption></figure>
+<figure><img src="images/food.jpg" alt="Бірге ас ішкен сәт"><figcaption>Кішкентай қуаныштар</figcaption></figure>
+<figure><img src="images/memory.jpg" alt="Ортақ естелік"><figcaption>Тағы бір әдемі күн</figcaption></figure></div></section>
+<section class="section letter-section" id="letter"><p class="eyebrow">ЖҮРЕКТЕН ШЫҚҚАН СӨЗ</p><h2><span>Саған</span> <em>арналған хат</em> ♡</h2>
+<div class="letter-card"><div class="letter-flower">✿</div><p>Кейбір адамдар өміріңе жай ғана келмейді. Олар күндеріңе мағына, жүрегіңе жылулық сыйлайды. Біздің әрбір ортақ сәтіміз — бағалы естелік. Ал алда әлі талай әдемі күндер бар деп сенемін.</p><div class="sign">Ізгі сезіммен, Ербол ♥</div></div>
+<button class="surprise-btn" id="surpriseBtn">Кішкентай тосынсыйды ашу ✨</button><p class="surprise-message" id="surpriseMessage" hidden>Сен бар жерде — менің ең әдемі естеліктерім бар. ♥</p></section>
+</main><footer>ЕРБОЛ <span>♥</span> ЖАНЕЛЬ · БІЗДІҢ КІШКЕНТАЙ ӘЛЕМІМІЗ</footer>
+<div class="lightbox" id="lightbox"><button class="close-lightbox" id="closeLightbox">×</button><img id="lightboxImage" src="" alt=""><p id="lightboxCaption"></p></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="script.js"></script></body></html>
