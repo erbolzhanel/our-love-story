@@ -34,21 +34,20 @@ $("surpriseBtn").addEventListener("click",()=>{$("surpriseMessage").hidden=false
 
 
 
-// Жеңіл, көзге жайлы сәндік бөлшектер: CSS-пен салынған жүрек,
-// жапырақ, жұлдыз және гүл пішіндері. Эмодзи қолданылмайды.
+// Жүрек, жапырақ, гүл күлтесі, қар және жарқыл — эмодзисіз CSS пішіндері.
 (function addAmbientDecor(){
  const layer=document.querySelector(".ambient-effects");
  if(!layer || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
- const motifs=["heart","leaf","spark","petal","snow"];
- for(let i=0;i<18;i++){
+ const kinds=["heart","leaf","spark","petal","snow"];
+ for(let i=0;i<30;i++){
   const el=document.createElement("span");
-  el.className="ambient-particle motif-"+motifs[i%motifs.length];
+  el.className="ambient-particle motif-"+kinds[i%kinds.length];
   el.setAttribute("aria-hidden","true");
-  el.style.setProperty("--x",(Math.random()*100)+"%");
-  el.style.setProperty("--duration",(19+Math.random()*19)+"s");
-  el.style.setProperty("--delay",(-Math.random()*35)+"s");
-  el.style.setProperty("--drift",(-55+Math.random()*110)+"px");
-  el.style.setProperty("--size",(9+Math.random()*13)+"px");
+  el.style.setProperty("--x",Math.random()*100+"%");
+  el.style.setProperty("--duration",18+Math.random()*22+"s");
+  el.style.setProperty("--delay",-Math.random()*38+"s");
+  el.style.setProperty("--drift",-70+Math.random()*140+"px");
+  el.style.setProperty("--size",9+Math.random()*15+"px");
   layer.appendChild(el);
  }
 })();
