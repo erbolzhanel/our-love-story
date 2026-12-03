@@ -29,8 +29,14 @@ section{padding:60px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .hero p{color:#fff;background:rgba(0,0,0,.28);padding:8px 16px;border-radius:12px;margin:16px 0 22px}
 .pill{display:inline-flex;gap:10px;padding:8px 22px;border-radius:999px;background:rgba(255,255,255,.92);font-size:12px;letter-spacing:2.5px;margin-bottom:20px}
 .card{background:#fffdfb;border:1px solid rgba(180,110,120,.16);border-radius:24px;padding:30px 20px;max-width:660px;margin:0 auto 20px;box-shadow:0 14px 36px rgba(66,36,34,.07)}
-.timer{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0}
-.num{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:#5D4037;display:block}.unit{font-size:9px;letter-spacing:2px;color:#8a6f6a}
+/* 🌸 ЖАҢА СЕКУНДОМЕР - ГҮЛДІ ШЕҢБЕРЛЕР */
+.timer{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:22px 0 10px}
+.time-circle{width:96px;height:96px;border-radius:50%;background:#fff0f3;border:3px solid #ffb6c9;box-shadow:0 0 0 4px #fff,0 0 0 6px #ffd1dc,0 10px 22px rgba(217,91,120,.22);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.time-circle::before{content:"🌸";position:absolute;top:-10px;left:50%;transform:translateX(-50%);font-size:16px;background:#fff;border-radius:50%;padding:2px}
+.time-circle::after{content:"";position:absolute;inset:6px;border:1.5px dashed #ffb6c9;border-radius:50%}
+.time-circle .num{font-family:'Cormorant Garamond',serif;font-size:2.3rem;font-weight:700;color:#c62828;line-height:1;display:block}
+.time-circle .unit{font-size:9px;letter-spacing:2px;color:#8a6f6a;font-weight:600;margin-top:2px}
+@media(max-width:480px){.time-circle{width:78px;height:78px}.time-circle .num{font-size:1.8rem}}
 .date{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:700;color:#C62828;display:block}
 .album{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px;max-width:780px;margin:0 auto}
 .photo{background:#fffdfb;border-radius:16px;padding:10px;border:1px solid rgba(180,110,120,.16)}.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block}.photo p{font-size:.85rem;margin-top:8px}
@@ -66,8 +72,14 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 <p class="sub">Кейбір күндер күнтізбеде ғана қалмайды. Олар жүректе өз орнын табады.</p>
 <div class="card">
 <div class="tag">БІРГЕ ӨТКІЗГЕН УАҚЫТЫМЫЗ</div>
-<div class="timer"><div><span class="num" id="months">00</span><span class="unit">АЙ</span></div><div><span class="num" id="days">00</span><span class="unit">КҮН</span></div><div><span class="num" id="hours">00</span><span class="unit">САҒАТ</span></div><div><span class="num" id="minutes">00</span><span class="unit">МИНУТ</span></div><div><span class="num" id="seconds">00</span><span class="unit">СЕКУНД</span></div></div>
-<div style="font-family:'Cormorant Garamond',serif;font-style:italic;color:#8a6f6a">03 қазан 2026 жылдан бері ♡</div>
+<div class="timer">
+<div class="time-circle"><span class="num" id="months">00</span><span class="unit">АЙ</span></div>
+<div class="time-circle"><span class="num" id="days">00</span><span class="unit">КҮН</span></div>
+<div class="time-circle"><span class="num" id="hours">00</span><span class="unit">САҒАТ</span></div>
+<div class="time-circle"><span class="num" id="minutes">00</span><span class="unit">МИНУТ</span></div>
+<div class="time-circle"><span class="num" id="seconds">00</span><span class="unit">СЕКУНД</span></div>
+</div>
+<div style="font-family:'Cormorant Garamond',serif;font-style:italic;color:#8a6f6a;margin-top:8px">03 қазан 2026 жылдан бері ♡</div>
 </div>
 <div class="card"><span class="date">26.08.2026</span><h3>Алғашқы танысқан күн</h3><p>Екі жолдың тоғысқан сәті.</p></div>
 <div class="card"><span class="date">03.10.2026</span><h3>Ортақ тарихымыздың бастауы</h3><p>Жаңа естеліктерге басталған күн.</p></div>
