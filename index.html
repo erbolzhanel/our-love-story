@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ербол ♥ Жанель</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Montserrat,sans-serif;background:linear-gradient(180deg,#fff6f1,#ffe9e6,#ffddd8);color:#2f2422;line-height:1.65;overflow-x:hidden}
@@ -66,6 +67,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 <span class="tag">ҚАНША ШАҚЫРЫМ БОЛСА ДА</span>
 <h2 class="title">Екі қала, <em>бір жүрек.</em></h2>
 <p class="sub">Арамызда қанша шақырым болса да, жүрегіміз бір-біріне жақын.</p>
+<div id="map" style="width:100%;height:340px;border-radius:18px;margin:18px 0"></div>
 <div style="display:flex;justify-content:space-between;align-items:center">
 <div><div style="font-size:1.3rem;font-weight:700">Алматы</div><div>Ербол</div></div>
 <div style="font-size:1.2rem">≈ 1 200 км ♥</div>
@@ -120,7 +122,6 @@ box.appendChild(el);setTimeout(function(){el.remove()},(dur+5)*1000);
 }
 for(var i=0;i<18;i++){setTimeout(makeOne,i*400)}
 setInterval(makeOne,2000);
-
 var start=new Date("2026-10-03T00:00:00");
 function upd(){
 var d=new Date()-start;if(d<0)d=0;
@@ -132,7 +133,6 @@ document.getElementById("minutes").textContent=String(m%60).padStart(2,"0");
 document.getElementById("seconds").textContent=String(s%60).padStart(2,"0");
 }
 upd();setInterval(upd,1000);
-
 document.querySelectorAll("#albumGrid img").forEach(function(img){
 var idx=img.getAttribute("data-index");
 var cands=["photo"+idx+".jpg","photo"+idx+".jpeg","photo"+idx+".png",idx+".jpg"];
@@ -140,6 +140,24 @@ var k=0;
 function nxt(){if(k>=cands.length){img.parentElement.style.display="none";return}img.src=cands[k++]}
 img.onerror=nxt;nxt();
 });
+</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+try{
+var almaty=[43.238949,76.889709], kyzylorda=[44.848831,65.482269];
+var map=L.map("map",{center:[44.2,71],zoom:5,scrollWheelZoom:false});
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png").addTo(map);
+L.marker(almaty).addTo(map).bindPopup("<b>Алматы - Ербол ♥</b>");
+L.marker(kyzylorda).addTo(map).bindPopup("<b>Кызылорда - Жанель ♥</b>");
+var pts=[];
+for(var t=0;t<=1;t+=0.05){
+var la=(1-t)*(1-t)*almaty[0]+2*(1-t)*t*((almaty[0]+kyzylorda[0])/2+2.2)+t*t*kyzylorda[0];
+var ln=(1-t)*(1-t)*almaty[1]+2*(1-t)*t*((almaty[1]+kyzylorda[1])/2)+t*t*kyzylorda[1];
+pts.push([la,ln]);
+}
+L.polyline(pts,{color:"#d95b78",weight:3,dashArray:"8,8"}).addTo(map);
+map.fitBounds([almaty,kyzylorda],{padding:[40,40]});
+}catch(e){ document.getElementById("map").innerHTML="<p style='padding:140px 0'>Алматы ♥ Кызылорда<br>≈ 1 200 км</p>"; }
 </script>
 </body>
 </html>
