@@ -62,4 +62,179 @@
     .timer-box { padding: 8px 4px; }
     .timer-num { display: block; font-family: 'Cormorant Garamond', serif; font-size: 2.1rem; font-weight: 700; color: var(--accent-brown); line-height: 1.1; }
     .timer-unit { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-soft); }
-    .timer-since { font-family: 'Cormorant Garamond', serif; font-style
+    .timer-since { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.05rem; color: var(--text-soft); }
+    .milestones-stack { display: flex; flex-direction: column; gap: 20px; max-width: 660px; margin: 0 auto; }
+    .milestone-card { background: var(--card-white); border: 1px solid var(--border-soft); border-radius: 22px; padding: 34px 24px; text-align: center; box-shadow: var(--shadow-soft); }
+    .milestone-date { display: block; font-family: 'Cormorant Garamond', serif; font-size: 2.3rem; font-weight: 700; letter-spacing: 2px; color: #C62828; margin-bottom: 8px; line-height: 1.15; }
+    .milestone-title { font-family: 'Cormorant Garamond', serif; font-size: 1.65rem; font-weight: 700; color: #5D4037; margin-bottom: 6px; line-height: 1.25; }
+    .milestone-desc { font-family: 'Montserrat', sans-serif; font-size: 0.96rem; font-weight: 500; color: #111111; }
+    .distance-card { background: var(--card-white); border: 1px solid var(--border-soft); border-radius: 26px; padding: 36px 22px; max-width: 660px; margin: 0 auto; box-shadow: var(--shadow-soft); }
+    .map-frame { width: 100%; height: 340px; border-radius: 18px; overflow: hidden; border: 1px solid var(--border-soft); margin: 18px auto 24px; z-index: 1; }
+    .cities-summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 10px 6px; }
+    .city-col { text-align: center; min-width: 100px; }
+    .city-pink-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--accent-rose); margin: 0 auto 8px; }
+    .city-title { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 700; color: var(--accent-brown); line-height: 1.15; }
+    .city-person { font-size: 0.85rem; color: var(--text-soft); margin-top: 2px; }
+    .km-center { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; color: #8c6258; white-space: nowrap; }
+    .album-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; max-width: 780px; margin: 0 auto; }
+    .photo-card { background: var(--card-white); border-radius: 18px; padding: 10px 10px 16px; border: 1px solid var(--border-soft); box-shadow: var(--shadow-soft); }
+    .photo-frame { width: 100%; aspect-ratio: 4 / 5; border-radius: 12px; overflow: hidden; background: #f5ebe6; margin-bottom: 10px; display: flex; align-items: center; justify-content: center; }
+    .photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .photo-caption { font-size: 0.88rem; color: var(--accent-brown); font-weight: 500; text-align: center; }
+    .letter-box { background: var(--card-white); border: 1px solid var(--border-soft); border-radius: 26px; padding: 42px 28px; max-width: 660px; margin: 0 auto; box-shadow: var(--shadow-soft); }
+    .letter-flower { font-size: 1.5rem; color: var(--accent-rose); margin-bottom: 14px; display: block; }
+    .letter-text { font-size: 1rem; color: var(--text-ink); line-height: 1.85; margin-bottom: 22px; }
+    .letter-sign { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; font-style: italic; color: var(--accent-brown); font-weight: 700; }
+    .surprise-btn { margin-top: 24px; padding: 13px 26px; border-radius: 999px; border: none; background: var(--accent-rose); color: #ffffff; font-family: 'Montserrat', sans-serif; font-size: 0.9rem; font-weight: 500; cursor: pointer; }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(47, 36, 34, 0.55); display: none; align-items: center; justify-content: center; padding: 20px; z-index: 2000; }
+    .modal-backdrop.open { display: flex; }
+    .modal-card { background: var(--card-white); border-radius: 24px; padding: 34px 24px; max-width: 420px; width: 100%; text-align: center; position: relative; box-shadow: var(--shadow-soft); }
+    .modal-close { position: absolute; top: 12px; right: 16px; border: none; background: none; font-size: 24px; color: var(--accent-brown); cursor: pointer; }
+    footer { text-align: center; padding: 36px 20px 48px; font-size: 11px; letter-spacing: 3px; color: var(--text-soft); text-transform: uppercase; }
+    .heart-marker { background: transparent; border: none; }
+    .heart-beat { font-size: 36px; line-height: 1; display: block; text-align: center; filter: drop-shadow(0 4px 8px rgba(217,91,120,0.5)); animation: heartbeat 1.4s infinite; }
+    @keyframes heartbeat { 0%,100%{transform: scale(1)} 25%{transform: scale(1.25)} 40%{transform: scale(1.1)} 60%{transform: scale(1.3)} }
+    .pulse-dot { width: 20px; height: 20px; border-radius: 50%; background: #d95b78; border: 3px solid #fff; box-shadow: 0 0 0 0 rgba(217,91,120,0.5); animation: pulseRing 2s infinite; }
+    @keyframes pulseRing { 0%{box-shadow: 0 0 0 0 rgba(217,91,120,0.5)} 70%{box-shadow: 0 0 0 14px rgba(217,91,120,0)} 100%{box-shadow: 0 0 0 0 rgba(217,91,120,0)} }
+    .leaflet-div-icon { background: transparent; border: none; }
+  </style>
+</head>
+<body>
+  <button class="music-btn" id="musicBtn" title="Әуенді қосу/өшіру">♫</button>
+  <audio id="bgMusic" loop><source src="music.mp3" type="audio/mpeg"></audio>
+  <header class="hero">
+    <div class="monogram">Е ♥ Ж</div>
+    <div class="names-badge">ЕРБОЛ ✦ ЖАНЕЛЬ</div>
+    <h1>Бір кездейсоқ кездесу — <em>бүкіл бір тарих.</em></h1>
+    <p>Екі қалада басталған бір-біріне деген ерекше сезім.</p>
+    <div class="cities-pill">ALMATY ♥ QYZYLORDA</div>
+    <a href="#story" class="scroll-down">↓</a>
+  </header>
+  <section id="story" class="center">
+    <span class="section-tag">БӘРІ ОСЫ ЖЕРДЕН БАСТАЛДЫ</span>
+    <h2 class="section-title">Уақыт өтеді, <em>естелік қалады.</em></h2>
+    <p class="section-subtitle">Кейбір күндер күнтізбеде ғана қалмайды. Олар жүректе өз орнын табады.</p>
+    <div class="timer-wrapper">
+      <div class="timer-label">БІРГЕ ӨТКІЗГЕН УАҚЫТЫМЫЗ</div>
+      <div class="timer-grid">
+        <div class="timer-box"><span class="timer-num" id="months">00</span><span class="timer-unit">АЙ</span></div>
+        <div class="timer-box"><span class="timer-num" id="days">00</span><span class="timer-unit">КҮН</span></div>
+        <div class="timer-box"><span class="timer-num" id="hours">00</span><span class="timer-unit">САҒАТ</span></div>
+        <div class="timer-box"><span class="timer-num" id="minutes">00</span><span class="timer-unit">МИНУТ</span></div>
+        <div class="timer-box"><span class="timer-num" id="seconds">00</span><span class="timer-unit">СЕКУНД</span></div>
+      </div>
+      <div class="timer-since">03 қазан 2026 жылдан бері ♡</div>
+    </div>
+    <div class="milestones-stack">
+      <div class="milestone-card"><span class="milestone-date">26.08.2026</span><h3 class="milestone-title">Алғашқы танысқан күн</h3><p class="milestone-desc">Екі жолдың тоғысқан сәті.</p></div>
+      <div class="milestone-card"><span class="milestone-date">03.10.2026</span><h3 class="milestone-title">Ортақ тарихымыздың бастауы</h3><p class="milestone-desc">Жаңа естеліктерге басталған күн.</p></div>
+    </div>
+  </section>
+  <section class="center" id="time">
+    <div class="distance-card">
+      <span class="section-tag">ҚАНША ШАҚЫРЫМ БОЛСА ДА</span>
+      <h2 class="section-title">Екі қала, <em>бір жүрек.</em></h2>
+      <p class="section-subtitle" style="margin-bottom: 14px;">Арамызда қанша шақырым болса да, жүрегіміз бір-біріне жақын.</p>
+      <div id="map" class="map-frame"></div>
+      <div class="cities-summary">
+        <div class="city-col"><div class="city-pink-dot"></div><div class="city-title">Алматы</div><div class="city-person">Ербол</div></div>
+        <div class="km-center">≈ 1 200 км ♥</div>
+        <div class="city-col"><div class="city-pink-dot"></div><div class="city-title">Қызылорда</div><div class="city-person">Жанель</div></div>
+      </div>
+    </div>
+  </section>
+  <section class="center">
+    <span class="section-tag">БІЗДІҢ СӘТТЕР</span>
+    <h2 class="section-title">Естеліктер <em>альбомы</em></h2>
+    <p class="section-subtitle">Қарапайым сәттердің өзі біз үшін ерекше.</p>
+    <div class="album-grid" id="albumGrid">
+      <div class="photo-card"><div class="photo-frame"><img data-index="1" alt="Жанға жақын сәт"></div><div class="photo-caption">Жанға жақын сәт</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="2" alt="Саған арналған гүлдер"></div><div class="photo-caption">Саған арналған гүлдер</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="3" alt="Қол ұстасқан әр сәт"></div><div class="photo-caption">Қол ұстасқан әр сәт</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="4" alt="Кешкі сапарлар"></div><div class="photo-caption">Кешкі сапарлар</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="5" alt="Бірге жүрген жолдар"></div><div class="photo-caption">Бірге жүрген жолдар</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="6" alt="Жылы естелік"></div><div class="photo-caption">Жылы естелік</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="7" alt="Кішкентай қуаныштар"></div><div class="photo-caption">Кішкентай қуаныштар</div></div>
+      <div class="photo-card"><div class="photo-frame"><img data-index="8" alt="Тағы бір әдемі күн"></div><div class="photo-caption">Тағы бір әдемі күн</div></div>
+    </div>
+  </section>
+  <section class="center">
+    <span class="section-tag">ЖҮРЕКТЕН ШЫҚҚАН СӨЗ</span>
+    <h2 class="section-title">Саған <em>арналған хат</em> ♡</h2>
+    <div class="letter-box">
+      <span class="letter-flower">✿</span>
+      <p class="letter-text">Кейбір адамдар өміріңе жай ғана келмейді. Олар күндеріңе мағына, жүрегіңе жылулық сыйлайды. Біздің әрбір ортақ сәтіміз — бағалы естелік. Ал алда әлі талай әдемі күндер бар деп сенемін.</p>
+      <div class="letter-sign">Ізгі сезіммен, Ербол ♥</div>
+      <button class="surprise-btn" id="openSurprise">Кішкентай тосынсыйды ашу ✨</button>
+    </div>
+  </section>
+  <footer>ЕРБОЛ ♥ ЖАНЕЛЬ · БІЗДІҢ КІШКЕНТАЙ ӘЛЕМІМІЗ</footer>
+  <div class="modal-backdrop" id="surpriseModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeSurprise">×</button>
+      <div style="font-size: 2rem; color: #C62828; margin-bottom: 12px;">♥</div>
+      <h3 class="serif" style="font-size: 1.8rem; color: #5D4037; margin-bottom: 12px;">Саған арналған сөз</h3>
+      <p style="font-size: 1.05rem; color: #111111;">Сен бар жерде — менің ең әдемі естеліктерім бар. ♥</p>
+    </div>
+  </div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const almaty = [43.238949, 76.889709];
+    const kyzylorda = [44.848831, 65.482269];
+    const map = L.map("map", { center: [44.2, 71.0], zoom: 5, zoomControl: true, scrollWheelZoom: false });
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "&copy; OpenStreetMap contributors" }).addTo(map);
+    const pulseIcon = L.divIcon({ className: "", html: '<div class="pulse-dot"></div>', iconSize: [20,20], iconAnchor: [10,10] });
+    L.marker(almaty, { icon: pulseIcon }).addTo(map).bindPopup("<b>Алматы — Ербол ♥</b>");
+    L.marker(kyzylorda, { icon: pulseIcon }).addTo(map).bindPopup("<b>Қызылорда — Жанель ♥</b>");
+    function getCurvePoints(p1, p2, bend){
+      const pts = [];
+      const midLat = (p1[0]+p2[0])/2 + bend;
+      const midLng = (p1[1]+p2[1])/2;
+      for(let t=0; t<=1; t+=0.05){
+        const lat = (1-t)*(1-t)*p1[0] + 2*(1-t)*t*midLat + t*t*p2[0];
+        const lng = (1-t)*(1-t)*p1[1] + 2*(1-t)*t*midLng + t*t*p2[1];
+        pts.push([lat,lng]);
+      }
+      return pts;
+    }
+    const curvePts = getCurvePoints(almaty, kyzylorda, 2.2);
+    L.polyline(curvePts, { color: "#d95b78", weight: 3, dashArray: "8, 8", opacity: 0.9 }).addTo(map);
+    const last = curvePts[curvePts.length-1];
+    const prev = curvePts[curvePts.length-4];
+    const angle = Math.atan2(last[1]-prev[1], last[0]-prev[0]) * 180 / Math.PI;
+    const arrowIcon = L.divIcon({ className:"", html: `<div style="font-size:28px; transform: rotate(${angle+45}deg); line-height:1;">➤</div>`, iconSize:[28,28], iconAnchor:[14,14] });
+    const arrowPos = curvePts[curvePts.length-2];
+    L.marker(arrowPos, { icon: arrowIcon, interactive:false }).addTo(map);
+    const midIdx = Math.floor(curvePts.length/2);
+    const heartPos = curvePts[midIdx];
+    const heartIcon = L.divIcon({ className:"heart-marker", html:'<div class="heart-beat">❤️</div>', iconSize:[40,40], iconAnchor:[20,20] });
+    L.marker(heartPos, { icon: heartIcon, interactive:false }).addTo(map);
+    map.fitBounds([almaty, kyzylorda], { padding: [40, 40] });
+    document.querySelectorAll("#albumGrid img[data-index]").forEach((img) => {
+      const i = img.getAttribute("data-index");
+      const candidates = [`photo${i}.jpg`, `photo${i}.jpeg`, `photo${i}.png`, `photo${i}.webp`, `${i}.jpg`, `${i}.jpeg`, `${i}.png`, `${i}.webp`, `images/photo${i}.jpg`, `images/${i}.jpg`, `img/${i}.jpg`];
+      let idx = 0;
+      function tryNext(){ if(idx>=candidates.length){ img.parentElement.style.display="none"; return; } img.src=candidates[idx++]; }
+      img.onerror = tryNext; tryNext();
+    });
+    const startDate = new Date("2026-10-03T00:00:00");
+    function updateTimer(){
+      const now = new Date(); let diff = Math.max(0, now - startDate);
+      const totalSeconds = Math.floor(diff/1000); const totalMinutes = Math.floor(totalSeconds/60); const totalHours = Math.floor(totalMinutes/60); const totalDays = Math.floor(totalHours/24);
+      document.getElementById("months").textContent = String(Math.floor(totalDays/30)).padStart(2,"0");
+      document.getElementById("days").textContent = String(totalDays%30).padStart(2,"0");
+      document.getElementById("hours").textContent = String(totalHours%24).padStart(2,"0");
+      document.getElementById("minutes").textContent = String(totalMinutes%60).padStart(2,"0");
+      document.getElementById("seconds").textContent = String(totalSeconds%60).padStart(2,"0");
+    }
+    updateTimer(); setInterval(updateTimer,1000);
+    const modal = document.getElementById("surpriseModal");
+    document.getElementById("openSurprise").addEventListener("click", ()=>modal.classList.add("open"));
+    document.getElementById("closeSurprise").addEventListener("click", ()=>modal.classList.remove("open"));
+    modal.addEventListener("click",(e)=>{ if(e.target===modal) modal.classList.remove("open"); });
+    const musicBtn = document.getElementById("musicBtn");
+    const bgMusic = document.getElementById("bgMusic");
+    musicBtn.addEventListener("click", ()=>{ if(bgMusic.paused){ bgMusic.play().catch(()=>{}); musicBtn.classList.add("playing"); } else { bgMusic.pause(); musicBtn.classList.remove("playing"); } });
+  </script>
+</body>
+</html>
