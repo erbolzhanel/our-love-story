@@ -51,229 +51,76 @@ footer{text-align:center;padding:24px 10px;background:#fff0e9;color:#9c7065;font
 }
 
 
-/* Hero және атаулардың жаңартылған көркем стилі */
-.hero-photo{object-position:68% center;filter:saturate(1.08) contrast(1.04)}
+/* ERBOL & ZHANEL — wine, gold and warm ivory theme */
+:root{
+ --cream:#f8edda; --ink:#f5e8d3; --muted:#d5b9a8;
+ --pink:#e8a0ad; --gold:#d8b36a;
+ --wine:#35101f; --wine-deep:#230a15; --wine-soft:#4a172b;
+}
+body{background:var(--wine-deep);color:var(--cream)}
+.music-button{background:#4a172be8;border:1px solid #d8b36a;color:#f5e8d3}
+.music-button.playing{background:#d8b36a;color:#35101f}
+.hero{background:#35101f}
 .hero-shade{
- background:
- linear-gradient(90deg,rgba(28,18,24,.78) 0%,rgba(38,22,28,.58) 42%,rgba(38,22,28,.12) 76%,transparent 100%),
- linear-gradient(0deg,rgba(25,15,20,.34),transparent 38%);
+ background:linear-gradient(90deg,#260b18f2 0%,#35101fdc 42%,#35101f65 75%,#35101f20 100%),
+ linear-gradient(0deg,#230a1570,transparent 42%);
 }
-.hero-content{
- width:min(560px,58%);margin-left:7%;text-align:left;
- padding:30px 28px 34px;border-left:2px solid rgba(230,190,135,.9);
- background:linear-gradient(90deg,rgba(30,20,25,.30),rgba(30,20,25,0));
-}
-.hero-kicker{
- color:#f8dfbd;font:700 clamp(13px,1.7vw,17px) Manrope,sans-serif;
- letter-spacing:.19em;margin:0 0 13px;text-shadow:0 2px 12px #21151a;
-}
-.name-heart{font-size:.9em;margin:0 5px}
-.hero-divider{color:#e8bd83;letter-spacing:.23em;font-size:15px;margin:0 0 22px;text-shadow:0 2px 12px #21151a}
-h1{color:#fff4e6;text-shadow:0 3px 22px rgba(20,10,15,.45);font-size:clamp(64px,9vw,108px);line-height:.86;letter-spacing:-.025em}
-h1 em{color:#f0b6a9;text-shadow:0 3px 20px rgba(20,10,15,.35)}
-h1 strong{color:#e9c28d}
-.hero-sub{color:#fff0df;font-size:clamp(16px,2vw,20px);text-shadow:0 2px 12px #21151a;max-width:420px;line-height:1.4}
-.scroll-cue{border-color:#e8bd83;color:#fff1df;background:#ffffff12}
-.hero-bottom{color:#fff0df;text-shadow:0 2px 10px #21151a}
-.story-start{padding:28px 14px 18px;margin-top:8px;border-top:1px solid #e9c8b6}
-.story-start h3{font-size:clamp(29px,5vw,40px);color:#754334;margin:0 0 15px}
-.couple-names{gap:13px;margin:7px 0 13px;font:700 clamp(18px,3.6vw,25px) Manrope,sans-serif;letter-spacing:.12em;color:#8a503d}
-.couple-names b{font-size:20px;font-weight:400;text-shadow:none}
-.story-rule{display:flex;align-items:center;justify-content:center;gap:14px;max-width:300px;margin:0 auto 13px;color:#c18a58}
-.story-rule span{height:1px;flex:1;background:linear-gradient(90deg,transparent,#c18a58)}
-.story-rule span:last-child{background:linear-gradient(90deg,#c18a58,transparent)}
-.story-rule b{font-size:18px;line-height:1}
-.story-start>p{font-size:17px}
-.milestone-date{font-size:clamp(52px,9vw,76px);color:#8b503c}
-.milestone-card h3{color:#754334}
-.music-button{cursor:pointer;display:grid;place-items:center;border:1px solid rgba(255,240,220,.9);background:rgba(39,25,29,.55);color:#fff1df;box-shadow:0 8px 28px rgba(20,10,15,.22)}
-.music-button.playing{background:#bd765f;color:#fff}
+.hero-top{color:#f8edda}
+.hero-top span,.hero-bottom span,footer span{color:#e5bd70}
+.hero-content{width:min(570px,58%);margin-left:7%;text-align:center}
+.hero-kicker,.eyebrow{color:#e5bd70}
+.hero-title{font-size:clamp(48px,7vw,82px);line-height:.98;font-weight:500;color:#fff2dc;margin:24px 0}
+.hero-title em{display:block;color:#e8b7a8;font-style:italic;margin-top:8px}
+.hero-sub{color:#f1dfca;font-size:20px;line-height:1.45}
+.scroll-cue{border-color:#d8b36a;color:#f8edda}
+.section{color:#f8edda}
+.section h2,h2{color:#f8edda}
+h2 span{color:#e5bd70}
+h2 em{color:#e8a0ad}
+.section-lead{color:#d7b9a9}
+.time-section{background:linear-gradient(145deg,#35101f,#48172c 60%,#2a0b19)}
+.time-card{background:#f8edda12;border:1px solid #d8b36a66;box-shadow:0 16px 45px #16050d66}
+.time-heading{color:#e5bd70}
+.clock-unit{border-color:#d8b36a35}
+.clock-unit strong{color:#f8edda}
+.clock-unit span,.since{color:#e8c6b3}
+.milestone-card{background:linear-gradient(135deg,#512035,#35101f);border:1px solid #d8b36a88;box-shadow:0 14px 38px #16050d66}
+.milestone-date{color:#f8edda}
+.milestone-date span{color:#e5bd70}
+.milestone-card h3{color:#f8edda}
+.milestone-card p{color:#dfc4b4}
+.map-section{background:linear-gradient(145deg,#2a0b19,#43152a)}
+.map-card{background:#f8edda0d;border:1px solid #d8b36a77}
+.map-legend b{color:#f8edda;font-size:clamp(18px,3vw,25px)}
+.map-legend small{color:#e2c5b4}
+.map-distance{color:#e5bd70}
+.map-note{color:#d7b9a9}
+.gallery-section{background:#35101f}
+.gallery figure{background:#4a172b;box-shadow:0 8px 24px #16050d66}
+.letter-section{background:linear-gradient(145deg,#48172c,#2a0b19)}
+.letter-card{background:linear-gradient(135deg,#f8edda,#ead4bd);color:#35101f;border:1px solid #d8b36a;box-shadow:0 15px 40px #16050d77}
+.letter-card p{color:#4b2630}
+.letter-flower{color:#a84d68}
+.sign{color:#8b4c52}
+.surprise-btn{background:linear-gradient(120deg,#b17a3d,#e0b967);color:#2b0b18;box-shadow:0 8px 22px #16050d55}
+.surprise-message{color:#f0c5b7}
+footer{background:#210914;color:#d8bda9}
 @media(max-width:650px){
- .hero{height:92svh;min-height:700px}
- .hero-photo{object-position:68% center}
- .hero-shade{
-  background:
-  linear-gradient(90deg,rgba(25,16,22,.78) 0%,rgba(30,18,24,.56) 55%,rgba(30,18,24,.08) 100%),
-  linear-gradient(0deg,rgba(25,15,20,.30),transparent 42%);
- }
- .hero-content{width:82%;max-width:370px;margin:78px 0 0 5%;padding:24px 16px 26px;text-align:left}
- .hero-kicker{font-size:12px;letter-spacing:.13em}
- .hero-divider{font-size:13px;margin-bottom:18px}
- h1{font-size:clamp(54px,14vw,78px);line-height:.9}
- .hero-sub{font-size:16px;max-width:265px;margin-top:19px}
- .hero-top{display:none}
- .story-start{padding-top:25px}
- .couple-names{font-size:18px;letter-spacing:.08em}
+ .hero-shade{background:linear-gradient(90deg,#260b18ed 0%,#35101fca 56%,#35101f45 100%),linear-gradient(0deg,#230a1560,transparent 42%)}
+ .hero-content{width:82%;max-width:390px;margin:100px auto 0;text-align:center}
+ .hero-title{font-size:clamp(43px,11vw,65px)}
+ .hero-sub{font-size:17px}
+ .milestones{grid-template-columns:1fr}
 }
+.ambient-effects{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:8}
+.ambient-particle{position:absolute;left:var(--x);top:110%;opacity:0;color:var(--particle,#e5bd70);font-family:Georgia,serif;
+ animation:ambient-rise var(--duration,18s) linear var(--delay,0s) infinite;filter:drop-shadow(0 0 7px currentColor)}
+@keyframes ambient-rise{
+ 0%{transform:translate3d(0,0,0) rotate(0deg) scale(.75);opacity:0}
+ 10%{opacity:var(--opacity,.55)}
+ 85%{opacity:var(--opacity,.55)}
+ 100%{transform:translate3d(var(--drift,35px),-125vh,0) rotate(250deg) scale(1.15);opacity:0}
+}
+@media(prefers-reduced-motion:reduce){.ambient-particle{display:none}}
 
-.story-date{font:600 clamp(30px,5vw,42px) 'Cormorant Garamond',serif;letter-spacing:.08em;color:#bd805c;margin:0 0 12px;font-variant-numeric:tabular-nums}
-
-
-/* Басты беттегі жаңа мәтін иерархиясы */
-.hero-kicker{
- font-family:Manrope,sans-serif;font-weight:700;
- letter-spacing:.24em;font-size:clamp(12px,1.5vw,15px);
- color:#f5d7ad;margin-bottom:15px
-}
-.name-heart{color:#e9bd82;font-size:1.15em}
-.hero-divider{font-family:'Cormorant Garamond',serif;font-size:17px;
- letter-spacing:.22em;color:#e7bd87;margin-bottom:24px}
-h1.hero-poem{
- font-family:'Cormorant Garamond',serif;
- font-size:clamp(52px,7.4vw,88px);font-weight:500;
- line-height:.91;letter-spacing:-.035em;
- color:#fff5e9;margin:0 0 20px;
-}
-h1.hero-poem span{font-weight:500;color:#fff5e9}
-h1.hero-poem em{font-weight:600;font-style:italic;color:#efb9a9}
-h1.hero-poem strong{font-weight:600;color:#f0d2a7}
-h1.hero-poem .last-line{display:inline-block;color:#fff5e9}
-.hero-sub{
- font-family:Manrope,sans-serif;font-weight:400;
- font-size:clamp(14px,1.6vw,18px);line-height:1.7;
- letter-spacing:.015em;color:#fff0df;margin-top:0;
-}
-.hero-bottom{font-family:Manrope,sans-serif;letter-spacing:.22em;font-size:11px}
-.hero-bottom span{color:#e8bd83;padding:0 12px}
-@media(max-width:650px){
- .hero-content{width:86%;max-width:390px;margin:65px 0 0 5%;padding:22px 14px 24px}
- h1.hero-poem{font-size:clamp(47px,12.4vw,66px);line-height:.94;letter-spacing:-.025em}
- .hero-kicker{font-size:11px;letter-spacing:.19em}
- .hero-divider{font-size:14px;margin-bottom:20px}
- .hero-sub{font-size:14px;line-height:1.65;max-width:275px}
-}
-
-
-/* Екі бірдей жеке баннер және анық, қанық түстер */
-.milestones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:900px;margin:32px auto 0;align-items:stretch}
-.milestone-card,.story-start{
- min-height:220px;display:flex;flex-direction:column;justify-content:center;align-items:center;
- text-align:center;padding:30px 22px;border-radius:24px;position:relative;overflow:hidden;
- border:1px solid #d8a76e;
- background:linear-gradient(145deg,#fff9ef 0%,#f9dfd4 55%,#f2c5b5 100%);
- box-shadow:0 16px 38px rgba(112,55,38,.16),inset 0 0 0 5px rgba(255,255,255,.48);
-}
-.milestone-card:before,.story-start:before{
- content:"✧";position:absolute;top:13px;right:18px;color:#c17a38;font-size:23px;opacity:.85
-}
-.milestone-card:after,.story-start:after{
- content:"✧";position:absolute;bottom:12px;left:18px;color:#c17a38;font-size:18px;opacity:.7
-}
-.milestone-date{font-family:'Cormorant Garamond',serif;font-size:clamp(38px,5vw,58px);font-weight:700;line-height:1.05;letter-spacing:.04em;color:#71351f;text-shadow:0 1px 0 #fff}
-.milestone-date span{color:#bd633f}
-.milestone-card h3,.story-start h3{
- font-family:'Cormorant Garamond',serif;font-size:clamp(23px,3vw,30px);font-weight:700;
- line-height:1.12;color:#612c27;margin:14px 0 8px
-}
-.milestone-card p,.story-start>p{font-family:Manrope,sans-serif;font-size:14px;font-weight:600;color:#874d3d;margin:0;line-height:1.55}
-.story-start{margin:0;border:1px solid #d8a76e}
-.story-start .milestone-date{order:0}
-.story-start h3{order:1}
-.story-start>p{order:2}
-.story-start .couple-names,.story-start .story-rule{display:none!important}
-
-/* Көзге анық түсетін негізгі палитра */
-:root{--ink:#542c2b;--accent:#b85f48;--gold:#bd8747}
-body{color:#542c2b;background:#fff8f0}
-.section h2{color:#542c2b}
-.section h2 span{color:#7d3e35}
-.section h2 em{color:#b85f48}
-.eyebrow{color:#a44d3c;font-weight:800;letter-spacing:.18em}
-.section-lead{color:#76504a}
-.time-card{background:linear-gradient(135deg,#63372f,#8d4a3d 60%,#a95f4b);color:#fff8ef;border:1px solid #d8a76e;box-shadow:0 18px 40px #713b322b}
-.time-heading,.clock-unit span,.since{color:#ffe8d2}
-.clock-unit strong{color:#fff}
-.music-button{border:1px solid #f3d4a5;background:#713d34;color:#fff4e5}
-
-/* Жеңіл анимациялық жұлдыздар, жүрекшелер және қар ұлпалары */
-.ambient-effects{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden}
-.ambient-particle{position:absolute;top:-12vh;left:var(--x);font-size:var(--size);color:var(--tone);
- opacity:0;filter:drop-shadow(0 2px 5px rgba(160,95,75,.18));
- animation:ambient-fall var(--duration) linear var(--delay) infinite}
-.ambient-particle.star{animation-name:ambient-drift; text-shadow:0 0 12px currentColor}
-.ambient-particle.heart{font-size:calc(var(--size)*.82)}
-@keyframes ambient-fall{
- 0%{transform:translate3d(0,-8vh,0) rotate(0deg);opacity:0}
- 12%{opacity:.72}
- 85%{opacity:.5}
- 100%{transform:translate3d(var(--drift),112vh,0) rotate(260deg);opacity:0}
-}
-@keyframes ambient-drift{
- 0%{transform:translate3d(0,-8vh,0) rotate(0deg) scale(.7);opacity:0}
- 18%{opacity:.72}
- 55%{transform:translate3d(var(--drift),48vh,0) rotate(100deg) scale(1.1);opacity:.6}
- 100%{transform:translate3d(calc(var(--drift)*-1),112vh,0) rotate(220deg) scale(.75);opacity:0}
-}
-@media(max-width:650px){
- .milestones{grid-template-columns:1fr;gap:16px;margin-top:24px}
- .milestone-card,.story-start{min-height:190px;padding:26px 18px}
- .milestone-date{font-size:clamp(42px,11vw,56px)}
- .milestone-card h3,.story-start h3{font-size:26px}
- .ambient-effects{opacity:.8}
-}
-@media(prefers-reduced-motion:reduce){
- .ambient-particle{animation:none!important;display:none}
-}
-
-
-/* FINAL DESIGN: strong plum, berry and champagne palette */
-:root{--ink:#3e2039;--muted:#76516e;--pink:#d94f83;--gold:#d6a65d}
-body{background:#fff8f3;color:#3e2039}
-.hero{background:#321a35}
-.hero-shade{background:linear-gradient(90deg,rgba(34,17,39,.83) 0%,rgba(49,23,49,.64) 48%,rgba(49,23,49,.10) 100%),linear-gradient(0deg,rgba(27,13,31,.35),transparent 45%)}
-.hero-content{width:min(600px,86%);max-width:600px;margin:0 auto;text-align:center;padding:28px 22px;background:rgba(34,17,39,.20);border:1px solid rgba(239,205,159,.34);border-radius:26px;backdrop-filter:blur(2px)}
-.hero-kicker{font:700 clamp(13px,2vw,17px) Manrope,sans-serif;letter-spacing:.22em;color:#f6d9ad;margin:0 0 24px;text-shadow:0 2px 12px #160d1a}
-.name-heart{color:#f0c27b}
-h1.hero-poem{font-family:'Cormorant Garamond',serif;font-size:clamp(52px,9vw,90px);line-height:.96;letter-spacing:-.02em;margin:0 0 22px;color:#fff8f0;text-shadow:0 3px 22px #160d1a}
-h1.hero-poem span{color:#fff8f0}
-h1.hero-poem em{color:#ffb7cf}
-h1.hero-poem strong{color:#f1cb8d}
-h1.hero-poem .last-line{color:#fff8f0}
-.hero-sub{font:500 clamp(15px,2vw,19px)/1.6 Manrope,sans-serif;color:#fff0df;margin:0}
-.scroll-cue{border-color:#f1cb8d;color:#fff5e9}
-.hero-bottom{color:#f5dcb8}
-.section{color:#3e2039}
-.time-section{background:linear-gradient(180deg,#fff7f1 0%,#f9e7f0 100%)}
-.time-card{background:linear-gradient(135deg,#482642,#713455 65%,#963f62);border:1px solid #d6a65d;box-shadow:0 18px 42px #48264230}
-.time-heading,.clock-unit span,.since{color:#f8dfc6}
-.clock-unit strong{color:#fff8f1}
-.eyebrow{color:#a43d69}
-h2{color:#45213d}
-h2 span{color:#8d3c68}
-h2 em{color:#d94f83}
-.section-lead{color:#76516e}
-.milestones{display:grid;grid-template-columns:1fr;gap:22px;max-width:760px;margin:32px auto 0}
-.milestone-card{
- min-height:190px;padding:28px 22px;border-radius:25px;text-align:center;
- display:flex;flex-direction:column;justify-content:center;align-items:center;
- background:linear-gradient(135deg,#fffdf9 0%,#f9e5ee 55%,#f4d4e2 100%);
- border:1px solid #d9a5bd;box-shadow:0 16px 36px rgba(81,35,65,.13),inset 0 0 0 4px rgba(255,255,255,.62);
- position:relative;overflow:hidden
-}
-.milestone-card:before{content:"✧";position:absolute;top:13px;right:19px;color:#bd8a48;font-size:24px}
-.milestone-card:after{content:"✦";position:absolute;bottom:12px;left:19px;color:#bd8a48;font-size:17px}
-.milestone-date{font:700 clamp(44px,8vw,64px)/1 'Cormorant Garamond',serif;letter-spacing:.06em;color:#73345c}
-.milestone-card h3{font:700 clamp(25px,4vw,32px)/1.1 'Cormorant Garamond',serif;color:#49213f;margin:13px 0 7px}
-.milestone-card p{font:500 16px/1.5 Manrope,sans-serif;color:#79536e;margin:0}
-.story-start{display:contents}
-.music-button{background:#482642;color:#fff4e7;border:1px solid #e8c68e}
-footer{background:#321a35;color:#f8dfc6}
-@media(max-width:650px){
- .hero{min-height:690px;height:94svh}
- .hero-photo{object-position:68% center}
- .hero-content{width:88%;padding:25px 16px;margin:0 auto}
- h1.hero-poem{font-size:clamp(45px,11.5vw,66px);line-height:.98}
- .hero-kicker{font-size:12px;letter-spacing:.17em}
- .hero-sub{font-size:14px}
- .milestone-card{min-height:180px;padding:25px 16px}
- .milestone-date{font-size:clamp(43px,11vw,57px)}
-}
-
-/* Visible floating stars, hearts and snow; behind content, above background */
-.ambient-effects{position:fixed;inset:0;z-index:12;pointer-events:none;overflow:hidden}
-.ambient-particle{position:absolute;top:-10vh;left:var(--x);font-size:var(--size);color:var(--tone);opacity:0;
- text-shadow:0 0 10px currentColor;animation:ambient-fall var(--duration) linear var(--delay) infinite}
-.ambient-particle.star{filter:drop-shadow(0 0 7px #f4d18c)}
-.ambient-particle.heart{filter:drop-shadow(0 0 6px #e88aaa)}
-.ambient-particle.snow{filter:drop-shadow(0 0 7px #b7d9ef)}
-@keyframes ambient-fall{0%{transform:translate3d(0,-10vh,0) rotate(0);opacity:0}12%{opacity:.82}85%{opacity:.68}100%{transform:translate3d(var(--drift),112vh,0) rotate(300deg);opacity:0}}
+.milestones .milestone-card{min-height:190px;display:flex;flex-direction:column;justify-content:center}

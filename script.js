@@ -14,43 +14,17 @@ function updateCounter(){
 }
 updateCounter();setInterval(updateCounter,1000);
 const music=$("loveMusic"),musicToggle=$("musicToggle");
-function setMusicState(isPlaying){
- musicToggle.textContent=isPlaying?"Ⅱ":"♫";
- musicToggle.classList.toggle("playing",isPlaying);
- musicToggle.setAttribute("aria-label",isPlaying?"Әуенді тоқтату":"Әуенді қосу");
- musicToggle.title=isPlaying?"Әуенді тоқтату":"Әуенді қосу";
-}
-musicToggle.addEventListener("click",async()=>{
- if(!music) return;
- if(music.paused){
-  try{
-   // play() is called directly from the user's tap so mobile browsers allow playback.
-   await music.play();
-   setMusicState(true);
-  }catch(error){
-   console.error("Music playback failed:",error);
-   alert("Әуен қосылмады. GitHub-та sen-turaly.mp3 файлы index.html тұрған негізгі бумада бар екенін тексер.");
-   setMusicState(false);
-  }
- }else{
-  music.pause();
-  setMusicState(false);
- }
-});
-music.addEventListener("play",()=>setMusicState(true));
-music.addEventListener("pause",()=>setMusicState(false));
-music.addEventListener("ended",()=>{music.currentTime=0;setMusicState(false);});
-music.addEventListener("error",()=>{
- console.error("Audio file could not be loaded:",music.currentSrc);
- setMusicState(false);
-});
+musicToggle.addEventListener("click",async()=>{if(music.paused){try{await music.play();musicToggle.textContent="Ⅱ";musicToggle.classList.add("playing");}catch(e){alert("Әуен ашылмады. sen-turaly.mp3 файлы негізгі бумада тұрғанын тексер.");}}else{music.pause();musicToggle.textContent="♫";musicToggle.classList.remove("playing");}});
+music.addEventListener("ended",()=>{musicToggle.textContent="♫";musicToggle.classList.remove("playing");});
 if(window.L&&$("loveMap")){
  const a=[43.2389,76.8897],k=[44.8488,65.4823],map=L.map("loveMap",{scrollWheelZoom:false});
  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:'&copy; OpenStreetMap contributors',maxZoom:18}).addTo(map);
  map.fitBounds(L.latLngBounds(a,k).pad(.4));
  const icon=L.divIcon({className:"",html:'<span style="display:block;width:18px;height:18px;border:4px solid white;border-radius:50%;background:#e85d86;box-shadow:0 2px 10px #6b332b80"></span>',iconSize:[18,18],iconAnchor:[9,9]});
  L.marker(a,{icon}).addTo(map).bindPopup("<b>Алматы</b><br>Ербол");L.marker(k,{icon}).addTo(map).bindPopup("<b>Қызылорда</b><br>Жанель");
- L.polyline([a,k],{color:"#e85d86",weight:3,dashArray:"8 9"}).addTo(map);
+ L.polyline([a,k],{color:"#d8b36a",weight:3,dashArray:"5 10",opacity:.95}).addTo(map);
+ const movingStar=L.marker(a,{icon:L.divIcon({className:"route-star",html:'<span>✦</span>',iconSize:[22,22],iconAnchor:[11,11]})}).addTo(map);
+ let step=0;setInterval(()=>{step=(step+1)%101;movingStar.setLatLng([a[0]+(k[0]-a[0])*step/100,a[1]+(k[1]-a[1])*step/100]);},90);
 }
 const box=$("lightbox"),big=$("lightboxImage"),caption=$("lightboxCaption");
 document.querySelectorAll(".gallery figure").forEach(fig=>fig.addEventListener("click",()=>{const img=fig.querySelector("img");big.src=img.src;big.alt=img.alt;caption.textContent=fig.querySelector("figcaption").textContent;box.classList.add("open");}));
@@ -59,26 +33,32 @@ $("closeLightbox").addEventListener("click",closeBox);box.addEventListener("clic
 $("surpriseBtn").addEventListener("click",()=>{$("surpriseMessage").hidden=false;$("surpriseBtn").textContent="Саған әрдайым ♥";});
 
 
-
-// Анимациялық жұлдыздар, жүрекшелер және қар ұлпалары
-(function(){
- const layer=document.getElementById("ambientEffects");
+// Subtle decorative illustrations (not emoji characters).
+(function addAmbientDecor(){
+ const layer=document.querySelector(".ambient-effects");
  if(!layer || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
- const symbols=[
-  ["✦","star","#f3c66f"],["✧","star","#ffe2a8"],
-  ["♥","heart","#f08db0"],["❄","snow","#c7e8f7"],["❅","snow","#e8f5ff"]
+ const shapes=[
+  {glyph:"♥",color:"#e8a0ad",size:17},
+  {glyph:"✧",color:"#e5bd70",size:22},
+  {glyph:"❄",color:"#eadccf",size:17},
+  {glyph:"❋",color:"#e6a7b4",size:19},
+  {glyph:"♫",color:"#d8b36a",size:18},
+  {glyph:"✦",color:"#f2d9a0",size:16},
+  {glyph:"❧",color:"#b9c99c",size:24}
  ];
- for(let i=0;i<32;i++){
-  const [symbol,kind,color]=symbols[i%symbols.length];
-  const el=document.createElement("span");
-  el.className="ambient-particle "+kind;
-  el.textContent=symbol;
-  el.style.setProperty("--x",Math.random()*100+"%");
-  el.style.setProperty("--size",12+Math.random()*17+"px");
-  el.style.setProperty("--tone",color);
-  el.style.setProperty("--duration",12+Math.random()*15+"s");
-  el.style.setProperty("--delay",-Math.random()*25+"s");
-  el.style.setProperty("--drift",-55+Math.random()*110+"px");
+ for(let i=0;i<23;i++){
+  const shape=shapes[i%shapes.length],el=document.createElement("span");
+  el.className="ambient-particle";el.textContent=shape.glyph;
+  el.style.setProperty("--x",(Math.random()*100)+"%");
+  el.style.setProperty("--duration",(16+Math.random()*18)+"s");
+  el.style.setProperty("--delay",(-Math.random()*30)+"s");
+  el.style.setProperty("--drift",(-45+Math.random()*90)+"px");
+  el.style.setProperty("--opacity",(0.22+Math.random()*.32).toFixed(2));
+  el.style.setProperty("--particle",shape.color);
+  el.style.fontSize=shape.size+"px";
   layer.appendChild(el);
  }
 })();
+
+music.addEventListener("pause",()=>{musicToggle.textContent="♫";musicToggle.classList.remove("playing");});
+music.addEventListener("play",()=>{musicToggle.textContent="Ⅱ";musicToggle.classList.add("playing");});
