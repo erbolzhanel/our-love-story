@@ -121,4 +121,62 @@ footer span{color:var(--rose);padding:0 7px}
 .music-player audio {
   width: 100%;
   height: 40px;
+}.music-player {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  max-width: 420px;
+  margin: 20px auto;
+  padding: 15px 22px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  border-radius: 50px;
+  color: #f3dfb2;
+}
+
+.music-button {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e8c76a, #b58b35);
+  color: #382719;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+}
+
+.music-info {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 4px;
+}
+
+.music-title {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.music-subtitle {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+.music-note {
+  font-size: 25px;
+  color: #e8c76a;
+  animation: musicPulse 1.5s infinite;
+}
+
+@keyframes musicPulse {
+  50% {
+    transform: scale(1.25);
+    opacity: 0.6;
+  }
+}
+
+.music-player audio {
+  display: none;
 }
