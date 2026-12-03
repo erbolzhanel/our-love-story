@@ -99,4 +99,21 @@ footer span{color:var(--rose);padding:0 7px}
 }
 @media(prefers-reduced-motion:reduce){
 *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}const music = document.getElementById("loveMusic");
+const musicToggle = document.getElementById("musicToggle");
+
+if (music && musicToggle) {
+  musicToggle.addEventListener("click", () => {
+    if (music.paused) {
+      music.play();
+      musicToggle.textContent = "Ⅱ";
+    } else {
+      music.pause();
+      musicToggle.textContent = "▶";
+    }
+  });
+
+  music.addEventListener("ended", () => {
+    musicToggle.textContent = "▶";
+  });
 }
