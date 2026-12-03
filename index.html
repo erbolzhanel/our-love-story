@@ -118,14 +118,30 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 .wish-card b{display:block;margin-top:10px;font-size:.82rem;color:#5D4037}
 .wish-card span{font-size:10px;letter-spacing:1px;color:#8a6f6a}
 .wish-wa-btn{flex:1;padding:14px 8px;border-radius:14px;border:none;font-weight:700;font-size:.85rem;cursor:pointer;color:#fff}
-.divider{display:flex;align-items:center;justify-content:center;gap:12px;max-width:660px;margin:34px auto 6px;padding:0 18px;position:relative;z-index:2}
-.divider::before,.divider::after{content:"";flex:1;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#ffb6c9,#d95b78,transparent)}
-.divider span{font-size:20px;line-height:1;filter:drop-shadow(0 2px 6px rgba(217,91,120,.4));animation:heartbeat 2s infinite}
-.divider small{font-family:'Caveat',cursive;font-size:1.5rem;color:#d95b78;line-height:1;white-space:nowrap}
-.divider-flower::before,.divider-flower::after{background:linear-gradient(90deg,transparent,#ffc2d1,#ff8fa3,transparent)}
-.divider-star::before,.divider-star::after{background:linear-gradient(90deg,transparent,#ffe27a,#c77dff,transparent)}
-.divider-music::before,.divider-music::after{background:linear-gradient(90deg,transparent,#a8d5a2,#ff8fa3,transparent)}
-.divider-wish::before,.divider-wish::after{background:linear-gradient(90deg,transparent,#ffd166,#d95b78,transparent)}
+/* ♥ ЖҮРЕК БӨЛГІШТЕР - ҮЛКЕН, КӨЗГЕ КӨРІНЕДІ */
+.divider{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;max-width:660px;margin:42px auto 12px;padding:20px 16px 18px;position:relative;z-index:2;background:linear-gradient(135deg,#fff0f3,#ffe9e6,#fff0f3);border-radius:28px;box-shadow:0 14px 30px rgba(217,91,120,.25);border:1.5px solid #ffd1dc;overflow:hidden}
+.divider::before{content:"♥ ♥ ♥";position:absolute;top:8px;left:0;right:0;text-align:center;font-size:12px;letter-spacing:18px;color:#ffb6c9;opacity:.8}
+.divider::after{content:"♥ ♥ ♥";position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:12px;letter-spacing:18px;color:#ffb6c9;opacity:.8}
+.divider span{font-size:52px;line-height:1;filter:drop-shadow(0 6px 14px rgba(217,91,120,.55));animation:heartbeat 1.6s infinite}
+.divider small{font-family:'Caveat',cursive;font-size:2.4rem;color:#d95b78;line-height:1;white-space:nowrap;background:#fff;padding:7px 26px;border-radius:999px;box-shadow:0 5px 14px rgba(217,91,120,.18);margin-top:6px;font-weight:700;border:1px solid #ffe9e6}
+.divider-chain{background:linear-gradient(135deg,#ffe9e6,#fff3d6,#ffe9e6)}
+.divider-double{background:linear-gradient(135deg,#ffd1dc,#ffe9e6,#ffd1dc)}
+.divider-star{background:linear-gradient(135deg,#e8d5ff,#ffe9e6,#d6f0ff)}
+.divider-music{background:linear-gradient(135deg,#d6ffe9,#ffe9e6,#ffd6e8)}
+.divider-wish{background:linear-gradient(135deg,#fff3d6,#ffe9e6,#ffd1dc)}
+/* 🫂 ҚҰШАҚТАУ */
+.hug-sec{max-width:920px;margin:0 auto;padding:10px 18px 28px;position:relative;z-index:2;text-align:center}
+.hug-card{background:linear-gradient(135deg,#fff0f3,#ffe9e6);border:1px solid #ffd1dc;border-radius:28px;padding:36px 22px;max-width:660px;margin:0 auto;box-shadow:0 16px 36px rgba(217,91,120,.20);position:relative;overflow:hidden}
+.hug-hearts{font-size:56px;line-height:1;animation:heartbeat 1.4s infinite;filter:drop-shadow(0 8px 16px rgba(217,91,120,.4))}
+.hug-btn{background:linear-gradient(135deg,#d95b78,#ff8fa3);color:#fff;border:none;padding:18px 36px;border-radius:999px;font-size:1.15rem;font-weight:700;cursor:pointer;box-shadow:0 12px 26px rgba(217,91,120,.45);margin:20px 0 10px;transition:.2s}
+.hug-btn:active{transform:scale(.94)}
+.hug-msg{min-height:76px;display:flex;align-items:center;justify-content:center;font-family:'Caveat',cursive;font-size:2.1rem;line-height:1.2;color:#5D4037;padding:8px 10px}
+.hug-count{font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:6px}
+.hug-overlay{position:fixed;inset:0;background:rgba(255,230,235,.92);display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px;z-index:1000;text-align:center}
+.hug-overlay.show{display:flex}
+.hug-overlay h2{font-size:2.6rem;line-height:1.1;color:#d95b78}
+.hug-overlay p{font-family:'Caveat',cursive;font-size:2rem;color:#5D4037;margin-top:10px}
+.hug-close{margin-top:22px;padding:14px 28px;border-radius:999px;border:none;background:#d95b78;color:#fff;font-size:1rem;font-weight:700;cursor:pointer;box-shadow:0 10px 22px rgba(217,91,120,.4)}
 .songs-sec{max-width:920px;margin:0 auto;padding:10px 18px 30px;position:relative;z-index:2;text-align:center}
 .song-card{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #ffd1dc;border-radius:20px;padding:14px;max-width:660px;margin:0 auto 14px;box-shadow:0 10px 26px rgba(217,91,120,.14);text-align:left;transition:.25s;cursor:pointer}
 .song-card:hover{transform:scale(1.02);box-shadow:0 14px 32px rgba(217,91,120,.25)}
@@ -159,7 +175,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 <img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/exportedLayer.png" class="hero-img-sub" alt="Екі қалада басталған ерекше сезім">
 <div class="pill">ALMATY ♥ QYZYLORDA</div>
 </header>
-<div class="divider"><span>♥</span><small>біздің тарих</small><span>♥</span></div>
+<div class="divider"><span>♥</span><small>біздің тарих</small></div>
 <section id="story">
 <span class="tag">БӘРІ ОСЫ ЖЕРДЕН БАСТАЛДЫ</span>
 <h2 class="title">Уақыт өтеді, <em>естелік қалады.</em></h2>
@@ -188,7 +204,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 </div>
 </section>
-<div class="divider divider-flower"><span>🌸</span><small>екі қала, бір жүрек</small><span>🌸</span></div>
+<div class="divider divider-double"><span>💞</span><small>екі қала, бір жүрек</small></div>
 <section id="time">
 <div class="card">
 <span class="tag">ҚАНША ШАҚЫРЫМ БОЛСА ДА</span>
@@ -202,7 +218,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 </div>
 </section>
-<div class="divider"><span>📸</span><small>естеліктер</small><span>📸</span></div>
+<div class="divider divider-chain"><span>♥♥♥</span><small>естеліктер</small></div>
 <section id="album-sec">
 <span class="tag">БІЗДІҢ СӘТТЕР</span>
 <h2 class="title">Естеліктер <em>альбомы</em></h2>
@@ -227,7 +243,26 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 <div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/IMG_2004.jpeg"><p>Мәңгі есте</p><span>♥ МӘҢГІ</span></div>
 </div>
 </section>
-<div class="divider divider-star"><span>✨</span><small>біздің аспанымыз</small><span>✨</span></div>
+<div class="divider divider-double"><span>🫂</span><small>мені құшақта</small></div>
+<div class="hug-sec">
+<div class="hug-card">
+<span class="tag">АЛЫС БОЛСАҚ ДА, ЖАҚЫНБЫЗ</span>
+<h2 class="title" style="margin-bottom:6px">Мені <em>құшақта 🫂</em></h2>
+<p class="sub" style="margin-bottom:0">Сағынғанда осыны бас, мен сені дәл қазір құшақтап тұрғандай сезінесің</p>
+<div class="hug-hearts">💞</div>
+<div class="hug-msg" id="hugMsg">Мені құшақтағың келе ме? ♥</div>
+<button class="hug-btn" id="hugBtn">🫂 Құшақтау</button>
+<div class="hug-count" id="hugCount">Бүгін 0 рет құшақталдың ♥</div>
+</div>
+</div>
+<div class="hug-overlay" id="hugOverlay">
+<div style="font-size:80px;animation:heartbeat 1s infinite">🫂</div>
+<div style="font-size:40px;margin-top:10px">❤️ 💖 💞</div>
+<h2>Сені қатты<br>құшақтап тұрмын!</h2>
+<p id="hugOverlayText">Сен менің ең жылы құшағымсың ♥</p>
+<button class="hug-close" onclick="document.getElementById('hugOverlay').classList.remove('show')">♥ Тағы құшақтау</button>
+</div>
+<div class="divider divider-star"><span>💖</span><small>біздің аспанымыз</small></div>
 <div class="sky-sec">
 <div class="sky-box" id="skyBox">
 <div class="sky-moon"></div>
@@ -243,7 +278,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 </div>
 </div>
-<div class="divider divider-music"><span>🎵</span><small>енді біздің әндер</small><span>🎵</span></div>
+<div class="divider divider-music"><span>♥🎵♥</span><small>енді біздің әндер</small></div>
 <div class="songs-sec" id="songs">
 <span class="tag">БІРГЕ ТЫҢДАЙТЫН ӘНДЕРІМІЗ</span>
 <h2 class="title">Біздің <em>әндер 🎵</em></h2>
@@ -274,7 +309,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 <p style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:10px">ӘН САЙТТЫҢ ІШІНДЕ ОЙНАЙДЫ 🎧 СЫРТҚА ШЫҚПАЙСЫҢ</p>
 </div>
-<div class="divider"><span>💌</span><small>сағынғанда бас</small><span>💌</span></div>
+<div class="divider"><span>💌</span><small>сағынғанда бас</small></div>
 <div class="miss-sec">
 <div class="miss-card">
 <span class="tag">МЕНІ САҒЫНСАҢ...</span>
@@ -285,7 +320,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 <div class="miss-count" id="missCount">Бүгін 0 рет сағындың ♥</div>
 </div>
 </div>
-<div class="divider divider-wish"><span>✨</span><small>соңында - жылы тілектер</small><span>✨</span></div>
+<div class="divider divider-wish"><span>✨♥✨</span><small>соңында - жылы тілектер</small></div>
 <div class="wish-sec" id="wishes">
 <span class="tag">ЖАҚЫНДАРЫМЫЗДАН ЖЫЛЫ СӨЗ</span>
 <h2 class="title">Ізгі ниет <em>тілеушілер ✨</em></h2>
@@ -312,9 +347,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 <div style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-bottom:12px">БАРЛЫҚ ТІЛЕКТЕР — <span id="wishTotal">0</span> ТІЛЕК ♥</div>
 <div class="wish-wall" id="wishWall"></div>
 </div>
-
-<!-- 👥 ЕСЕПТЕГІШ - ЕҢ ТӨМЕНГІ ЖАҒЫ -->
-<div class="divider"><span>👥</span><small>бізбен бірге</small><span>👥</span></div>
+<div class="divider"><span>👥♥</span><small>бізбен бірге</small></div>
 <div style="max-width:660px;margin:0 auto;padding:0 18px 10px;position:relative;z-index:2;text-align:center">
   <div style="background:#fff;border:1px solid #ffd1dc;border-radius:24px;padding:28px 20px;box-shadow:0 14px 30px rgba(217,91,120,.15);position:relative;overflow:hidden">
     <div style="position:absolute;top:10px;left:16px;font-size:16px">⭐</div>
@@ -324,7 +357,6 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
     <div style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:8px">СЕН ДЕ БІЗДІҢ ТАРИХЫМЫЗДЫҢ БІР БӨЛІГІСІҢ ✨</div>
   </div>
 </div>
-
 <footer>ЕРБОЛ ♥ ЖАНЕЛЬ · БІЗДІҢ КІШКЕНТАЙ ӘЛЕМІМІЗ</footer>
 <div class="modal" id="m" onclick="if(event.target==this)this.classList.remove('open')"><div><div style="font-size:2rem">♥</div><h3>Саған арналған сөз</h3><p style="margin-top:10px">Сен бар жерде — менің ең әдемі естеліктерім бар. ♥</p><button class="btn" onclick="document.getElementById('m').classList.remove('open')">Жабу</button></div></div>
 <div id="lightbox" style="position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:200;padding:20px" onclick="this.style.display='none'"><img id="lightImg" style="max-width:90vw;max-height:85vh;border-radius:12px;border:4px solid #fff;box-shadow:0 20px 50px rgba(0,0,0,.5)"><div id="lightCap" style="position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#fff;font-family:'Caveat',cursive;font-size:1.8rem"></div></div>
@@ -367,6 +399,23 @@ var mb=document.getElementById("musicBtn"), bg=document.getElementById("bgMusic"
 mb.onclick=function(){
 if(bg.paused){ bg.play(); mb.classList.add("playing"); }
 else{ bg.pause(); mb.classList.remove("playing"); }
+};
+var hugWords=["Сені қатты құшақтап тұрмын! 🫂","Сен менің ең жылы құшағымсың ♥","Осы құшақ мәңгілік болсын!","Қасыңда болғым кеп тұр... 🥺","Сені жібергім келмейді!","Сен құшақтағанда бәрі жақсы болады","Мына құшақ - тек саған арналған 💞","Сен менің тыныштығымсың"];
+var hugCount=0, hugLast=-1;
+document.getElementById("hugBtn").onclick=function(){
+var idx; do{ idx=Math.floor(Math.random()*hugWords.length); }while(idx===hugLast);
+hugLast=idx;
+document.getElementById("hugMsg").textContent=hugWords[idx];
+document.getElementById("hugOverlayText").textContent=hugWords[idx];
+document.getElementById("hugOverlay").classList.add("show");
+hugCount++;
+document.getElementById("hugCount").textContent="Бүгін "+hugCount+" рет құшақталдың ♥";
+for(var k=0;k<18;k++){
+var h=document.createElement("div");h.className="fall-heart";h.textContent=["❤️","💖","💗","💓","🫂","♥"][Math.floor(Math.random()*6)];
+h.style.left=Math.random()*100+"vw";h.style.fontSize=(18+Math.random()*26)+"px";
+document.body.appendChild(h);(function(el){setTimeout(function(){el.remove()},3000)})(h);
+}
+setTimeout(function(){document.getElementById("hugOverlay").classList.remove("show")},3500);
 };
 var skyBox=document.getElementById("skyBox"), skyStars=document.getElementById("skyStars"), skyMsg=document.getElementById("skyMsg");
 var skyTexts=["Сен менің ең жарық жұлдызымсың ✨","Бір аспан, екі жүрек, бір махаббат ♥","Қайда болсаң да, мен сол аспанға қараймын 🌙","26.08.2026 — Біз танысқан күн ♥","Сен күлгенде, жұлдыздар да күледі ✨","Арамыз алыс болса да, аспанымыз бір 💫"];
@@ -488,7 +537,6 @@ renderWishes(); showWish(0);
 setInterval(function(){ wishIdx=(wishIdx+1)%wishes.length; showWish(wishIdx); },5000);
 </script>
 <script>
-// 👥 Сайтқа кірген адамдар саны
 fetch('https://api.countapi.xyz/hit/erbol-zhanel/our-love-site')
   .then(function(r){ return r.json(); })
   .then(function(d){
