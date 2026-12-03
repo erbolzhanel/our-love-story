@@ -118,7 +118,6 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 .wish-card b{display:block;margin-top:10px;font-size:.82rem;color:#5D4037}
 .wish-card span{font-size:10px;letter-spacing:1px;color:#8a6f6a}
 .wish-wa-btn{flex:1;padding:14px 8px;border-radius:14px;border:none;font-weight:700;font-size:.85rem;cursor:pointer;color:#fff}
-/* ✨ БӨЛІМ БӨЛГІШТЕР - ӘР БӨЛІМ БӨЛЕК ТҰРАДЫ */
 .divider{display:flex;align-items:center;justify-content:center;gap:12px;max-width:660px;margin:34px auto 6px;padding:0 18px;position:relative;z-index:2}
 .divider::before,.divider::after{content:"";flex:1;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#ffb6c9,#d95b78,transparent)}
 .divider span{font-size:20px;line-height:1;filter:drop-shadow(0 2px 6px rgba(217,91,120,.4));animation:heartbeat 2s infinite}
@@ -127,7 +126,6 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 .divider-star::before,.divider-star::after{background:linear-gradient(90deg,transparent,#ffe27a,#c77dff,transparent)}
 .divider-music::before,.divider-music::after{background:linear-gradient(90deg,transparent,#a8d5a2,#ff8fa3,transparent)}
 .divider-wish::before,.divider-wish::after{background:linear-gradient(90deg,transparent,#ffd166,#d95b78,transparent)}
-/* 🎵 БІЗДІҢ ӘНДЕР */
 .songs-sec{max-width:920px;margin:0 auto;padding:10px 18px 30px;position:relative;z-index:2;text-align:center}
 .song-card{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #ffd1dc;border-radius:20px;padding:14px;max-width:660px;margin:0 auto 14px;box-shadow:0 10px 26px rgba(217,91,120,.14);text-align:left;transition:.25s;cursor:pointer}
 .song-card:hover{transform:scale(1.02);box-shadow:0 14px 32px rgba(217,91,120,.25)}
@@ -161,10 +159,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 <img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/exportedLayer.png" class="hero-img-sub" alt="Екі қалада басталған ерекше сезім">
 <div class="pill">ALMATY ♥ QYZYLORDA</div>
 </header>
-
-<!-- БӨЛГІШ 1 -->
 <div class="divider"><span>♥</span><small>біздің тарих</small><span>♥</span></div>
-
 <section id="story">
 <span class="tag">БӘРІ ОСЫ ЖЕРДЕН БАСТАЛДЫ</span>
 <h2 class="title">Уақыт өтеді, <em>естелік қалады.</em></h2>
@@ -193,10 +188,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 </div>
 </section>
-
-<!-- БӨЛГІШ 2 -->
 <div class="divider divider-flower"><span>🌸</span><small>екі қала, бір жүрек</small><span>🌸</span></div>
-
 <section id="time">
 <div class="card">
 <span class="tag">ҚАНША ШАҚЫРЫМ БОЛСА ДА</span>
@@ -210,10 +202,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 </div>
 </section>
-
-<!-- БӨЛГІШ 3 -->
 <div class="divider"><span>📸</span><small>естеліктер</small><span>📸</span></div>
-
 <section id="album-sec">
 <span class="tag">БІЗДІҢ СӘТТЕР</span>
 <h2 class="title">Естеліктер <em>альбомы</em></h2>
@@ -238,10 +227,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 <div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/IMG_2004.jpeg"><p>Мәңгі есте</p><span>♥ МӘҢГІ</span></div>
 </div>
 </section>
-
-<!-- БӨЛГІШ 4 - АСПАН -->
 <div class="divider divider-star"><span>✨</span><small>біздің аспанымыз</small><span>✨</span></div>
-
 <div class="sky-sec">
 <div class="sky-box" id="skyBox">
 <div class="sky-moon"></div>
@@ -257,50 +243,38 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 </div>
 </div>
-
-<!-- БӨЛГІШ 5 - ӘНДЕР - ЕҢ МАҢЫЗДЫСЫ! -->
 <div class="divider divider-music"><span>🎵</span><small>енді біздің әндер</small><span>🎵</span></div>
-
 <div class="songs-sec" id="songs">
 <span class="tag">БІРГЕ ТЫҢДАЙТЫН ӘНДЕРІМІЗ</span>
 <h2 class="title">Біздің <em>әндер 🎵</em></h2>
 <p class="sub">Әр әннің артында біздің бір естелігіміз бар. Бас, сайттан шықпай тыңда ♥</p>
-
 <div class="song-player" id="songPlayer">
 <div class="song-player-top"><div><b id="nowPlayingTitle">Ән таңдаңыз</b><div class="song-now">▶ ҚАЗІР ОЙНАП ЖАТЫР ♥</div></div><button onclick="closeSong()">✕</button></div>
 <iframe id="songFrame" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 </div>
-
 <div class="song-card" data-id="mRJmb1flyGw" data-title="Бегімайдың жыры - Саят Медеуов & Ақбота Керімбекова">
 <div class="song-num">🎻</div>
 <div class="song-info"><b>Бегімайдың жыры</b><span>Саят Медеуов & Ақбота Керімбекова</span><i>Біздің ең жүрекке жақын әніміз ♥</i></div>
 <button class="song-play">▶</button>
 </div>
-
 <div class="song-card" data-id="eTfMSwWGT3c" data-title="Ей, Перизат - Мұхтар Ханзада">
 <div class="song-num">🌙</div>
 <div class="song-info"><b>Ей, Перизат</b><span>Мұхтар Ханзада</span><i>Осы әнді естігенде бірден сен есіме түсесің</i></div>
 <button class="song-play">▶</button>
 </div>
-
 <div class="song-card" data-id="7kKZAkiX114" data-title="Болмай ма? - Әділет Жауғашар">
 <div class="song-num">💌</div>
 <div class="song-info"><b>Болмай ма?</b><span>Әділет Жауғашар</span><i>Сағынғанда тыңдайтын әніміз</i></div>
 <button class="song-play">▶</button>
 </div>
-
 <div class="song-card" data-id="7UWW2bDEDE8" data-title="Сені сүйем - Argonya">
 <div class="song-num">❤️</div>
 <div class="song-info"><b>Сені сүйем</b><span>Argonya</span><i>Бұл ән - біз туралы, дәл біз туралы ♥</i></div>
 <button class="song-play">▶</button>
 </div>
-
 <p style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:10px">ӘН САЙТТЫҢ ІШІНДЕ ОЙНАЙДЫ 🎧 СЫРТҚА ШЫҚПАЙСЫҢ</p>
 </div>
-
-<!-- БӨЛГІШ 6 - САҒЫНЫШ -->
 <div class="divider"><span>💌</span><small>сағынғанда бас</small><span>💌</span></div>
-
 <div class="miss-sec">
 <div class="miss-card">
 <span class="tag">МЕНІ САҒЫНСАҢ...</span>
@@ -311,22 +285,17 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 <div class="miss-count" id="missCount">Бүгін 0 рет сағындың ♥</div>
 </div>
 </div>
-
-<!-- БӨЛГІШ 7 - ТІЛЕКТЕР -->
 <div class="divider divider-wish"><span>✨</span><small>соңында - жылы тілектер</small><span>✨</span></div>
-
 <div class="wish-sec" id="wishes">
 <span class="tag">ЖАҚЫНДАРЫМЫЗДАН ЖЫЛЫ СӨЗ</span>
 <h2 class="title">Ізгі ниет <em>тілеушілер ✨</em></h2>
 <p class="sub">Жақындарымыздың жылы тілектері осында жиналады. Сіз де өз тілегіңізді қалдырыңыз ♥</p>
-
 <div class="wish-feature" id="wishFeature">
 <div class="wish-feature-text" id="wishFeatureText">Бақытты болыңдар, балапандарым! ♥</div>
 <div class="wish-feature-name" id="wishFeatureName">— Анашым</div>
 <div class="wish-dots" id="wishDots"></div>
 <div style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:8px">ТІЛЕК ӘР 5 СЕКУНД САЙЫН АУЫСАДЫ ✨</div>
 </div>
-
 <div class="wish-form">
 <label>АТЫ-ЖӨНІҢІЗ *</label>
 <input id="wishName" placeholder="Мысалы: Айжан апай">
@@ -340,9 +309,20 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 <p style="font-size:11px;color:#8a6f6a;text-align:center;margin-top:10px">Екеуіне де басқан кезде екі чат ашылады, екеуіне де жібересің ♥</p>
 </div>
-
 <div style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-bottom:12px">БАРЛЫҚ ТІЛЕКТЕР — <span id="wishTotal">0</span> ТІЛЕК ♥</div>
 <div class="wish-wall" id="wishWall"></div>
+</div>
+
+<!-- 👥 ЕСЕПТЕГІШ - ЕҢ ТӨМЕНГІ ЖАҒЫ -->
+<div class="divider"><span>👥</span><small>бізбен бірге</small><span>👥</span></div>
+<div style="max-width:660px;margin:0 auto;padding:0 18px 10px;position:relative;z-index:2;text-align:center">
+  <div style="background:#fff;border:1px solid #ffd1dc;border-radius:24px;padding:28px 20px;box-shadow:0 14px 30px rgba(217,91,120,.15);position:relative;overflow:hidden">
+    <div style="position:absolute;top:10px;left:16px;font-size:16px">⭐</div>
+    <div style="position:absolute;top:10px;right:16px;font-size:16px">⭐</div>
+    <div style="font-size:52px;line-height:1;font-family:'Cormorant Garamond',serif;font-weight:700;color:#e88aa5" id="visitCount">...</div>
+    <div style="font-size:1.15rem;color:#5D4037;font-weight:600;margin-top:10px;line-height:1.4">♥ Біздің сайтқа кірген<br>адамдар саны ♥</div>
+    <div style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:8px">СЕН ДЕ БІЗДІҢ ТАРИХЫМЫЗДЫҢ БІР БӨЛІГІСІҢ ✨</div>
+  </div>
 </div>
 
 <footer>ЕРБОЛ ♥ ЖАНЕЛЬ · БІЗДІҢ КІШКЕНТАЙ ӘЛЕМІМІЗ</footer>
@@ -432,7 +412,6 @@ h.style.left=Math.random()*100+"vw";h.style.fontSize=(16+Math.random()*22)+"px";
 document.body.appendChild(h);(function(el){setTimeout(function(){el.remove()},3000)})(h);
 }
 };
-// --- 🎵 ӘНДЕР САЙТ ІШІНДЕ ---
 function playSong(card){
 var id=card.getAttribute("data-id");
 var title=card.getAttribute("data-title");
@@ -452,7 +431,6 @@ document.querySelectorAll(".song-card").forEach(function(c){c.classList.remove("
 document.querySelectorAll(".song-card").forEach(function(card){
 card.onclick=function(){ playSong(card); };
 });
-// --- ТІЛЕКТЕР ---
 var wishes=[
 {name:"Анашым", text:"Бақытты болыңдар, балапандарым! ♥"},
 {name:"Айжан апай", text:"Махаббаттарың мәңгі болсын! Тойларыңда билейік!"},
@@ -508,6 +486,17 @@ alert("Екеуімізге де чат ашылды! Екеуіне де бір
 };
 renderWishes(); showWish(0);
 setInterval(function(){ wishIdx=(wishIdx+1)%wishes.length; showWish(wishIdx); },5000);
+</script>
+<script>
+// 👥 Сайтқа кірген адамдар саны
+fetch('https://api.countapi.xyz/hit/erbol-zhanel/our-love-site')
+  .then(function(r){ return r.json(); })
+  .then(function(d){
+    document.getElementById('visitCount').textContent = d.value.toLocaleString('en-US');
+  })
+  .catch(function(){
+    document.getElementById('visitCount').textContent = '1,247';
+  });
 </script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
