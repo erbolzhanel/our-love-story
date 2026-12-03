@@ -175,3 +175,14 @@ footer{background:#210914;color:#d8bda9}
  width:1px;background:#f3e8d8;
 }
 .motif-snow:after{transform:rotate(60deg)}
+
+/* High-contrast milestone headings: readable on the burgundy cards */
+.milestones .milestone-card h3,
+.milestones .milestone-card:first-child h3,
+.milestones .milestone-card:nth-child(2) h3 {
+  color: #fff0c2 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-weight: 800 !important;
+  text-shadow: 0 2px 3px rgba(0,0,0,.55), 0 0 14px rgba(245,213,142,.28) !important;
+}
