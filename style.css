@@ -142,3 +142,75 @@ h1.hero-poem .last-line{display:inline-block;color:#fff5e9}
  .hero-divider{font-size:14px;margin-bottom:20px}
  .hero-sub{font-size:14px;line-height:1.65;max-width:275px}
 }
+
+
+/* Екі бірдей жеке баннер және анық, қанық түстер */
+.milestones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:900px;margin:32px auto 0;align-items:stretch}
+.milestone-card,.story-start{
+ min-height:220px;display:flex;flex-direction:column;justify-content:center;align-items:center;
+ text-align:center;padding:30px 22px;border-radius:24px;position:relative;overflow:hidden;
+ border:1px solid #d8a76e;
+ background:linear-gradient(145deg,#fff9ef 0%,#f9dfd4 55%,#f2c5b5 100%);
+ box-shadow:0 16px 38px rgba(112,55,38,.16),inset 0 0 0 5px rgba(255,255,255,.48);
+}
+.milestone-card:before,.story-start:before{
+ content:"✧";position:absolute;top:13px;right:18px;color:#c17a38;font-size:23px;opacity:.85
+}
+.milestone-card:after,.story-start:after{
+ content:"✧";position:absolute;bottom:12px;left:18px;color:#c17a38;font-size:18px;opacity:.7
+}
+.milestone-date{font-family:'Cormorant Garamond',serif;font-size:clamp(38px,5vw,58px);font-weight:700;line-height:1.05;letter-spacing:.04em;color:#71351f;text-shadow:0 1px 0 #fff}
+.milestone-date span{color:#bd633f}
+.milestone-card h3,.story-start h3{
+ font-family:'Cormorant Garamond',serif;font-size:clamp(23px,3vw,30px);font-weight:700;
+ line-height:1.12;color:#612c27;margin:14px 0 8px
+}
+.milestone-card p,.story-start>p{font-family:Manrope,sans-serif;font-size:14px;font-weight:600;color:#874d3d;margin:0;line-height:1.55}
+.story-start{margin:0;border:1px solid #d8a76e}
+.story-start .milestone-date{order:0}
+.story-start h3{order:1}
+.story-start>p{order:2}
+.story-start .couple-names,.story-start .story-rule{display:none!important}
+
+/* Көзге анық түсетін негізгі палитра */
+:root{--ink:#542c2b;--accent:#b85f48;--gold:#bd8747}
+body{color:#542c2b;background:#fff8f0}
+.section h2{color:#542c2b}
+.section h2 span{color:#7d3e35}
+.section h2 em{color:#b85f48}
+.eyebrow{color:#a44d3c;font-weight:800;letter-spacing:.18em}
+.section-lead{color:#76504a}
+.time-card{background:linear-gradient(135deg,#63372f,#8d4a3d 60%,#a95f4b);color:#fff8ef;border:1px solid #d8a76e;box-shadow:0 18px 40px #713b322b}
+.time-heading,.clock-unit span,.since{color:#ffe8d2}
+.clock-unit strong{color:#fff}
+.music-button{border:1px solid #f3d4a5;background:#713d34;color:#fff4e5}
+
+/* Жеңіл анимациялық жұлдыздар, жүрекшелер және қар ұлпалары */
+.ambient-effects{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden}
+.ambient-particle{position:absolute;top:-12vh;left:var(--x);font-size:var(--size);color:var(--tone);
+ opacity:0;filter:drop-shadow(0 2px 5px rgba(160,95,75,.18));
+ animation:ambient-fall var(--duration) linear var(--delay) infinite}
+.ambient-particle.star{animation-name:ambient-drift; text-shadow:0 0 12px currentColor}
+.ambient-particle.heart{font-size:calc(var(--size)*.82)}
+@keyframes ambient-fall{
+ 0%{transform:translate3d(0,-8vh,0) rotate(0deg);opacity:0}
+ 12%{opacity:.72}
+ 85%{opacity:.5}
+ 100%{transform:translate3d(var(--drift),112vh,0) rotate(260deg);opacity:0}
+}
+@keyframes ambient-drift{
+ 0%{transform:translate3d(0,-8vh,0) rotate(0deg) scale(.7);opacity:0}
+ 18%{opacity:.72}
+ 55%{transform:translate3d(var(--drift),48vh,0) rotate(100deg) scale(1.1);opacity:.6}
+ 100%{transform:translate3d(calc(var(--drift)*-1),112vh,0) rotate(220deg) scale(.75);opacity:0}
+}
+@media(max-width:650px){
+ .milestones{grid-template-columns:1fr;gap:16px;margin-top:24px}
+ .milestone-card,.story-start{min-height:190px;padding:26px 18px}
+ .milestone-date{font-size:clamp(42px,11vw,56px)}
+ .milestone-card h3,.story-start h3{font-size:26px}
+ .ambient-effects{opacity:.8}
+}
+@media(prefers-reduced-motion:reduce){
+ .ambient-particle{animation:none!important;display:none}
+}
