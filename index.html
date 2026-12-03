@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ербол ♥ Жанель</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@300;400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -24,7 +24,7 @@ section{padding:60px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .tag{font-size:11px;letter-spacing:3px;color:#8c6258;font-weight:600}
 .title{font-size:clamp(2rem,5vw,3rem);color:#5D4037;line-height:1.2;margin:10px 0 14px}.title em{color:#d95b78;font-style:italic}
 .sub{color:#8a6f6a;max-width:540px;margin:0 auto 30px;font-size:.95rem}
-.hero{min-height:100vh;background:linear-gradient(rgba(255,246,241,.35),rgba(255,233,230,.45)),url('cover.jpg');background-size:cover;background-position:center;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px}
+.hero{min-height:100vh;background:linear-gradient(rgba(255,246,241,.35),rgba(255,233,230,.45)),url('https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/cover.jpg');background-size:cover;background-position:center;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px}
 .hero h1{font-size:clamp(2.4rem,6vw,4rem);color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.6);max-width:780px;line-height:1.15}.hero h1 em{color:#ffd1dc}
 .hero p{color:#fff;background:rgba(0,0,0,.28);padding:8px 16px;border-radius:12px;margin:16px 0 22px}
 .pill{display:inline-flex;gap:10px;padding:8px 22px;border-radius:999px;background:rgba(255,255,255,.92);font-size:12px;letter-spacing:2.5px;margin-bottom:20px}
@@ -36,7 +36,6 @@ section{padding:60px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .time-circle .num{font-family:'Cormorant Garamond',serif;font-size:2.3rem;font-weight:700;color:#c62828;line-height:1;display:block}
 .time-circle .unit{font-size:9px;letter-spacing:2px;color:#8a6f6a;font-weight:600;margin-top:2px}
 @media(max-width:480px){.time-circle{width:78px;height:78px}.time-circle .num{font-size:1.8rem}}
-/* 📅 ЖАҢА - КАЛЕНДАРЬ КАРТОЧКАЛАР */
 .cal-wrap{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;max-width:660px;margin:0 auto 20px}
 .cal-card{flex:1;min-width:260px;max-width:320px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px rgba(66,36,34,.12);border:1px solid #ffd1dc;position:relative}
 .cal-card::before{content:"📌";position:absolute;top:-2px;left:50%;transform:translateX(-50%);font-size:22px;z-index:3}
@@ -52,9 +51,16 @@ section{padding:60px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .cal-info{padding:2px 10px 16px;text-align:center}
 .cal-info h3{font-size:1.35rem;color:#5D4037;line-height:1.2}
 .cal-info p{font-size:.85rem;color:#8a6f6a;margin-top:4px}
-.date{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:700;color:#C62828;display:block}
-.album{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px;max-width:780px;margin:0 auto}
-.photo{background:#fffdfb;border-radius:16px;padding:10px;border:1px solid rgba(180,110,120,.16)}.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block}.photo p{font-size:.85rem;margin-top:8px}
+/* 📸 ЖАҢА - ПОЛАРОИД АЛЬБОМ */
+.album{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:22px;max-width:800px;margin:0 auto}
+.polaroid{background:#fff;padding:10px 10px 12px;border-radius:4px;box-shadow:0 10px 25px rgba(66,36,34,.15);position:relative;transition:.3s;cursor:pointer}
+.polaroid:nth-child(odd){transform:rotate(-2deg)}
+.polaroid:nth-child(even){transform:rotate(2deg)}
+.polaroid:hover{transform:rotate(0) scale(1.05);z-index:5;box-shadow:0 16px 32px rgba(217,91,120,.3)}
+.polaroid::before{content:"";position:absolute;top:-10px;left:50%;transform:translateX(-50%) rotate(-3deg);width:70px;height:22px;background:rgba(255,213,220,.85);border-left:1px dashed #ffb6c9;border-right:1px dashed #ffb6c9;z-index:2}
+.polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px;display:block;background:#ffe9e6}
+.polaroid p{font-family:'Caveat',cursive;font-size:1.35rem;line-height:1.1;color:#5D4037;margin-top:8px;text-align:center}
+.polaroid span{font-size:10px;color:#c77dff;display:block;text-align:center;letter-spacing:1px}
 .btn{margin-top:20px;padding:13px 26px;border-radius:999px;border:none;background:#d95b78;color:#fff;font-size:.9rem;cursor:pointer}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;padding:20px;z-index:99}.modal.open{display:flex}.modal div{background:#fff;padding:30px;border-radius:20px;max-width:380px;text-align:center}
 footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:center}
@@ -95,14 +101,12 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 <div style="font-family:'Cormorant Garamond',serif;font-style:italic;color:#8a6f6a;margin-top:8px">03 қазан 2026 жылдан бері ♡</div>
 </div>
-
 <div class="cal-wrap">
 <div class="cal-card">
 <div class="cal-top"><small>ТАМЫЗ • 2026</small><b>26 тамыз</b></div>
 <div class="cal-body"><div class="cal-grid"><span>Дс</span><span>Сс</span><span>Ср</span><span>Бс</span><span>Жм</span><span>Сб</span><span>Жк</span><span class="dim">27</span><span class="dim">28</span><span class="dim">29</span><span class="dim">30</span><span class="dim">31</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span class="heart-day">26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div></div>
 <div class="cal-info"><h3>Алғашқы танысқан күн</h3><p>Екі жолдың тоғысқан сәті.</p></div>
 </div>
-
 <div class="cal-card">
 <div class="cal-top"><small>ҚАЗАН • 2026</small><b>03 қазан</b></div>
 <div class="cal-body"><div class="cal-grid"><span>Дс</span><span>Сс</span><span>Ср</span><span>Бс</span><span>Жм</span><span>Сб</span><span>Жк</span><span class="dim">28</span><span class="dim">29</span><span class="dim">30</span><span>1</span><span>2</span><span class="heart-day">3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span class="dim">1</span></div></div>
@@ -126,15 +130,25 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 <section>
 <span class="tag">БІЗДІҢ СӘТТЕР</span>
 <h2 class="title">Естеліктер <em>альбомы</em></h2>
+<p class="sub">Басқан сайын үлкейеді ♥</p>
 <div class="album" id="albumGrid">
-<div class="photo"><img data-index="1"><p>Жанға жақын сәт</p></div>
-<div class="photo"><img data-index="2"><p>Саған арналған гүлдер</p></div>
-<div class="photo"><img data-index="3"><p>Қол ұстасқан әр сәт</p></div>
-<div class="photo"><img data-index="4"><p>Кешкі сапарлар</p></div>
-<div class="photo"><img data-index="5"><p>Бірге жүрген жолдар</p></div>
-<div class="photo"><img data-index="6"><p>Жылы естелік</p></div>
-<div class="photo"><img data-index="7"><p>Кішкентай қуаныштар</p></div>
-<div class="photo"><img data-index="8"><p>Тағы бір әдемі күн</p></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/food.jpg"><p>Дәмді сәттер</p><span>♥ БІРГЕ</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/hands.jpg"><p>Қол ұстасқан әр сәт</p><span>♥ МӘҢГІ</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/memory.jpg"><p>Жылы естелік</p><span>♥ ЕСТЕ</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/selfie.jpg"><p>Біздің селфи</p><span>♥ ТӘТТІ</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/17afb705-34a1-445c-a9a3-8f208b9ac737.jpeg"><p>Жанға жақын сәт</p><span>♥ 2026</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/2bb300af-648c-4f94-82a4-0b00275afdd1.jpeg"><p>Саған арналған күн</p><span>♥ СҮЙІКТІ</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/7b86925e-0894-457b-b71b-694a7486643e.jpeg"><p>Кешкі сапарлар</p><span>♥ КЕШ</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/CC729D15-6156-4B7E-B099-837133F59BE7.jpeg"><p>Кішкентай қуаныш</p><span>♥ ҚУАНЫШ</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/IMG_0731.png"><p>Тағы бір әдемі күн</p><span>♥ КҮН</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/IMG_0863.png"><p>Естеліктер жинағы</p><span>♥ ЖЫЛЫ</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/IMG_0869.png"><p>Бірге жүрген жол</p><span>♥ ЖОЛ</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/IMG_1095.png"><p>Жүрекке жақын</p><span>♥ ЖҮРЕК</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/IMG_1480.jpeg"><p>Сағынған сәт</p><span>♥ САҒЫНЫШ</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/IMG_1576.jpeg"><p>Күлімдеген күн</p><span>♥ КҮЛКІ</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/IMG_1937.jpeg"><p>Әдемі кеш</p><span>♥ КЕШ</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/IMG_2001.jpeg"><p>Біздің тарих</p><span>♥ ТАРИХ</span></div>
+<div class="polaroid"><img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/IMG_2004.jpeg"><p>Мәңгі есте</p><span>♥ МӘҢГІ</span></div>
 </div>
 </section>
 <section>
@@ -148,6 +162,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </section>
 <footer>ЕРБОЛ ♥ ЖАНЕЛЬ · БІЗДІҢ КІШКЕНТАЙ ӘЛЕМІМІЗ</footer>
 <div class="modal" id="m" onclick="if(event.target==this)this.classList.remove('open')"><div><div style="font-size:2rem">♥</div><h3>Саған арналған сөз</h3><p style="margin-top:10px">Сен бар жерде — менің ең әдемі естеліктерім бар. ♥</p><button class="btn" onclick="document.getElementById('m').classList.remove('open')">Жабу</button></div></div>
+<div id="lightbox" style="position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:200;padding:20px" onclick="this.style.display='none'"><img id="lightImg" style="max-width:90vw;max-height:85vh;border-radius:12px;border:4px solid #fff;box-shadow:0 20px 50px rgba(0,0,0,.5)"><div id="lightCap" style="position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#fff;font-family:'Caveat',cursive;font-size:1.8rem"></div></div>
 <script>
 var box=document.getElementById("floating");
 var types=["heart","flower","star","note","leaf"];
@@ -176,12 +191,12 @@ document.getElementById("minutes").textContent=String(m%60).padStart(2,"0");
 document.getElementById("seconds").textContent=String(s%60).padStart(2,"0");
 }
 upd();setInterval(upd,1000);
-document.querySelectorAll("#albumGrid img").forEach(function(img){
-var idx=img.getAttribute("data-index");
-var cands=["photo"+idx+".jpg","photo"+idx+".jpeg","photo"+idx+".png",idx+".jpg"];
-var k=0;
-function nxt(){if(k>=cands.length){img.parentElement.style.display="none";return}img.src=cands[k++]}
-img.onerror=nxt;nxt();
+document.querySelectorAll(".polaroid").forEach(function(p){
+p.onclick=function(){
+document.getElementById("lightImg").src=p.querySelector("img").src;
+document.getElementById("lightCap").textContent=p.querySelector("p").textContent;
+document.getElementById("lightbox").style.display="flex";
+};
 });
 var mb=document.getElementById("musicBtn"), bg=document.getElementById("bgMusic");
 mb.onclick=function(){
