@@ -42,9 +42,15 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 .pulse-dot{width:20px;height:20px;border-radius:50%;background:#d95b78;border:3px solid #fff;animation:pulseRing 2s infinite}
 @keyframes pulseRing{0%{box-shadow:0 0 0 0 rgba(217,91,120,.5)}70%{box-shadow:0 0 0 14px rgba(217,91,120,0)}100%{box-shadow:0 0 0 0 rgba(217,91,120,0)}}
 .leaflet-div-icon{background:transparent;border:none}
+@keyframes spinMusic{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+#musicBtn.playing{animation:spinMusic 3s linear infinite}
 </style>
 </head>
 <body>
+<button id="musicBtn" style="position:fixed;top:16px;right:16px;z-index:1000;width:58px;height:58px;border:none;background:none;padding:0;cursor:pointer">
+<img src="music-icon.png" style="width:58px;height:58px;border-radius:50%;object-fit:cover;box-shadow:0 6px 16px rgba(0,0,0,.35);display:block">
+</button>
+<audio id="bgMusic" loop><source src="music.mp3" type="audio/mpeg"></audio>
 <div class="floating" id="floating"></div>
 <header class="hero">
 <div style="color:#fff;font-size:1.4rem;letter-spacing:4px;text-shadow:0 2px 10px rgba(0,0,0,.5)">Е ♥ Ж</div>
@@ -145,6 +151,11 @@ var k=0;
 function nxt(){if(k>=cands.length){img.parentElement.style.display="none";return}img.src=cands[k++]}
 img.onerror=nxt;nxt();
 });
+var mb=document.getElementById("musicBtn"), bg=document.getElementById("bgMusic");
+mb.onclick=function(){
+if(bg.paused){ bg.play(); mb.classList.add("playing"); }
+else{ bg.pause(); mb.classList.remove("playing"); }
+};
 </script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
