@@ -118,17 +118,35 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 .wish-card b{display:block;margin-top:10px;font-size:.82rem;color:#5D4037}
 .wish-card span{font-size:10px;letter-spacing:1px;color:#8a6f6a}
 .wish-wa-btn{flex:1;padding:14px 8px;border-radius:14px;border:none;font-weight:700;font-size:.85rem;cursor:pointer;color:#fff}
+/* ✨ БӨЛІМ БӨЛГІШТЕР - ӘР БӨЛІМ БӨЛЕК ТҰРАДЫ */
+.divider{display:flex;align-items:center;justify-content:center;gap:12px;max-width:660px;margin:34px auto 6px;padding:0 18px;position:relative;z-index:2}
+.divider::before,.divider::after{content:"";flex:1;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#ffb6c9,#d95b78,transparent)}
+.divider span{font-size:20px;line-height:1;filter:drop-shadow(0 2px 6px rgba(217,91,120,.4));animation:heartbeat 2s infinite}
+.divider small{font-family:'Caveat',cursive;font-size:1.5rem;color:#d95b78;line-height:1;white-space:nowrap}
+.divider-flower::before,.divider-flower::after{background:linear-gradient(90deg,transparent,#ffc2d1,#ff8fa3,transparent)}
+.divider-star::before,.divider-star::after{background:linear-gradient(90deg,transparent,#ffe27a,#c77dff,transparent)}
+.divider-music::before,.divider-music::after{background:linear-gradient(90deg,transparent,#a8d5a2,#ff8fa3,transparent)}
+.divider-wish::before,.divider-wish::after{background:linear-gradient(90deg,transparent,#ffd166,#d95b78,transparent)}
 /* 🎵 БІЗДІҢ ӘНДЕР */
 .songs-sec{max-width:920px;margin:0 auto;padding:10px 18px 30px;position:relative;z-index:2;text-align:center}
 .song-card{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #ffd1dc;border-radius:20px;padding:14px;max-width:660px;margin:0 auto 14px;box-shadow:0 10px 26px rgba(217,91,120,.14);text-align:left;transition:.25s;cursor:pointer}
 .song-card:hover{transform:scale(1.02);box-shadow:0 14px 32px rgba(217,91,120,.25)}
+.song-card.active{border:2px solid #d95b78;background:#fff0f3;box-shadow:0 14px 32px rgba(217,91,120,.3)}
 .song-num{width:48px;height:48px;min-width:48px;border-radius:14px;background:linear-gradient(135deg,#d95b78,#ff8fa3);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 6px 14px rgba(217,91,120,.35)}
 .song-info{flex:1;min-width:0}
 .song-info b{font-size:1.05rem;color:#5D4037;display:block;line-height:1.25}
 .song-info span{font-size:.82rem;color:#8a6f6a;display:block;margin-top:1px}
 .song-info i{font-family:'Caveat',cursive;font-size:1.25rem;color:#d95b78;display:block;margin-top:2px;line-height:1.1;font-style:normal}
-.song-play{width:52px;height:52px;min-width:52px;border-radius:50%;background:#d95b78;color:#fff;border:none;font-size:1.2rem;cursor:pointer;box-shadow:0 8px 18px rgba(217,91,120,.4);display:flex;align-items:center;justify-content:center;text-decoration:none}
+.song-play{width:52px;height:52px;min-width:52px;border-radius:50%;background:#d95b78;color:#fff;border:none;font-size:1.2rem;cursor:pointer;box-shadow:0 8px 18px rgba(217,91,120,.4);display:flex;align-items:center;justify-content:center}
 .song-play:active{transform:scale(.92)}
+.song-player{display:none;max-width:660px;margin:0 auto 18px;background:#1a1033;border-radius:22px;overflow:hidden;box-shadow:0 16px 36px rgba(20,10,40,.4);text-align:left}
+.song-player.show{display:block;animation:fadeIn .3s}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.song-player-top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;color:#fff}
+.song-player-top b{font-size:.95rem}
+.song-player-top button{background:rgba(255,255,255,.2);border:none;color:#fff;width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:14px}
+.song-player iframe{width:100%;height:230px;border:none;display:block;background:#000}
+.song-now{font-size:11px;letter-spacing:2px;color:#ffd1dc;margin-top:2px}
 </style>
 </head>
 <body>
@@ -143,6 +161,10 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 <img src="https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/exportedLayer.png" class="hero-img-sub" alt="Екі қалада басталған ерекше сезім">
 <div class="pill">ALMATY ♥ QYZYLORDA</div>
 </header>
+
+<!-- БӨЛГІШ 1 -->
+<div class="divider"><span>♥</span><small>біздің тарих</small><span>♥</span></div>
+
 <section id="story">
 <span class="tag">БӘРІ ОСЫ ЖЕРДЕН БАСТАЛДЫ</span>
 <h2 class="title">Уақыт өтеді, <em>естелік қалады.</em></h2>
@@ -171,6 +193,10 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 </div>
 </section>
+
+<!-- БӨЛГІШ 2 -->
+<div class="divider divider-flower"><span>🌸</span><small>екі қала, бір жүрек</small><span>🌸</span></div>
+
 <section id="time">
 <div class="card">
 <span class="tag">ҚАНША ШАҚЫРЫМ БОЛСА ДА</span>
@@ -184,6 +210,10 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 </div>
 </section>
+
+<!-- БӨЛГІШ 3 -->
+<div class="divider"><span>📸</span><small>естеліктер</small><span>📸</span></div>
+
 <section id="album-sec">
 <span class="tag">БІЗДІҢ СӘТТЕР</span>
 <h2 class="title">Естеліктер <em>альбомы</em></h2>
@@ -209,6 +239,9 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 </section>
 
+<!-- БӨЛГІШ 4 - АСПАН -->
+<div class="divider divider-star"><span>✨</span><small>біздің аспанымыз</small><span>✨</span></div>
+
 <div class="sky-sec">
 <div class="sky-box" id="skyBox">
 <div class="sky-moon"></div>
@@ -225,38 +258,48 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 </div>
 
-<!-- 🎵 БІЗДІҢ ӘНДЕР - АСПАННЫҢ АСТЫНДА 🎵 -->
+<!-- БӨЛГІШ 5 - ӘНДЕР - ЕҢ МАҢЫЗДЫСЫ! -->
+<div class="divider divider-music"><span>🎵</span><small>енді біздің әндер</small><span>🎵</span></div>
+
 <div class="songs-sec" id="songs">
 <span class="tag">БІРГЕ ТЫҢДАЙТЫН ӘНДЕРІМІЗ</span>
 <h2 class="title">Біздің <em>әндер 🎵</em></h2>
-<p class="sub">Әр әннің артында біздің бір естелігіміз бар. Бас, тыңда, еске ал ♥</p>
+<p class="sub">Әр әннің артында біздің бір естелігіміз бар. Бас, сайттан шықпай тыңда ♥</p>
 
-<div class="song-card" onclick="window.open('https://youtu.be/mRJmb1flyGw','_blank')">
+<div class="song-player" id="songPlayer">
+<div class="song-player-top"><div><b id="nowPlayingTitle">Ән таңдаңыз</b><div class="song-now">▶ ҚАЗІР ОЙНАП ЖАТЫР ♥</div></div><button onclick="closeSong()">✕</button></div>
+<iframe id="songFrame" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+</div>
+
+<div class="song-card" data-id="mRJmb1flyGw" data-title="Бегімайдың жыры - Саят Медеуов & Ақбота Керімбекова">
 <div class="song-num">🎻</div>
 <div class="song-info"><b>Бегімайдың жыры</b><span>Саят Медеуов & Ақбота Керімбекова</span><i>Біздің ең жүрекке жақын әніміз ♥</i></div>
-<a class="song-play" href="https://youtu.be/mRJmb1flyGw" target="_blank" onclick="event.stopPropagation()">▶</a>
+<button class="song-play">▶</button>
 </div>
 
-<div class="song-card" onclick="window.open('https://youtu.be/eTfMSwWGT3c','_blank')">
+<div class="song-card" data-id="eTfMSwWGT3c" data-title="Ей, Перизат - Мұхтар Ханзада">
 <div class="song-num">🌙</div>
 <div class="song-info"><b>Ей, Перизат</b><span>Мұхтар Ханзада</span><i>Осы әнді естігенде бірден сен есіме түсесің</i></div>
-<a class="song-play" href="https://youtu.be/eTfMSwWGT3c" target="_blank" onclick="event.stopPropagation()">▶</a>
+<button class="song-play">▶</button>
 </div>
 
-<div class="song-card" onclick="window.open('https://youtu.be/7kKZAkiX114','_blank')">
+<div class="song-card" data-id="7kKZAkiX114" data-title="Болмай ма? - Әділет Жауғашар">
 <div class="song-num">💌</div>
 <div class="song-info"><b>Болмай ма?</b><span>Әділет Жауғашар</span><i>Сағынғанда тыңдайтын әніміз</i></div>
-<a class="song-play" href="https://youtu.be/7kKZAkiX114" target="_blank" onclick="event.stopPropagation()">▶</a>
+<button class="song-play">▶</button>
 </div>
 
-<div class="song-card" onclick="window.open('https://youtu.be/7UWW2bDEDE8','_blank')">
+<div class="song-card" data-id="7UWW2bDEDE8" data-title="Сені сүйем - Argonya">
 <div class="song-num">❤️</div>
 <div class="song-info"><b>Сені сүйем</b><span>Argonya</span><i>Бұл ән - біз туралы, дәл біз туралы ♥</i></div>
-<a class="song-play" href="https://youtu.be/7UWW2bDEDE8" target="_blank" onclick="event.stopPropagation()">▶</a>
+<button class="song-play">▶</button>
 </div>
 
-<p style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:10px">ӘНДІ БАСҚАНДА YOUTUBE-ТА АШЫЛАДЫ 🎧</p>
+<p style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:10px">ӘН САЙТТЫҢ ІШІНДЕ ОЙНАЙДЫ 🎧 СЫРТҚА ШЫҚПАЙСЫҢ</p>
 </div>
+
+<!-- БӨЛГІШ 6 - САҒЫНЫШ -->
+<div class="divider"><span>💌</span><small>сағынғанда бас</small><span>💌</span></div>
 
 <div class="miss-sec">
 <div class="miss-card">
@@ -269,7 +312,9 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 </div>
 </div>
 
-<!-- ✨ ІЗГІ НИЕТ ТІЛЕУШІЛЕР - ЕҢ АСТЫНДА ✨ -->
+<!-- БӨЛГІШ 7 - ТІЛЕКТЕР -->
+<div class="divider divider-wish"><span>✨</span><small>соңында - жылы тілектер</small><span>✨</span></div>
+
 <div class="wish-sec" id="wishes">
 <span class="tag">ЖАҚЫНДАРЫМЫЗДАН ЖЫЛЫ СӨЗ</span>
 <h2 class="title">Ізгі ниет <em>тілеушілер ✨</em></h2>
@@ -387,6 +432,26 @@ h.style.left=Math.random()*100+"vw";h.style.fontSize=(16+Math.random()*22)+"px";
 document.body.appendChild(h);(function(el){setTimeout(function(){el.remove()},3000)})(h);
 }
 };
+// --- 🎵 ӘНДЕР САЙТ ІШІНДЕ ---
+function playSong(card){
+var id=card.getAttribute("data-id");
+var title=card.getAttribute("data-title");
+document.querySelectorAll(".song-card").forEach(function(c){c.classList.remove("active")});
+card.classList.add("active");
+document.getElementById("nowPlayingTitle").textContent=title;
+document.getElementById("songFrame").src="https://www.youtube.com/embed/"+id+"?autoplay=1&rel=0";
+document.getElementById("songPlayer").classList.add("show");
+document.getElementById("songPlayer").scrollIntoView({behavior:"smooth",block:"center"});
+var bg=document.getElementById("bgMusic"); if(!bg.paused){bg.pause(); document.getElementById("musicBtn").classList.remove("playing");}
+}
+function closeSong(){
+document.getElementById("songFrame").src="";
+document.getElementById("songPlayer").classList.remove("show");
+document.querySelectorAll(".song-card").forEach(function(c){c.classList.remove("active")});
+}
+document.querySelectorAll(".song-card").forEach(function(card){
+card.onclick=function(){ playSong(card); };
+});
 // --- ТІЛЕКТЕР ---
 var wishes=[
 {name:"Анашым", text:"Бақытты болыңдар, балапандарым! ♥"},
