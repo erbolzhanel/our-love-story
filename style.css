@@ -100,3 +100,25 @@ footer span{color:var(--rose);padding:0 7px}
 @media(prefers-reduced-motion:reduce){
 *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
 }
+.music-player {
+  margin: 20px auto;
+  padding: 18px;
+  max-width: 600px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 18px;
+  color: #f3dfb2;
+  font-size: 16px;
+}
+
+.music-player span {
+  display: block;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.music-player audio {
+  width: 100%;
+  height: 40px;
+}
