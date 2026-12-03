@@ -378,6 +378,9 @@
       overflow: hidden;
       background: #f5ebe6;
       margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .photo-frame img {
@@ -635,7 +638,7 @@
 
     map.fitBounds([almaty, kyzylorda], { padding: [35, 35] });
 
-    // Сурет файлдарын автоматты түрде іздеу
+    // Сурет файлдарын табу (табылмаса бос белгі көрсетпеу)
     document.querySelectorAll("#albumGrid img[data-index]").forEach((img) => {
       const i = img.getAttribute("data-index");
       const candidates = [
@@ -648,7 +651,7 @@
       let idx = 0;
       function tryNext() {
         if (idx >= candidates.length) {
-          img.style.display = "none";
+          img.parentElement.style.display = "none";
           return;
         }
         img.src = candidates[idx++];
