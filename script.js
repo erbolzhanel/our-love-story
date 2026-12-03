@@ -33,32 +33,22 @@ $("closeLightbox").addEventListener("click",closeBox);box.addEventListener("clic
 $("surpriseBtn").addEventListener("click",()=>{$("surpriseMessage").hidden=false;$("surpriseBtn").textContent="Саған әрдайым ♥";});
 
 
-// Subtle decorative illustrations (not emoji characters).
+
+// Жеңіл, көзге жайлы сәндік бөлшектер: CSS-пен салынған жүрек,
+// жапырақ, жұлдыз және гүл пішіндері. Эмодзи қолданылмайды.
 (function addAmbientDecor(){
  const layer=document.querySelector(".ambient-effects");
  if(!layer || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
- const shapes=[
-  {glyph:"♥",color:"#e8a0ad",size:17},
-  {glyph:"✧",color:"#e5bd70",size:22},
-  {glyph:"❄",color:"#eadccf",size:17},
-  {glyph:"❋",color:"#e6a7b4",size:19},
-  {glyph:"♫",color:"#d8b36a",size:18},
-  {glyph:"✦",color:"#f2d9a0",size:16},
-  {glyph:"❧",color:"#b9c99c",size:24}
- ];
- for(let i=0;i<23;i++){
-  const shape=shapes[i%shapes.length],el=document.createElement("span");
-  el.className="ambient-particle";el.textContent=shape.glyph;
+ const motifs=["heart","leaf","spark","petal","snow"];
+ for(let i=0;i<18;i++){
+  const el=document.createElement("span");
+  el.className="ambient-particle motif-"+motifs[i%motifs.length];
+  el.setAttribute("aria-hidden","true");
   el.style.setProperty("--x",(Math.random()*100)+"%");
-  el.style.setProperty("--duration",(16+Math.random()*18)+"s");
-  el.style.setProperty("--delay",(-Math.random()*30)+"s");
-  el.style.setProperty("--drift",(-45+Math.random()*90)+"px");
-  el.style.setProperty("--opacity",(0.22+Math.random()*.32).toFixed(2));
-  el.style.setProperty("--particle",shape.color);
-  el.style.fontSize=shape.size+"px";
+  el.style.setProperty("--duration",(19+Math.random()*19)+"s");
+  el.style.setProperty("--delay",(-Math.random()*35)+"s");
+  el.style.setProperty("--drift",(-55+Math.random()*110)+"px");
+  el.style.setProperty("--size",(9+Math.random()*13)+"px");
   layer.appendChild(el);
  }
 })();
-
-music.addEventListener("pause",()=>{musicToggle.textContent="♫";musicToggle.classList.remove("playing");});
-music.addEventListener("play",()=>{musicToggle.textContent="Ⅱ";musicToggle.classList.add("playing");});
