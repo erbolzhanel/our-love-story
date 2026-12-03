@@ -14,8 +14,36 @@ function updateCounter(){
 }
 updateCounter();setInterval(updateCounter,1000);
 const music=$("loveMusic"),musicToggle=$("musicToggle");
-musicToggle.addEventListener("click",async()=>{if(music.paused){try{await music.play();musicToggle.textContent="Ⅱ";musicToggle.classList.add("playing");}catch(e){alert("Әуен ашылмады. sen-turaly.mp3 файлы негізгі бумада тұрғанын тексер.");}}else{music.pause();musicToggle.textContent="♫";musicToggle.classList.remove("playing");}});
-music.addEventListener("ended",()=>{musicToggle.textContent="♫";musicToggle.classList.remove("playing");});
+function setMusicState(isPlaying){
+ musicToggle.textContent=isPlaying?"Ⅱ":"♫";
+ musicToggle.classList.toggle("playing",isPlaying);
+ musicToggle.setAttribute("aria-label",isPlaying?"Әуенді тоқтату":"Әуенді қосу");
+ musicToggle.title=isPlaying?"Әуенді тоқтату":"Әуенді қосу";
+}
+musicToggle.addEventListener("click",async()=>{
+ if(!music) return;
+ if(music.paused){
+  try{
+   // play() is called directly from the user's tap so mobile browsers allow playback.
+   await music.play();
+   setMusicState(true);
+  }catch(error){
+   console.error("Music playback failed:",error);
+   alert("Әуен қосылмады. GitHub-та sen-turaly.mp3 файлы index.html тұрған негізгі бумада бар екенін тексер.");
+   setMusicState(false);
+  }
+ }else{
+  music.pause();
+  setMusicState(false);
+ }
+});
+music.addEventListener("play",()=>setMusicState(true));
+music.addEventListener("pause",()=>setMusicState(false));
+music.addEventListener("ended",()=>{music.currentTime=0;setMusicState(false);});
+music.addEventListener("error",()=>{
+ console.error("Audio file could not be loaded:",music.currentSrc);
+ setMusicState(false);
+});
 if(window.L&&$("loveMap")){
  const a=[43.2389,76.8897],k=[44.8488,65.4823],map=L.map("loveMap",{scrollWheelZoom:false});
  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:'&copy; OpenStreetMap contributors',maxZoom:18}).addTo(map);

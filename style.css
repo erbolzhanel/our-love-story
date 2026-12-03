@@ -49,3 +49,59 @@ footer{text-align:center;padding:24px 10px;background:#fff0e9;color:#9c7065;font
  h1{font-size:clamp(52px,13vw,76px)}
  .milestone-date{font-size:clamp(48px,12vw,68px)}
 }
+
+
+/* Hero және атаулардың жаңартылған көркем стилі */
+.hero-photo{object-position:68% center;filter:saturate(1.08) contrast(1.04)}
+.hero-shade{
+ background:
+ linear-gradient(90deg,rgba(28,18,24,.78) 0%,rgba(38,22,28,.58) 42%,rgba(38,22,28,.12) 76%,transparent 100%),
+ linear-gradient(0deg,rgba(25,15,20,.34),transparent 38%);
+}
+.hero-content{
+ width:min(560px,58%);margin-left:7%;text-align:left;
+ padding:30px 28px 34px;border-left:2px solid rgba(230,190,135,.9);
+ background:linear-gradient(90deg,rgba(30,20,25,.30),rgba(30,20,25,0));
+}
+.hero-kicker{
+ color:#f8dfbd;font:700 clamp(13px,1.7vw,17px) Manrope,sans-serif;
+ letter-spacing:.19em;margin:0 0 13px;text-shadow:0 2px 12px #21151a;
+}
+.name-heart{font-size:.9em;margin:0 5px}
+.hero-divider{color:#e8bd83;letter-spacing:.23em;font-size:15px;margin:0 0 22px;text-shadow:0 2px 12px #21151a}
+h1{color:#fff4e6;text-shadow:0 3px 22px rgba(20,10,15,.45);font-size:clamp(64px,9vw,108px);line-height:.86;letter-spacing:-.025em}
+h1 em{color:#f0b6a9;text-shadow:0 3px 20px rgba(20,10,15,.35)}
+h1 strong{color:#e9c28d}
+.hero-sub{color:#fff0df;font-size:clamp(16px,2vw,20px);text-shadow:0 2px 12px #21151a;max-width:420px;line-height:1.4}
+.scroll-cue{border-color:#e8bd83;color:#fff1df;background:#ffffff12}
+.hero-bottom{color:#fff0df;text-shadow:0 2px 10px #21151a}
+.story-start{padding:28px 14px 18px;margin-top:8px;border-top:1px solid #e9c8b6}
+.story-start h3{font-size:clamp(29px,5vw,40px);color:#754334;margin:0 0 15px}
+.couple-names{gap:13px;margin:7px 0 13px;font:700 clamp(18px,3.6vw,25px) Manrope,sans-serif;letter-spacing:.12em;color:#8a503d}
+.couple-names b{font-size:20px;font-weight:400;text-shadow:none}
+.story-rule{display:flex;align-items:center;justify-content:center;gap:14px;max-width:300px;margin:0 auto 13px;color:#c18a58}
+.story-rule span{height:1px;flex:1;background:linear-gradient(90deg,transparent,#c18a58)}
+.story-rule span:last-child{background:linear-gradient(90deg,#c18a58,transparent)}
+.story-rule b{font-size:18px;line-height:1}
+.story-start>p{font-size:17px}
+.milestone-date{font-size:clamp(52px,9vw,76px);color:#8b503c}
+.milestone-card h3{color:#754334}
+.music-button{cursor:pointer;display:grid;place-items:center;border:1px solid rgba(255,240,220,.9);background:rgba(39,25,29,.55);color:#fff1df;box-shadow:0 8px 28px rgba(20,10,15,.22)}
+.music-button.playing{background:#bd765f;color:#fff}
+@media(max-width:650px){
+ .hero{height:92svh;min-height:700px}
+ .hero-photo{object-position:68% center}
+ .hero-shade{
+  background:
+  linear-gradient(90deg,rgba(25,16,22,.78) 0%,rgba(30,18,24,.56) 55%,rgba(30,18,24,.08) 100%),
+  linear-gradient(0deg,rgba(25,15,20,.30),transparent 42%);
+ }
+ .hero-content{width:82%;max-width:370px;margin:78px 0 0 5%;padding:24px 16px 26px;text-align:left}
+ .hero-kicker{font-size:12px;letter-spacing:.13em}
+ .hero-divider{font-size:13px;margin-bottom:18px}
+ h1{font-size:clamp(54px,14vw,78px);line-height:.9}
+ .hero-sub{font-size:16px;max-width:265px;margin-top:19px}
+ .hero-top{display:none}
+ .story-start{padding-top:25px}
+ .couple-names{font-size:18px;letter-spacing:.08em}
+}
