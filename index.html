@@ -118,6 +118,17 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 .wish-card b{display:block;margin-top:10px;font-size:.82rem;color:#5D4037}
 .wish-card span{font-size:10px;letter-spacing:1px;color:#8a6f6a}
 .wish-wa-btn{flex:1;padding:14px 8px;border-radius:14px;border:none;font-weight:700;font-size:.85rem;cursor:pointer;color:#fff}
+/* 🎵 БІЗДІҢ ӘНДЕР */
+.songs-sec{max-width:920px;margin:0 auto;padding:10px 18px 30px;position:relative;z-index:2;text-align:center}
+.song-card{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #ffd1dc;border-radius:20px;padding:14px;max-width:660px;margin:0 auto 14px;box-shadow:0 10px 26px rgba(217,91,120,.14);text-align:left;transition:.25s;cursor:pointer}
+.song-card:hover{transform:scale(1.02);box-shadow:0 14px 32px rgba(217,91,120,.25)}
+.song-num{width:48px;height:48px;min-width:48px;border-radius:14px;background:linear-gradient(135deg,#d95b78,#ff8fa3);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 6px 14px rgba(217,91,120,.35)}
+.song-info{flex:1;min-width:0}
+.song-info b{font-size:1.05rem;color:#5D4037;display:block;line-height:1.25}
+.song-info span{font-size:.82rem;color:#8a6f6a;display:block;margin-top:1px}
+.song-info i{font-family:'Caveat',cursive;font-size:1.25rem;color:#d95b78;display:block;margin-top:2px;line-height:1.1;font-style:normal}
+.song-play{width:52px;height:52px;min-width:52px;border-radius:50%;background:#d95b78;color:#fff;border:none;font-size:1.2rem;cursor:pointer;box-shadow:0 8px 18px rgba(217,91,120,.4);display:flex;align-items:center;justify-content:center;text-decoration:none}
+.song-play:active{transform:scale(.92)}
 </style>
 </head>
 <body>
@@ -212,6 +223,39 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8a6f6a;text-align:c
 <div style="text-align:right"><b>Қызылорда</b></div>
 </div>
 </div>
+</div>
+
+<!-- 🎵 БІЗДІҢ ӘНДЕР - АСПАННЫҢ АСТЫНДА 🎵 -->
+<div class="songs-sec" id="songs">
+<span class="tag">БІРГЕ ТЫҢДАЙТЫН ӘНДЕРІМІЗ</span>
+<h2 class="title">Біздің <em>әндер 🎵</em></h2>
+<p class="sub">Әр әннің артында біздің бір естелігіміз бар. Бас, тыңда, еске ал ♥</p>
+
+<div class="song-card" onclick="window.open('https://youtu.be/mRJmb1flyGw','_blank')">
+<div class="song-num">🎻</div>
+<div class="song-info"><b>Бегімайдың жыры</b><span>Саят Медеуов & Ақбота Керімбекова</span><i>Біздің ең жүрекке жақын әніміз ♥</i></div>
+<a class="song-play" href="https://youtu.be/mRJmb1flyGw" target="_blank" onclick="event.stopPropagation()">▶</a>
+</div>
+
+<div class="song-card" onclick="window.open('https://youtu.be/eTfMSwWGT3c','_blank')">
+<div class="song-num">🌙</div>
+<div class="song-info"><b>Ей, Перизат</b><span>Мұхтар Ханзада</span><i>Осы әнді естігенде бірден сен есіме түсесің</i></div>
+<a class="song-play" href="https://youtu.be/eTfMSwWGT3c" target="_blank" onclick="event.stopPropagation()">▶</a>
+</div>
+
+<div class="song-card" onclick="window.open('https://youtu.be/7kKZAkiX114','_blank')">
+<div class="song-num">💌</div>
+<div class="song-info"><b>Болмай ма?</b><span>Әділет Жауғашар</span><i>Сағынғанда тыңдайтын әніміз</i></div>
+<a class="song-play" href="https://youtu.be/7kKZAkiX114" target="_blank" onclick="event.stopPropagation()">▶</a>
+</div>
+
+<div class="song-card" onclick="window.open('https://youtu.be/7UWW2bDEDE8','_blank')">
+<div class="song-num">❤️</div>
+<div class="song-info"><b>Сені сүйем</b><span>Argonya</span><i>Бұл ән - біз туралы, дәл біз туралы ♥</i></div>
+<a class="song-play" href="https://youtu.be/7UWW2bDEDE8" target="_blank" onclick="event.stopPropagation()">▶</a>
+</div>
+
+<p style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:10px">ӘНДІ БАСҚАНДА YOUTUBE-ТА АШЫЛАДЫ 🎧</p>
 </div>
 
 <div class="miss-sec">
