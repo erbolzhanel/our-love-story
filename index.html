@@ -18,8 +18,14 @@
     </div>
   </nav>
 <div class="music-player">
-  <span>♫ Мұхтар Ханзада — Сен туралы</span>
-  <audio controls preload="metadata">
+  <button id="musicToggle" class="music-button">▶</button>
+  <div class="music-info">
+    <span class="music-title">Мұхтар Ханзада</span>
+    <span class="music-subtitle">Сен туралы ♡</span>
+  </div>
+  <span class="music-note">♫</span>
+
+  <audio id="loveMusic" preload="metadata">
     <source src="sen-turaly.mp3" type="audio/mpeg">
   </audio>
 </div>
