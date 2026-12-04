@@ -26,35 +26,35 @@ section{padding:28px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .tag{font-size:11px;letter-spacing:3px;color:#E76F51;font-weight:600}
 .title{font-size:clamp(2rem,5vw,3rem);color:#5D4037;line-height:1.2;margin:10px 0 14px}.title em{color:#d95b78;font-style:italic}
 .sub{color:#8a6f6a;max-width:540px;margin:0 auto 22px;font-size:.95rem}
-/* 💖 БАСТЫ БЕТ - КІРГЕНДЕ COVER.JPG */
-.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 20px 40px;overflow:hidden;background:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.35)),url('https://github.com/erbolzhanel/our-love-story/blob/main/images/cover.jpg?raw=true');background-size:cover;background-position:center}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(255,255,255,.25) 0%,transparent 40%),radial-gradient(circle at 85% 30%,rgba(255,255,255,.2) 0%,transparent 45%),linear-gradient(180deg,rgba(255,249,240,0) 0%,rgba(255,232,214,.65) 88%,#FFF0E0 100%)}
-.hero-top{position:relative;z-index:2;font-size:11px;letter-spacing:4px;color:#fff;font-weight:700;margin-bottom:18px;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+/* 💖 БАСТЫ БЕТ - ФОН ШАБДАЛЫ СОЛ КҮЙІ */
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 20px 40px;overflow:hidden;background:linear-gradient(180deg,#FFF9F0 0%,#FFE8D6 55%,#FFDCC8 100%)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(255,255,255,.8) 0%,transparent 40%),radial-gradient(circle at 85% 30%,rgba(255,255,255,.7) 0%,transparent 45%),radial-gradient(circle at 50% 85%,rgba(255,182,193,.35) 0%,transparent 50%)}
+.hero-top{position:relative;z-index:2;font-size:11px;letter-spacing:4px;color:#E76F51;font-weight:700;margin-bottom:18px}
 .heart-hero-wrap{position:relative;z-index:2;width:min(88vw,360px);aspect-ratio:1/0.92;margin:0 auto}
-/* ✨ ЖҮРЕК СЫРТЫНДАҒЫ БАЯУ АЙНАЛАТЫН ШЕҢБЕР */
 .heart-ring{position:absolute;inset:-16px -18px -14px -18px;z-index:1;pointer-events:none;animation:slowSpin 18s linear infinite}
-.heart-ring::before{content:"";position:absolute;inset:0;border:2px dashed rgba(255,255,255,.95);border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.35),0 0 22px rgba(255,92,138,.55)}
-.heart-ring::after{content:"♥";position:absolute;top:-8px;left:50%;transform:translateX(-50%);background:#fff;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#d95b78;font-size:14px;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.heart-ring::before{content:"";position:absolute;inset:0;border:2px dashed rgba(255,138,101,.9);border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.6),0 0 22px rgba(255,92,138,.35)}
+.heart-ring::after{content:"♥";position:absolute;top:-8px;left:50%;transform:translateX(-50%);background:#fff;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#d95b78;font-size:14px;box-shadow:0 4px 10px rgba(0,0,0,.15)}
 @keyframes slowSpin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
 .heart-ring-2{position:absolute;inset:-8px -10px -6px -10px;z-index:1;pointer-events:none;animation:slowSpinRev 24s linear infinite}
-.heart-ring-2::before{content:"";position:absolute;inset:0;border:1.5px dotted rgba(255,255,255,.8);border-radius:50%}
+.heart-ring-2::before{content:"";position:absolute;inset:0;border:1.5px dotted rgba(255,138,101,.7);border-radius:50%}
 @keyframes slowSpinRev{from{transform:rotate(360deg)}to{transform:rotate(0)}}
-.heart-hero-wrap::before{content:"🌸";position:absolute;left:-8px;top:12%;font-size:32px;z-index:4;filter:drop-shadow(0 4px 8px rgba(0,0,0,.3));transform:rotate(-15deg)}
-.heart-hero-wrap::after{content:"🌸";position:absolute;right:-6px;top:28%;font-size:28px;z-index:4;filter:drop-shadow(0 4px 8px rgba(0,0,0,.3));transform:rotate(20deg)}
-.heart-photo{width:100%;height:100%;position:relative;z-index:2;filter:drop-shadow(0 18px 32px rgba(0,0,0,.4)) drop-shadow(0 0 24px rgba(255,92,138,.45));animation:heartbeat 2.2s infinite}
-.heart-photo-inner{width:100%;height:100%;background:url('https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/selfie.jpg') center/cover;clip-path:path('M 180 330 C 80 260 0 190 0 100 C 0 40 40 0 90 0 C 130 0 160 30 180 65 C 200 30 230 0 270 0 C 320 0 360 40 360 100 C 360 190 280 260 180 330 Z');background-color:#ffd1dc}
-.heart-photo-border{position:absolute;inset:-6px;z-index:-1;background:#fff;clip-path:path('M 180 330 C 80 260 0 190 0 100 C 0 40 40 0 90 0 C 130 0 160 30 180 65 C 200 30 230 0 270 0 C 320 0 360 40 360 100 C 360 190 280 260 180 330 Z');filter:drop-shadow(0 10px 20px rgba(0,0,0,.25))}
+.heart-hero-wrap::before{content:"🌸";position:absolute;left:-8px;top:12%;font-size:32px;z-index:4;filter:drop-shadow(0 4px 8px rgba(0,0,0,.2));transform:rotate(-15deg)}
+.heart-hero-wrap::after{content:"🌸";position:absolute;right:-6px;top:28%;font-size:28px;z-index:4;filter:drop-shadow(0 4px 8px rgba(0,0,0,.2));transform:rotate(20deg)}
+.heart-photo{width:100%;height:100%;position:relative;z-index:2;filter:drop-shadow(0 18px 32px rgba(217,91,120,.35)) drop-shadow(0 0 24px rgba(255,92,138,.25));animation:heartbeat 2.2s infinite}
+/* 🖼️ ЖҮРЕК ІШІНДЕ - ЕНДІ COVER.JPG */
+.heart-photo-inner{width:100%;height:100%;background:url('https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/cover.jpg') center/cover;clip-path:path('M 180 330 C 80 260 0 190 0 100 C 0 40 40 0 90 0 C 130 0 160 30 180 65 C 200 30 230 0 270 0 C 320 0 360 40 360 100 C 360 190 280 260 180 330 Z');background-color:#ffd1dc}
+.heart-photo-border{position:absolute;inset:-6px;z-index:-1;background:#fff;clip-path:path('M 180 330 C 80 260 0 190 0 100 C 0 40 40 0 90 0 C 130 0 160 30 180 65 C 200 30 230 0 270 0 C 320 0 360 40 360 100 C 360 190 280 260 180 330 Z');filter:drop-shadow(0 10px 20px rgba(0,0,0,.15))}
 .heart-float{position:absolute;font-size:22px;z-index:3;animation:heartbeat 1.8s infinite;filter:drop-shadow(0 0 10px #ff8fa3)}
 .heart-float.f1{left:6%;top:52%}
 .heart-float.f2{right:4%;top:55%;animation-delay:.4s}
 .heart-float.f3{left:12%;bottom:2%;font-size:18px}
 .heart-float.f4{right:12%;bottom:4%;font-size:18px}
 .hero-names{position:relative;z-index:2;margin-top:22px}
-.hero-names h1{font-size:clamp(2.6rem,9vw,4rem);line-height:1;color:#fff;text-shadow:0 4px 20px rgba(0,0,0,.6)}
-.hero-names h1 span{color:#ff8fa3}
-.hero-slogan{position:relative;z-index:2;margin-top:10px;font-family:'Caveat',cursive;font-size:2.1rem;line-height:1.1;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)}
-/* ✈️ ALMATY - QYZYLORDA ҰШАҚ АНИМАЦИЯСЫ - КІШКЕНТАЙ */
-.route-box{position:relative;z-index:2;margin-top:14px;width:min(88vw,340px);background:rgba(255,255,255,.92);border-radius:999px;padding:10px 14px 12px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.hero-names h1{font-size:clamp(2.6rem,9vw,4rem);line-height:1;color:#5D4037;text-shadow:0 4px 20px rgba(255,255,255,.8)}
+.hero-names h1 span{color:#d95b78}
+.hero-slogan{position:relative;z-index:2;margin-top:10px;font-family:'Caveat',cursive;font-size:2.1rem;line-height:1.1;color:#7A4A3A}
+/* ✈️ ALMATY - QYZYLORDA */
+.route-box{position:relative;z-index:2;margin-top:14px;width:min(88vw,340px);background:rgba(255,255,255,.92);border-radius:999px;padding:10px 14px 12px;box-shadow:0 10px 24px rgba(255,138,101,.25)}
 .route-line{position:relative;height:22px;margin:2px 8px 4px;border-top:2px dashed #FF8A65}
 .route-plane{position:absolute;top:-13px;left:0;font-size:20px;animation:flyPlane 4.5s ease-in-out infinite;filter:drop-shadow(0 2px 4px rgba(0,0,0,.2))}
 @keyframes flyPlane{0%{left:0;transform:translateY(0) rotate(0)}25%{transform:translateY(-3px) rotate(3deg)}50%{left:50%;transform:translateY(0) rotate(0)}75%{transform:translateY(-3px) rotate(-2deg)}100%{left:calc(100% - 22px);transform:translateY(0) rotate(0)}}
@@ -62,19 +62,23 @@ section{padding:28px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .route-cities{display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:1.5px;font-weight:700;color:#5D4037}
 .route-cities small{display:block;font-size:9px;letter-spacing:1px;color:#8a6f6a;font-weight:500}
 .route-center{font-size:11px;color:#d95b78}
-.hero-scroll{position:relative;z-index:2;margin-top:18px;font-size:11px;letter-spacing:3px;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.hero-scroll{position:relative;z-index:2;margin-top:18px;font-size:11px;letter-spacing:3px;color:#B08968}
 .hero-scroll span{display:block;font-size:22px;margin-top:4px;animation:heartbeat 1.6s infinite}
 .pill{display:inline-flex;gap:10px;padding:8px 22px;border-radius:999px;background:rgba(255,255,255,.92);color:#2f2422;font-size:12px;letter-spacing:2.5px}
 .card{background:rgba(255,255,255,.96);color:#2f2422;border:1px solid #FFE0C7;border-radius:24px;padding:30px 20px;max-width:660px;margin:0 auto 10px;box-shadow:0 14px 36px rgba(255,138,101,.18)}
 .card .tag{color:#d95b78}.card .title{color:#5D4037}.card .sub{color:#8a6f6a}
-/* 📜 БҰЛТТАН ШЫҚҚАН ХАТ - КІШКЕНТАЙ, КӨП ОРЫН АЛМАЙДЫ */
-.quote-cloud{position:relative;max-width:520px;margin:0 auto 18px;background:#FFFEF9;border:1px solid #FFE0C7;border-radius:22px;padding:14px 18px 14px 52px;text-align:left;box-shadow:0 10px 24px rgba(255,138,101,.14);overflow:visible}
-.quote-cloud::before{content:"";position:absolute;left:18px;top:-12px;width:28px;height:28px;background:#FFFEF9;border-left:1px solid #FFE0C7;border-top:1px solid #FFE0C7;border-radius:50% 50% 0 0;transform:rotate(-18deg)}
-.quote-cloud::after{content:"☁️";position:absolute;right:10px;top:-14px;font-size:22px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.1))}
-.quote-icon{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:26px}
-.quote-cloud b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.22rem;line-height:1.25;color:#5D4037}
-.quote-cloud b em{color:#d95b78;font-style:italic}
-.quote-cloud p{font-size:.82rem;color:#8a6f6a;margin-top:3px;line-height:1.45}
+/* ☁️ КІШКЕНТАЙ АНИМАЦИЯЛЫҚ БҰЛТ - 📜 ЖОҚ, ТЕК ЖАЗУ */
+.cloud-wrap{position:relative;max-width:520px;margin:6px auto 18px;animation:floatCloud 3.5s ease-in-out infinite}
+@keyframes floatCloud{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.cloud-box{position:relative;background:#fff;border-radius:28px;padding:16px 20px 14px;box-shadow:0 12px 26px rgba(255,138,101,.18),0 0 0 1px #FFE0C7;text-align:center}
+.cloud-box::before{content:"";position:absolute;left:38px;top:-14px;width:34px;height:34px;background:#fff;border-radius:50%;box-shadow:-2px -2px 0 #FFE0C7}
+.cloud-box::after{content:"";position:absolute;left:62px;top:-9px;width:22px;height:22px;background:#fff;border-radius:50%}
+.cloud-tail{position:absolute;left:50%;bottom:-7px;transform:translateX(-50%) rotate(45deg);width:14px;height:14px;background:#fff;border-right:1px solid #FFE0C7;border-bottom:1px solid #FFE0C7}
+.cloud-box b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.35rem;line-height:1.25;color:#5D4037;position:relative;z-index:2}
+.cloud-box b em{color:#d95b78;font-style:italic}
+.cloud-box p{font-size:.82rem;color:#8a6f6a;margin-top:4px;line-height:1.45;position:relative;z-index:2}
+.cloud-mini{position:absolute;font-size:14px;opacity:.7;animation:twinkleCloud 2s infinite}
+@keyframes twinkleCloud{0%,100%{opacity:.4;transform:scale(.9)}50%{opacity:1;transform:scale(1.15)}}
 .timer{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:22px 0 10px}
 .time-circle{width:96px;height:96px;border-radius:50%;background:#fff0f3;border:3px solid #ffb6c9;box-shadow:0 0 0 4px #fff,0 0 0 6px #ffd1dc,0 10px 22px rgba(217,91,120,.22);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
 .time-circle::before{content:"🌸";position:absolute;top:-10px;left:50%;transform:translateX(-50%);font-size:16px;background:#fff;border-radius:50%;padding:2px}
@@ -211,7 +215,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 </button>
 <audio id="bgMusic" loop><source src="music.mp3" type="audio/mpeg"></audio>
 <div class="floating" id="floating"></div>
-<!-- 💖 БАСТЫ БЕТ - COVER.JPG -->
+<!-- 💖 БАСТЫ БЕТ - ФОН ШАБДАЛЫ, ЖҮРЕК ІШІНДЕ COVER.JPG -->
 <header class="hero">
 <div class="hero-top">✦ БІЗДІҢ КІШКЕНТАЙ ӘЛЕМІМІЗ ✦</div>
 <div class="heart-hero-wrap">
@@ -222,7 +226,6 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 </div>
 <div class="hero-names"><h1>Ербол <span>♥</span> Жанель</h1></div>
 <div class="hero-slogan">Екі қала, бір жүрек</div>
-<!-- ✈️ ALMATY - QYZYLORDA -->
 <div class="route-box">
 <div class="route-cities"><span>ALMATY<small>Ербол</small></span><span class="route-center">≈ 1200 км ♥</span><span style="text-align:right">QYZYLORDA<small>Жанель</small></span></div>
 <div class="route-line"><div class="route-plane-trail"></div><div class="route-plane">✈️</div></div>
@@ -233,11 +236,15 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
 <section id="story">
 <span class="tag">БӘРІ ОСЫ ЖЕРДЕН БАСТАЛДЫ</span>
-<!-- 📜 БҰЛТ-ХАТ - КІШКЕНТАЙ -->
-<div class="quote-cloud">
-<div class="quote-icon">📜</div>
+<!-- ☁️ КІШКЕНТАЙ АНИМАЦИЯЛЫҚ БҰЛТ - 📜 ЖОҚ -->
+<div class="cloud-wrap">
+<div class="cloud-box">
+<div class="cloud-tail"></div>
+<span class="cloud-mini" style="left:10px;top:6px">✨</span>
+<span class="cloud-mini" style="right:12px;top:8px">♥</span>
 <b>Уақыт өтеді, <em>естелік қалады.</em></b>
 <p>Кейбір күндер күнтізбеде ғана қалмайды. Олар жүректе өз орнын табады.</p>
+</div>
 </div>
 <div class="card">
 <div class="tag">БІРГЕ ӨТКІЗГЕН УАҚЫТЫМЫЗ</div>
@@ -596,7 +603,7 @@ renderWishes(); showWish(0);
 setInterval(function(){ wishIdx=(wishIdx+1)%wishes.length; showWish(wishIdx); },5000);
 </script>
 <script>
-// ♥ ЖАҢА ЕСЕПТЕГІШ - жұмыс істейді
+// ♥ ЖАҢА ЕСЕПТЕГІШ
 (function(){
   var el = document.getElementById('visitCount');
   if(!el) return;
