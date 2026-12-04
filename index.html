@@ -50,8 +50,7 @@ section{padding:14px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .heart-hero-wrap::before{content:"🌸";position:absolute;left:-8px;top:12%;font-size:32px;z-index:4;filter:drop-shadow(0 4px 8px rgba(0,0,0,.2));transform:rotate(-15deg)}
 .heart-hero-wrap::after{content:"🌸";position:absolute;right:-6px;top:28%;font-size:28px;z-index:4;filter:drop-shadow(0 4px 8px rgba(0,0,0,.2));transform:rotate(20deg)}
 .heart-photo{width:100%;height:100%;position:relative;z-index:2;filter:drop-shadow(0 18px 32px rgba(217,91,120,.35)) drop-shadow(0 0 24px rgba(255,92,138,.25));animation:heartbeat 2.2s infinite}
-.heart-photo-inner{width:100%;height:100%;background:linear-gradient(180deg,#ffd1dc,#ff8a9a),url('https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/cover.jpg') center/cover;clip-path:path('M 180 330 C 80 260 0 190 0 100 C 0 40 40 0 90 0 C 130 0 160 30 180 65 C 200 30 230 0 270 0 C 320 0 360 40 360 100 C 360 190 280 260 180 330 Z');background-color:#ffd1dc;display:flex;align-items:center;justify-content:center}
-.heart-photo-inner::after{content:"Ербол ♥ Жанель";font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:#fff;text-shadow:0 4px 16px rgba(0,0,0,.35);text-align:center;padding:20px;z-index:2}
+.heart-photo-inner{width:100%;height:100%;background:linear-gradient(180deg,rgba(255,209,220,.15),rgba(255,138,154,.15)),url('https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/cover.jpg') center/cover !important;clip-path:path('M 180 330 C 80 260 0 190 0 100 C 0 40 40 0 90 0 C 130 0 160 30 180 65 C 200 30 230 0 270 0 C 320 0 360 40 360 100 C 360 190 280 260 180 330 Z');background-color:#ffd1dc;display:flex;align-items:center;justify-content:center}
 .heart-photo-border{position:absolute;inset:-6px;z-index:-1;background:#fff;clip-path:path('M 180 330 C 80 260 0 190 0 100 C 0 40 40 0 90 0 C 130 0 160 30 180 65 C 200 30 230 0 270 0 C 320 0 360 40 360 100 C 360 190 280 260 180 330 Z');filter:drop-shadow(0 10px 20px rgba(0,0,0,.15))}
 .heart-float{position:absolute;font-size:22px;z-index:3;animation:heartbeat 1.8s infinite;filter:drop-shadow(0 0 10px #ff8fa3)}
 .heart-float.f1{left:6%;top:52%}
@@ -611,7 +610,6 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 </div>
 
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
-<!-- ===== ИНСТАГРАМ - @erbolstan / @zhanelya.kn ===== -->
 <section id="insta" style="padding-top:6px;padding-bottom:6px">
   <div class="album-cloud">
     <div class="album-cloud-inner">
@@ -625,7 +623,9 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
   <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;max-width:660px;margin:0 auto">
     <a class="insta-card" href="https://instagram.com/erbolstan" target="_blank" style="background:linear-gradient(135deg,#405DE6,#833AB4,#FD1D1D,#FCB045)">
       <div class="insta-inner">
-        <div class="insta-ava" style="background:linear-gradient(135deg,#405DE6,#FD1D1D,#FCB045)"><div class="insta-ava-in">💙</div></div>
+        <div class="insta-ava" style="background:linear-gradient(135deg,#405DE6,#FD1D1D,#FCB045);padding:3px;overflow:hidden">
+          <img src="erbol.jpg" style="width:100%;height:100%;object-fit:cover;border-radius:50%;display:block" alt="Ербол">
+        </div>
         <b style="display:block;margin-top:12px;font-size:1.25rem;color:#5D4037">Ербол</b>
         <span style="color:#833AB4;font-weight:700">@erbolstan</span>
         <span style="display:block;margin-top:4px;font-size:12px;color:#8a6f6a">Алматы • Ербол</span>
@@ -634,7 +634,9 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
     </a>
     <a class="insta-card" href="https://instagram.com/zhanelya.kn" target="_blank" style="background:linear-gradient(135deg,#833AB4,#FD1D1D,#FCB045)">
       <div class="insta-inner">
-        <div class="insta-ava" style="background:linear-gradient(135deg,#FD1D1D,#FCB045,#FFDC80)"><div class="insta-ava-in">💖</div></div>
+        <div class="insta-ava" style="background:linear-gradient(135deg,#FD1D1D,#FCB045,#FFDC80);padding:3px;overflow:hidden">
+          <img src="zhanel.jpg" style="width:100%;height:100%;object-fit:cover;border-radius:50%;display:block" alt="Жанель">
+        </div>
         <b style="display:block;margin-top:12px;font-size:1.25rem;color:#5D4037">Жанель</b>
         <span style="color:#d95b78;font-weight:700">@zhanelya.kn</span>
         <span style="display:block;margin-top:4px;font-size:12px;color:#8a6f6a">Қызылорда • Жанель</span>
@@ -644,7 +646,6 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
   </div>
   <p style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:12px">БАСҚАНДА ИНСТАГРАМ АШЫЛАДЫ ♥</p>
 </section>
-<!-- ===== / ИНСТАГРАМ ===== -->
 
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
 <div style="max-width:660px;margin:0 auto;padding:0 18px 10px;position:relative;z-index:2;text-align:center">
