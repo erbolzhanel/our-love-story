@@ -291,37 +291,6 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 .song-player-top button{background:rgba(255,255,255,.2);border:none;color:#fff;width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:14px}
 .song-player iframe{width:100%;height:230px;border:none;display:block;background:#000}
 .song-now{font-size:11px;letter-spacing:2px;color:#FFE0C7;margin-top:2px}
-/* ===== ПЕРЕПИСКА - КАРТАНЫҢ АСТЫНДА ===== */
-.chat-sec{max-width:920px;margin:0 auto;padding:6px 18px 14px;position:relative;z-index:2;text-align:center}
-.chat-head{max-width:660px;margin:4px auto 14px;background:linear-gradient(135deg,#fff,#FFF0E0);border-radius:26px;padding:18px 22px 16px;box-shadow:0 14px 28px rgba(255,138,101,.2),0 0 0 1px #FFE0C7;text-align:center}
-.chat-head .mini-tag{font-size:10px;letter-spacing:3px;color:#E76F51;font-weight:700}
-.chat-head b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.7rem;line-height:1.2;color:#5D4037;margin-top:2px}
-.chat-head b em{color:#d95b78;font-style:italic}
-.chat-head p{font-size:.83rem;color:#8a6f6a;margin-top:4px}
-.chat-box{max-width:660px;margin:0 auto;background:#fff;border:1px solid #FFE0C7;border-radius:24px;padding:16px 12px 14px;box-shadow:0 14px 30px rgba(255,138,101,.15);text-align:left}
-.chat-top{display:flex;align-items:center;gap:10px;padding:0 4px 12px;border-bottom:1px solid #f0f0f0;margin-bottom:14px}
-.chat-top .ava{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#FF8A65,#d95b78);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700}
-.chat-top b{font-size:14px;display:block;color:#2f2422}
-.chat-top span{font-size:11px;color:#2e7d32}
-.chat-date{text-align:center;font-size:11px;color:#999;background:#f5f5f5;display:block;width:fit-content;margin:0 auto 14px;padding:6px 13px;border-radius:20px}
-.chat-row{display:flex;gap:8px;margin-bottom:13px;align-items:flex-end}
-.chat-row.right{flex-direction:row-reverse}
-.chat-row .cava{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#fff;flex-shrink:0}
-.chat-row.right .cava{background:#6a8dff}
-.chat-row.left .cava{background:#ff8fab}
-.chat-bubble{max-width:76%;padding:11px 14px;font-size:15px;line-height:1.45;border-radius:18px;word-wrap:break-word}
-.chat-row.right .chat-bubble{background:#6a8dff;color:#fff;border-bottom-right-radius:6px}
-.chat-row.left .chat-bubble{background:#f1f1f1;color:#222;border-bottom-left-radius:6px}
-.chat-time{font-size:10px;opacity:.75;margin-top:4px;display:block;text-align:right}
-.chat-row.left .chat-time{text-align:left}
-.chat-typing{display:flex;gap:4px;background:#f1f1f1;padding:12px 14px;border-radius:18px;width:fit-content;margin-bottom:12px}
-.chat-typing i{width:7px;height:7px;background:#999;border-radius:50%;display:block;animation:blinkChat 1s infinite}
-.chat-typing i:nth-child(2){animation-delay:.2s}.chat-typing i:nth-child(3){animation-delay:.4s}
-@keyframes blinkChat{0%,100%{opacity:.3}50%{opacity:1}}
-.chat-input{margin-top:6px;display:flex;gap:8px;align-items:center;background:#f7f7f7;border-radius:25px;padding:6px 6px 6px 14px}
-.chat-input span{flex:1;font-size:13px;color:#aaa;text-align:left}
-.chat-input b{background:#ff5c8a;color:#fff;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px}
-.chat-note{font-size:11px;color:#aaa;text-align:center;margin-top:10px}
 </style>
 </head>
 <body>
@@ -406,30 +375,6 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 </div>
 </div>
 </section>
-
-<!-- ===== ПЕРЕПИСКА - КАРТАНЫҢ АСТЫНДА - ОСЫ ЖЕРГЕ ҚОСЫЛДЫ ===== -->
-<div class="chat-sec" id="chat">
-<div class="chat-head">
-<div class="mini-tag">БІЗДІҢ ЕҢ СҮЙІКТІ СӨЙЛЕСУІМІЗ</div>
-<b>Біздің <em>переписка 💬</em></b>
-<p>Картаның астында тұрған, жүректен шыққан сөздер ♥</p>
-</div>
-<div class="chat-box">
-<div class="chat-top"><div class="ava">Ж</div><div><b>Жанель 💖</b><span>● желіде — дәл қазір</span></div><span style="margin-left:auto;font-size:20px">💕</span></div>
-<span class="chat-date">Бүгін</span>
-<div class="chat-row right"><div class="cava">Е</div><div class="chat-bubble">Құдай үйіп-төгіп бере салыпты<span class="chat-time">20:14 ✓✓</span></div></div>
-<div class="chat-row right"><div class="cava">Е</div><div class="chat-bubble">Балапан дей берейінші<span class="chat-time">20:15 ✓✓</span></div></div>
-<div class="chat-row left"><div class="cava">Ж</div><div class="chat-bubble">Балапан демеңізші<span class="chat-time">20:16</span></div></div>
-<div class="chat-row right"><div class="cava">Е</div><div class="chat-bubble">Давай давай<span class="chat-time">20:17 ✓✓</span></div></div>
-<div class="chat-row left"><div class="cava">Ж</div><div class="chat-bubble">Жақсы ғой, Ербол 😘<span class="chat-time">20:18</span></div></div>
-<div class="chat-row right"><div class="cava">Е</div><div class="chat-bubble">Сені сағындым ❤️<span class="chat-time">20:19 ✓✓</span></div></div>
-<div style="display:flex;gap:8px;align-items:flex-end;margin-bottom:6px"><div class="cava" style="width:34px;height:34px;border-radius:50%;background:#ff8fab;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700">Ж</div><div class="chat-typing"><i></i><i></i><i></i></div></div>
-<div class="chat-input"><span>Хабарлама жазу...</span><b>❤️</b></div>
-<p class="chat-note">Бұл переписка — біздің шынайы сөйлескенімізден 💬</p>
-</div>
-</div>
-<!-- ===== ПЕРЕПИСКА БІТТІ ===== -->
-
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
 <section id="album-sec">
 <div class="album-cloud">
