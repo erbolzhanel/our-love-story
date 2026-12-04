@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Montserrat,sans-serif;background:linear-gradient(180deg,#F9F4FF 0%,#F0E9FF 35%,#E9DFFF 65%,#EDE7F6 100%);background-attachment:fixed;color:#2f2422;line-height:1.65;overflow-x:hidden}
+body{font-family:Montserrat,sans-serif;background:linear-gradient(180deg,#FFF9F0 0%,#FFF0E0 30%,#FFE8D6 60%,#FFDCC8 100%);background-attachment:fixed;color:#2f2422;line-height:1.65;overflow-x:hidden}
 h1,h2,h3{font-family:'Cormorant Garamond',serif}
 .floating{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
 .p{position:absolute;top:-40px;opacity:.75;animation:fall linear infinite}
@@ -18,20 +18,20 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif}
 .heart-shape:before{left:-9px;top:0}.heart-shape:after{top:-9px;left:0}
 .flower{width:20px;height:20px;position:relative}.flower i{position:absolute;width:9px;height:9px;background:#ffb6c9;border-radius:50%}.flower i:nth-child(1){left:5px;top:0}.flower i:nth-child(2){right:0;top:5px}.flower i:nth-child(3){left:5px;bottom:0}.flower i:nth-child(4){left:0;top:5px}.flower b{position:absolute;width:7px;height:7px;background:#ffca3a;border-radius:50%;left:6px;top:6px}
 .star{width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-bottom:14px solid #ffd166;position:relative}.star:after{content:"";position:absolute;left:-9px;top:5px;border-left:9px solid transparent;border-right:9px solid transparent;border-top:14px solid #ffd166}
-.note{font-size:22px;color:#c77dff}.leaf{width:18px;height:22px;background:#a8d5a2;border-radius:0 50% 0 50%;transform:rotate(30deg)}
+.note{font-size:22px;color:#ff8a65}.leaf{width:18px;height:22px;background:#a8d5a2;border-radius:0 50% 0 50%;transform:rotate(30deg)}
 section{padding:28px 18px;max-width:920px;margin:0 auto;position:relative;z-index:2;text-align:center}
 #story{padding-bottom:8px}
 #time{padding-top:8px;padding-bottom:8px}
 #album-sec{padding-top:8px;padding-bottom:8px}
-.tag{font-size:11px;letter-spacing:3px;color:#a06ee1;font-weight:600}
-.title{font-size:clamp(2rem,5vw,3rem);color:#4A2C6B;line-height:1.2;margin:10px 0 14px}.title em{color:#d95b78;font-style:italic}
-.sub{color:#6B5A7A;max-width:540px;margin:0 auto 22px;font-size:.95rem}
+.tag{font-size:11px;letter-spacing:3px;color:#E76F51;font-weight:600}
+.title{font-size:clamp(2rem,5vw,3rem);color:#5D4037;line-height:1.2;margin:10px 0 14px}.title em{color:#d95b78;font-style:italic}
+.sub{color:#8a6f6a;max-width:540px;margin:0 auto 22px;font-size:.95rem}
 .hero{min-height:100vh;background:linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.25)),url('https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/cover.jpg');background-size:cover;background-position:center;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px;gap:18px}
 .hero-img-big{width:100%;max-width:520px;height:auto;display:block;filter:drop-shadow(0 8px 24px rgba(0,0,0,.5))}
 .hero-img-title{width:100%;max-width:680px;height:auto;display:block;filter:drop-shadow(0 6px 20px rgba(0,0,0,.55))}
 .hero-img-sub{width:100%;max-width:520px;height:auto;display:block;filter:drop-shadow(0 4px 14px rgba(0,0,0,.45))}
 .pill{display:inline-flex;gap:10px;padding:8px 22px;border-radius:999px;background:rgba(255,255,255,.92);color:#2f2422;font-size:12px;letter-spacing:2.5px}
-.card{background:rgba(255,255,255,.96);color:#2f2422;border:1px solid #E6DBFF;border-radius:24px;padding:30px 20px;max-width:660px;margin:0 auto 10px;box-shadow:0 14px 36px rgba(150,110,200,.18)}
+.card{background:rgba(255,255,255,.96);color:#2f2422;border:1px solid #FFE0C7;border-radius:24px;padding:30px 20px;max-width:660px;margin:0 auto 10px;box-shadow:0 14px 36px rgba(255,138,101,.18)}
 .card .tag{color:#d95b78}.card .title{color:#5D4037}.card .sub{color:#8a6f6a}
 .timer{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:22px 0 10px}
 .time-circle{width:96px;height:96px;border-radius:50%;background:#fff0f3;border:3px solid #ffb6c9;box-shadow:0 0 0 4px #fff,0 0 0 6px #ffd1dc,0 10px 22px rgba(217,91,120,.22);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
@@ -41,9 +41,9 @@ section{padding:28px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .time-circle .unit{font-size:9px;letter-spacing:2px;color:#8a6f6a;font-weight:600;margin-top:2px}
 @media(max-width:480px){.time-circle{width:78px;height:78px}.time-circle .num{font-size:1.8rem}.hero-img-big{max-width:88vw}.hero-img-title{max-width:92vw}.hero-img-sub{max-width:84vw}}
 .cal-wrap{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;max-width:660px;margin:0 auto 10px}
-.cal-card{flex:1;min-width:260px;max-width:320px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px rgba(150,110,200,.18);border:1px solid #E6DBFF;position:relative;color:#2f2422}
+.cal-card{flex:1;min-width:260px;max-width:320px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px rgba(255,138,101,.18);border:1px solid #FFE0C7;position:relative;color:#2f2422}
 .cal-card::before{content:"📌";position:absolute;top:-2px;left:50%;transform:translateX(-50%);font-size:22px;z-index:3}
-.cal-top{background:linear-gradient(135deg,#a06ee1,#d95b78);color:#fff;padding:22px 12px 12px;text-align:center}
+.cal-top{background:linear-gradient(135deg,#FF8A65,#d95b78);color:#fff;padding:22px 12px 12px;text-align:center}
 .cal-top small{font-size:10px;letter-spacing:3px;opacity:.9}
 .cal-top b{font-family:'Cormorant Garamond',serif;font-size:1.9rem;display:block;line-height:1.1}
 .cal-body{padding:14px}
@@ -56,17 +56,17 @@ section{padding:28px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .cal-info h3{font-size:1.35rem;color:#5D4037;line-height:1.2}
 .cal-info p{font-size:.85rem;color:#8a6f6a;margin-top:4px}
 .album{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:22px;max-width:800px;margin:0 auto}
-.polaroid{background:#fff;padding:10px 10px 12px;border-radius:4px;box-shadow:0 10px 25px rgba(150,110,200,.2);position:relative;transition:.3s;cursor:pointer}
+.polaroid{background:#fff;padding:10px 10px 12px;border-radius:4px;box-shadow:0 10px 25px rgba(255,138,101,.2);position:relative;transition:.3s;cursor:pointer}
 .polaroid:nth-child(odd){transform:rotate(-2deg)}
 .polaroid:nth-child(even){transform:rotate(2deg)}
 .polaroid:hover{transform:rotate(0) scale(1.05);z-index:5;box-shadow:0 16px 32px rgba(217,91,120,.3)}
-.polaroid::before{content:"";position:absolute;top:-10px;left:50%;transform:translateX(-50%) rotate(-3deg);width:70px;height:22px;background:rgba(230,219,255,.9);border-left:1px dashed #c9b8ff;border-right:1px dashed #c9b8ff;z-index:2}
+.polaroid::before{content:"";position:absolute;top:-10px;left:50%;transform:translateX(-50%) rotate(-3deg);width:70px;height:22px;background:rgba(255,220,200,.9);border-left:1px dashed #ffb6c9;border-right:1px dashed #ffb6c9;z-index:2}
 .polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px;display:block;background:#ffe9e6}
 .polaroid p{font-family:'Caveat',cursive;font-size:1.35rem;line-height:1.1;color:#5D4037;margin-top:8px;text-align:center}
-.polaroid span{font-size:10px;color:#c77dff;display:block;text-align:center;letter-spacing:1px}
+.polaroid span{font-size:10px;color:#ff8a65;display:block;text-align:center;letter-spacing:1px}
 .btn{margin-top:20px;padding:13px 26px;border-radius:999px;border:none;background:#d95b78;color:#fff;font-size:.9rem;cursor:pointer}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;padding:20px;z-index:99}.modal.open{display:flex}.modal div{background:#fff;padding:30px;border-radius:20px;max-width:380px;text-align:center;color:#2f2422}
-footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8A7AA0;text-align:center}
+footer{padding:30px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:center}
 .heart-beat{font-size:36px;line-height:1;display:block;text-align:center;filter:drop-shadow(0 4px 8px rgba(217,91,120,.5));animation:heartbeat 1.4s infinite}
 @keyframes heartbeat{0%,100%{transform:scale(1)}25%{transform:scale(1.25)}60%{transform:scale(1.3)}}
 .pulse-dot{width:20px;height:20px;border-radius:50%;background:#d95b78;border:3px solid #fff;animation:pulseRing 2s infinite}
@@ -75,7 +75,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8A7AA0;text-align:c
 @keyframes spinMusic{from{transform:rotate(0)}to{transform:rotate(360deg)}}
 #musicBtn.playing{animation:spinMusic 3s linear infinite}
 .sky-sec{max-width:920px;margin:10px auto;padding:8px 18px 28px}
-.sky-box{position:relative;height:480px;border-radius:28px;overflow:hidden;background:linear-gradient(180deg,#2a1a4a 0%,#4A2C6B 60%,#7A5BB5 100%);box-shadow:0 20px 50px rgba(74,44,107,.35);cursor:pointer;border:1px solid rgba(255,255,255,.3)}
+.sky-box{position:relative;height:480px;border-radius:28px;overflow:hidden;background:linear-gradient(180deg,#2a1a4a 0%,#4A2C6B 60%,#FF8A65 100%);box-shadow:0 20px 50px rgba(255,138,101,.3);cursor:pointer;border:1px solid rgba(255,255,255,.3)}
 .sky-moon{position:absolute;top:28px;right:32px;width:62px;height:62px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff9c4,#ffe27a);box-shadow:0 0 30px #ffe27a,0 0 80px #ffe27a;z-index:2}
 .sky-moon::after{content:"";position:absolute;width:14px;height:14px;border-radius:50%;background:rgba(0,0,0,.08);left:12px;top:16px;box-shadow:14px 14px 0 rgba(0,0,0,.06)}
 .sky-star{position:absolute;border-radius:50%;background:#fff;animation:twinkle 2s infinite;z-index:1;cursor:pointer}
@@ -92,26 +92,26 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8A7AA0;text-align:c
 .sky-msg{position:absolute;left:50%;top:62%;transform:translate(-50%,0);background:rgba(255,255,255,.96);color:#5D4037;padding:12px 18px;border-radius:16px;font-family:'Caveat',cursive;font-size:1.5rem;line-height:1.2;z-index:10;max-width:85%;box-shadow:0 10px 30px rgba(0,0,0,.4);display:none;text-align:center}
 .sky-hint{position:absolute;left:0;right:0;bottom:62px;text-align:center;color:rgba(255,255,255,.75);font-size:11px;letter-spacing:2px;z-index:5;pointer-events:none}
 .miss-sec{max-width:920px;margin:0 auto;padding:10px 18px 40px;text-align:center;position:relative;z-index:2}
-.miss-card{background:linear-gradient(135deg,#fff0f3,#F0E9FF);border:1px solid #E6DBFF;border-radius:28px;padding:36px 22px;max-width:660px;margin:0 auto;box-shadow:0 16px 36px rgba(150,110,200,.18);position:relative;overflow:hidden;color:#2f2422}
-.miss-btn{background:linear-gradient(135deg,#a06ee1,#d95b78);color:#fff;border:none;padding:16px 32px;border-radius:999px;font-size:1.05rem;font-weight:600;cursor:pointer;box-shadow:0 10px 25px rgba(160,110,225,.35);margin:18px 0 8px}
+.miss-card{background:linear-gradient(135deg,#fff0f3,#FFF0E0);border:1px solid #FFE0C7;border-radius:28px;padding:36px 22px;max-width:660px;margin:0 auto;box-shadow:0 16px 36px rgba(255,138,101,.18);position:relative;overflow:hidden;color:#2f2422}
+.miss-btn{background:linear-gradient(135deg,#FF8A65,#d95b78);color:#fff;border:none;padding:16px 32px;border-radius:999px;font-size:1.05rem;font-weight:600;cursor:pointer;box-shadow:0 10px 25px rgba(255,138,101,.35);margin:18px 0 8px}
 .miss-text{min-height:72px;display:flex;align-items:center;justify-content:center;font-family:'Caveat',cursive;font-size:1.9rem;line-height:1.25;color:#5D4037;padding:6px 10px}
 .miss-count{font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:6px}
 .fall-heart{position:fixed;top:-30px;z-index:999;pointer-events:none;animation:fallHeart 2.8s ease-in forwards}
 @keyframes fallHeart{0%{transform:translateY(0) rotate(0);opacity:1}100%{transform:translateY(110vh) rotate(340deg);opacity:0}}
 .wish-sec{max-width:920px;margin:0 auto;padding:10px 18px 30px;position:relative;z-index:2;text-align:center}
-.wish-feature{background:#fff;border:1px solid #E6DBFF;border-radius:24px;padding:26px 22px;max-width:660px;margin:0 auto 18px;box-shadow:0 14px 30px rgba(150,110,200,.15);position:relative;min-height:160px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#2f2422}
+.wish-feature{background:#fff;border:1px solid #FFE0C7;border-radius:24px;padding:26px 22px;max-width:660px;margin:0 auto 18px;box-shadow:0 14px 30px rgba(255,138,101,.15);position:relative;min-height:160px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#2f2422}
 .wish-feature::before{content:"📌";position:absolute;top:-4px;left:50%;transform:translateX(-50%);font-size:24px}
 .wish-feature-text{font-family:'Caveat',cursive;font-size:2rem;line-height:1.2;color:#5D4037;min-height:70px;display:flex;align-items:center;justify-content:center}
 .wish-feature-name{margin-top:10px;font-weight:700;color:#d95b78;font-size:.95rem}
 .wish-dots{display:flex;gap:6px;justify-content:center;margin-top:10px;flex-wrap:wrap}
-.wish-dots span{width:8px;height:8px;border-radius:50%;background:#E6DBFF;cursor:pointer}
+.wish-dots span{width:8px;height:8px;border-radius:50%;background:#FFE0C7;cursor:pointer}
 .wish-dots span.active{background:#d95b78;transform:scale(1.3)}
-.wish-form{background:#fffdfb;border:1px solid #E6DBFF;border-radius:22px;padding:22px;max-width:660px;margin:0 auto 20px;text-align:left;box-shadow:0 10px 26px rgba(150,110,200,.12);color:#2f2422}
+.wish-form{background:#fffdfb;border:1px solid #FFE0C7;border-radius:22px;padding:22px;max-width:660px;margin:0 auto 20px;text-align:left;box-shadow:0 10px 26px rgba(255,138,101,.12);color:#2f2422}
 .wish-form label{font-size:11px;letter-spacing:2px;color:#8a6f6a;font-weight:700}
-.wish-form input,.wish-form textarea{width:100%;border:1.5px solid #E6DBFF;border-radius:14px;padding:12px 14px;font-family:Montserrat,sans-serif;font-size:.95rem;margin:6px 0 14px;outline:none;background:#fff}
-.wish-form input:focus,.wish-form textarea:focus{border-color:#a06ee1}
+.wish-form input,.wish-form textarea{width:100%;border:1.5px solid #FFE0C7;border-radius:14px;padding:12px 14px;font-family:Montserrat,sans-serif;font-size:.95rem;margin:6px 0 14px;outline:none;background:#fff}
+.wish-form input:focus,.wish-form textarea:focus{border-color:#FF8A65}
 .wish-wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px;max-width:800px;margin:0 auto}
-.wish-card{padding:18px 14px 14px;border-radius:10px;box-shadow:0 8px 20px rgba(150,110,200,.15);position:relative;text-align:left;transform:rotate(-1.5deg);transition:.25s}
+.wish-card{padding:18px 14px 14px;border-radius:10px;box-shadow:0 8px 20px rgba(255,138,101,.15);position:relative;text-align:left;transform:rotate(-1.5deg);transition:.25s}
 .wish-card:nth-child(even){transform:rotate(1.5deg)}
 .wish-card:hover{transform:rotate(0) scale(1.04);z-index:3}
 .wish-card::before{content:"♥";position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:#fff;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;color:#d95b78;box-shadow:0 2px 6px rgba(0,0,0,.15)}
@@ -119,7 +119,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8A7AA0;text-align:c
 .wish-card b{display:block;margin-top:10px;font-size:.82rem;color:#5D4037}
 .wish-card span{font-size:10px;letter-spacing:1px;color:#8a6f6a}
 .wish-wa-btn{flex:1;padding:14px 8px;border-radius:14px;border:none;font-weight:700;font-size:.85rem;cursor:pointer;color:#fff}
-/* 💖 ЖАРҚЫРАҒАН ЖҮРЕКТЕР ТІЗБЕГІ - СӨЗСІЗ, ТЕК БӨЛГІШ - АШЫҚ ЛАВАНДАҒА АРНАЛҒАН */
+/* 🍑 ШАБДАЛЫ БҰЛТТАРЫ + ЖАРҚЫРАҒАН ЖҮРЕКТЕР ТІЗБЕГІ - СӨЗСІЗ */
 .divider{display:flex;align-items:center;justify-content:center;gap:14px;max-width:660px;margin:44px auto 12px;padding:18px 10px;position:relative;z-index:2}
 .divider i{font-style:normal;line-height:1;color:#ff5c8a;text-shadow:0 0 12px #ff8fa3,0 0 24px #ffb6c9,0 0 36px #ff5c8a;animation:heartbeat 1.8s infinite}
 .divider i:nth-child(1){font-size:16px;opacity:.7}
@@ -129,26 +129,26 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8A7AA0;text-align:c
 .divider i:nth-child(5){font-size:30px}
 .divider i:nth-child(6){font-size:22px;opacity:.85}
 .divider i:nth-child(7){font-size:16px;opacity:.7}
-.divider::before,.divider::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(160,110,225,.55));box-shadow:0 0 8px rgba(160,110,225,.35)}
-.divider::after{background:linear-gradient(90deg,rgba(160,110,225,.55),transparent)}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(255,138,101,.6));box-shadow:0 0 8px rgba(255,138,101,.35)}
+.divider::after{background:linear-gradient(90deg,rgba(255,138,101,.6),transparent)}
 /* 🫂 ҚҰШАҚТАУ */
 .hug-sec{max-width:920px;margin:0 auto;padding:10px 18px 28px;position:relative;z-index:2;text-align:center}
-.hug-card{background:linear-gradient(135deg,#fff0f3,#F0E9FF);border:1px solid #E6DBFF;border-radius:28px;padding:36px 22px;max-width:660px;margin:0 auto;box-shadow:0 16px 36px rgba(150,110,200,.18);position:relative;overflow:hidden;color:#2f2422}
+.hug-card{background:linear-gradient(135deg,#fff0f3,#FFF0E0);border:1px solid #FFE0C7;border-radius:28px;padding:36px 22px;max-width:660px;margin:0 auto;box-shadow:0 16px 36px rgba(255,138,101,.18);position:relative;overflow:hidden;color:#2f2422}
 .hug-hearts{font-size:56px;line-height:1;animation:heartbeat 1.4s infinite;filter:drop-shadow(0 8px 16px rgba(217,91,120,.4))}
-.hug-btn{background:linear-gradient(135deg,#a06ee1,#d95b78);color:#fff;border:none;padding:18px 36px;border-radius:999px;font-size:1.15rem;font-weight:700;cursor:pointer;box-shadow:0 12px 26px rgba(160,110,225,.35);margin:20px 0 10px;transition:.2s}
+.hug-btn{background:linear-gradient(135deg,#FF8A65,#d95b78);color:#fff;border:none;padding:18px 36px;border-radius:999px;font-size:1.15rem;font-weight:700;cursor:pointer;box-shadow:0 12px 26px rgba(255,138,101,.35);margin:20px 0 10px;transition:.2s}
 .hug-btn:active{transform:scale(.94)}
 .hug-msg{min-height:76px;display:flex;align-items:center;justify-content:center;font-family:'Caveat',cursive;font-size:2.1rem;line-height:1.2;color:#5D4037;padding:8px 10px}
 .hug-count{font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:6px}
-.hug-overlay{position:fixed;inset:0;background:rgba(240,233,255,.95);display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px;z-index:1000;text-align:center}
+.hug-overlay{position:fixed;inset:0;background:rgba(255,240,224,.95);display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px;z-index:1000;text-align:center}
 .hug-overlay.show{display:flex}
 .hug-overlay h2{font-size:2.6rem;line-height:1.1;color:#d95b78}
 .hug-overlay p{font-family:'Caveat',cursive;font-size:2rem;color:#5D4037;margin-top:10px}
 .hug-close{margin-top:22px;padding:14px 28px;border-radius:999px;border:none;background:#d95b78;color:#fff;font-size:1rem;font-weight:700;cursor:pointer;box-shadow:0 10px 22px rgba(217,91,120,.4)}
 .songs-sec{max-width:920px;margin:0 auto;padding:10px 18px 30px;position:relative;z-index:2;text-align:center}
-.song-card{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #E6DBFF;border-radius:20px;padding:14px;max-width:660px;margin:0 auto 14px;box-shadow:0 10px 26px rgba(150,110,200,.12);text-align:left;transition:.25s;cursor:pointer;color:#2f2422}
+.song-card{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #FFE0C7;border-radius:20px;padding:14px;max-width:660px;margin:0 auto 14px;box-shadow:0 10px 26px rgba(255,138,101,.12);text-align:left;transition:.25s;cursor:pointer;color:#2f2422}
 .song-card:hover{transform:scale(1.02);box-shadow:0 14px 32px rgba(217,91,120,.25)}
-.song-card.active{border:2px solid #a06ee1;background:#F0E9FF;box-shadow:0 14px 32px rgba(160,110,225,.25)}
-.song-num{width:48px;height:48px;min-width:48px;border-radius:14px;background:linear-gradient(135deg,#a06ee1,#d95b78);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 6px 14px rgba(160,110,225,.35)}
+.song-card.active{border:2px solid #FF8A65;background:#FFF0E0;box-shadow:0 14px 32px rgba(255,138,101,.25)}
+.song-num{width:48px;height:48px;min-width:48px;border-radius:14px;background:linear-gradient(135deg,#FF8A65,#d95b78);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 6px 14px rgba(255,138,101,.35)}
 .song-info{flex:1;min-width:0}
 .song-info b{font-size:1.05rem;color:#5D4037;display:block;line-height:1.25}
 .song-info span{font-size:.82rem;color:#8a6f6a;display:block;margin-top:1px}
@@ -162,7 +162,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8A7AA0;text-align:c
 .song-player-top b{font-size:.95rem}
 .song-player-top button{background:rgba(255,255,255,.2);border:none;color:#fff;width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:14px}
 .song-player iframe{width:100%;height:230px;border:none;display:block;background:#000}
-.song-now{font-size:11px;letter-spacing:2px;color:#E6DBFF;margin-top:2px}
+.song-now{font-size:11px;letter-spacing:2px;color:#FFE0C7;margin-top:2px}
 </style>
 </head>
 <body>
@@ -309,7 +309,7 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8A7AA0;text-align:c
 <div class="song-info"><b>Сені сүйем</b><span>Argonya</span><i>Бұл ән - біз туралы, дәл біз туралы ♥</i></div>
 <button class="song-play">▶</button>
 </div>
-<p style="font-size:11px;letter-spacing:2px;color:#8A7AA0;margin-top:10px">ӘН САЙТТЫҢ ІШІНДЕ ОЙНАЙДЫ 🎧 СЫРТҚА ШЫҚПАЙСЫҢ</p>
+<p style="font-size:11px;letter-spacing:2px;color:#B08968;margin-top:10px">ӘН САЙТТЫҢ ІШІНДЕ ОЙНАЙДЫ 🎧 СЫРТҚА ШЫҚПАЙСЫҢ</p>
 </div>
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
 <div class="miss-sec">
@@ -346,15 +346,15 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#8A7AA0;text-align:c
 </div>
 <p style="font-size:11px;color:#8a6f6a;text-align:center;margin-top:10px">Екеуіне де басқан кезде екі чат ашылады, екеуіне де жібересің ♥</p>
 </div>
-<div style="font-size:11px;letter-spacing:2px;color:#6B5A7A;margin-bottom:12px">БАРЛЫҚ ТІЛЕКТЕР — <span id="wishTotal">0</span> ТІЛЕК ♥</div>
+<div style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-bottom:12px">БАРЛЫҚ ТІЛЕКТЕР — <span id="wishTotal">0</span> ТІЛЕК ♥</div>
 <div class="wish-wall" id="wishWall"></div>
 </div>
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
 <div style="max-width:660px;margin:0 auto;padding:0 18px 10px;position:relative;z-index:2;text-align:center">
-  <div style="background:#fff;border:1px solid #E6DBFF;border-radius:24px;padding:28px 20px;box-shadow:0 14px 30px rgba(150,110,200,.15);position:relative;overflow:hidden;color:#2f2422">
+  <div style="background:#fff;border:1px solid #FFE0C7;border-radius:24px;padding:28px 20px;box-shadow:0 14px 30px rgba(255,138,101,.15);position:relative;overflow:hidden;color:#2f2422">
     <div style="position:absolute;top:10px;left:16px;font-size:16px">⭐</div>
     <div style="position:absolute;top:10px;right:16px;font-size:16px">⭐</div>
-    <div style="font-size:52px;line-height:1;font-family:'Cormorant Garamond',serif;font-weight:700;color:#a06ee1" id="visitCount">...</div>
+    <div style="font-size:52px;line-height:1;font-family:'Cormorant Garamond',serif;font-weight:700;color:#FF8A65" id="visitCount">...</div>
     <div style="font-size:1.15rem;color:#5D4037;font-weight:600;margin-top:10px;line-height:1.4">♥ Біздің сайтқа кірген<br>адамдар саны ♥</div>
     <div style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:8px">СЕН ДЕ БІЗДІҢ ТАРИХЫМЫЗДЫҢ БІР БӨЛІГІСІҢ ✨</div>
   </div>
