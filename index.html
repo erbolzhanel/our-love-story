@@ -36,7 +36,7 @@ section{padding:14px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .tag{font-size:11px;letter-spacing:3px;color:#E76F51;font-weight:600}
 .title{font-size:clamp(2rem,5vw,3rem);color:#5D4037;line-height:1.2;margin:10px 0 14px}.title em{color:#d95b78;font-style:italic}
 .sub{color:#8a6f6a;max-width:540px;margin:0 auto 22px;font-size:.95rem}
-.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 20px 40px;overflow:hidden;background:linear-gradient(180deg,#FFF9F0 0%,#FFE8D6 55%,#FFDCC8 100%)}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 20px 40px;overflow:hidden;background:linear-gradient(180deg,#FFF9F0 0%,#FFE8D6 55%,#FFDCC8 100%)}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(255,255,255,.8) 0%,transparent 40%),radial-gradient(circle at 85% 30%,rgba(255,255,255,.7) 0%,transparent 45%),radial-gradient(circle at 50% 85%,rgba(255,182,193,.35) 0%,transparent 50%)}
 .hero-top{position:relative;z-index:2;font-size:11px;letter-spacing:4px;color:#E76F51;font-weight:700;margin-bottom:18px}
 .heart-hero-wrap{position:relative;z-index:2;width:min(88vw,360px);aspect-ratio:1/0.92;margin:0 auto}
@@ -50,7 +50,8 @@ section{padding:14px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .heart-hero-wrap::before{content:"🌸";position:absolute;left:-8px;top:12%;font-size:32px;z-index:4;filter:drop-shadow(0 4px 8px rgba(0,0,0,.2));transform:rotate(-15deg)}
 .heart-hero-wrap::after{content:"🌸";position:absolute;right:-6px;top:28%;font-size:28px;z-index:4;filter:drop-shadow(0 4px 8px rgba(0,0,0,.2));transform:rotate(20deg)}
 .heart-photo{width:100%;height:100%;position:relative;z-index:2;filter:drop-shadow(0 18px 32px rgba(217,91,120,.35)) drop-shadow(0 0 24px rgba(255,92,138,.25));animation:heartbeat 2.2s infinite}
-.heart-photo-inner{width:100%;height:100%;background:url('https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/cover.jpg') center/cover;clip-path:path('M 180 330 C 80 260 0 190 0 100 C 0 40 40 0 90 0 C 130 0 160 30 180 65 C 200 30 230 0 270 0 C 320 0 360 40 360 100 C 360 190 280 260 180 330 Z');background-color:#ffd1dc}
+.heart-photo-inner{width:100%;height:100%;background:linear-gradient(180deg,#ffd1dc,#ff8a9a),url('https://raw.githubusercontent.com/erbolzhanel/our-love-story/main/images/cover.jpg') center/cover;clip-path:path('M 180 330 C 80 260 0 190 0 100 C 0 40 40 0 90 0 C 130 0 160 30 180 65 C 200 30 230 0 270 0 C 320 0 360 40 360 100 C 360 190 280 260 180 330 Z');background-color:#ffd1dc;display:flex;align-items:center;justify-content:center}
+.heart-photo-inner::after{content:"Ербол ♥ Жанель";font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:#fff;text-shadow:0 4px 16px rgba(0,0,0,.35);text-align:center;padding:20px;z-index:2}
 .heart-photo-border{position:absolute;inset:-6px;z-index:-1;background:#fff;clip-path:path('M 180 330 C 80 260 0 190 0 100 C 0 40 40 0 90 0 C 130 0 160 30 180 65 C 200 30 230 0 270 0 C 320 0 360 40 360 100 C 360 190 280 260 180 330 Z');filter:drop-shadow(0 10px 20px rgba(0,0,0,.15))}
 .heart-float{position:absolute;font-size:22px;z-index:3;animation:heartbeat 1.8s infinite;filter:drop-shadow(0 0 10px #ff8fa3)}
 .heart-float.f1{left:6%;top:52%}
@@ -102,8 +103,6 @@ section{padding:14px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .album-cloud-inner b em{color:#d95b78;font-style:italic}
 .album-cloud-inner p{font-size:.83rem;color:#8a6f6a;margin-top:4px;line-height:1.45;position:relative;z-index:2}
 .album-cloud-inner p span{color:#d95b78;font-weight:600}
-
-/* ===== ЖАҢА: БӘРІ ОСЫЛАЙ БАСТАЛҒАН - КРЕАТИВТІ ЧАТ ===== */
 .chat-fancy{position:relative;max-width:720px;margin:0 auto;background:linear-gradient(180deg,#fff,#FFF0E0);border:1px solid #FFE0C7;border-radius:30px;padding:22px 16px 16px;box-shadow:0 20px 50px rgba(255,138,101,.25);overflow:hidden}
 .chat-fancy::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 10%,rgba(255,182,193,.35),transparent 40%),radial-gradient(circle at 90% 20%,rgba(255,220,180,.5),transparent 45%);pointer-events:none}
 .chat-title{position:relative;z-index:2;text-align:center}
@@ -135,7 +134,6 @@ section{padding:14px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .chat-dot{width:8px;height:8px;border-radius:50%;background:#FFE0C7;border:0;cursor:pointer;padding:0}
 .chat-dot.active{background:#d95b78;width:24px;border-radius:999px}
 .chat-counter{position:relative;z-index:2;text-align:center;margin-top:10px;font-size:12px;letter-spacing:2px;color:#8a6f6a;font-weight:700}
-
 .song-cloud{position:relative;max-width:560px;margin:4px auto 14px;animation:floatCloud2 3.8s ease-in-out infinite}
 .song-cloud-inner{position:relative;background:linear-gradient(135deg,#2a1a4a,#4A2C6B);border-radius:26px;padding:18px 22px 16px;box-shadow:0 14px 28px rgba(74,44,107,.35),0 0 0 1px #FFE0C7;text-align:center;overflow:visible;color:#fff}
 .song-cloud-inner::before{content:"";position:absolute;left:44px;top:-13px;width:34px;height:34px;background:#2a1a4a;border-radius:50%}
@@ -324,6 +322,11 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 .song-player-top button{background:rgba(255,255,255,.2);border:none;color:#fff;width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:14px}
 .song-player iframe{width:100%;height:230px;border:none;display:block;background:#000}
 .song-now{font-size:11px;letter-spacing:2px;color:#FFE0C7;margin-top:2px}
+.insta-card{flex:1;min-width:240px;text-decoration:none;padding:2px;border-radius:24px;display:block;transition:.25s}
+.insta-card:hover{transform:translateY(-4px) scale(1.02)}
+.insta-inner{background:#fff;border-radius:22px;padding:20px;text-align:center}
+.insta-ava{width:84px;height:84px;margin:0 auto;border-radius:50%;padding:3px}
+.insta-ava-in{width:100%;height:100%;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:38px}
 </style>
 </head>
 <body>
@@ -408,10 +411,7 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 </div>
 </div>
 </section>
-
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
-
-<!-- ===== КАРТАНЫҢ АСТЫНДА: БӘРІ ОСЫЛАЙ БАСТАЛҒАН - КРЕАТИВТІ ЧАТ ===== -->
 <section id="chat-sec" style="padding-top:6px;padding-bottom:6px">
   <div class="chat-fancy">
     <div class="chat-float h1">💖</div>
@@ -422,20 +422,17 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
     <div class="chat-float l2">✉️</div>
     <div class="chat-float s1">✨</div>
     <div class="chat-float s2">🌸</div>
-
     <div class="chat-title">
       <div class="mini-tag">БІЗДІҢ ӘҢГІМЕ • 26.08.2026</div>
       <h2>Бәрі осылай<br><em>басталған...</em></h2>
       <p>Бір қарапайым "сәлемнен" басталған әңгіме.<br>Ал қазір — ең жылы естелікке айналды ♥<br>Төмен қарай жылжыт, әр сурет — бір сәт.</p>
     </div>
-
     <div class="chat-frame">
       <div class="chat-stage" id="chatStage">
         <img id="chatImg" src="chat1.PNG" alt="Чат">
       </div>
       <div class="chat-caption" id="chatCaption">Алғашқы "сәлем" ♥<small>ЕСТЕЛІК №1 • БАС — ҮЛКЕЙЕДІ</small></div>
     </div>
-
     <div class="chat-controls">
       <button class="chat-prev" onclick="chatPrev()">← Алдыңғы</button>
       <button class="chat-next" onclick="chatNext()">Келесі →</button>
@@ -448,8 +445,6 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
   <img id="chatBigImg" style="max-width:96vw;max-height:90vh;border-radius:12px;border:3px solid #fff">
   <button onclick="document.getElementById('chatLightbox').style.display='none'" style="position:absolute;top:14px;right:16px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;font-size:20px;cursor:pointer">✕</button>
 </div>
-<!-- ===== / ЧАТ ===== -->
-
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
 <section id="album-sec">
 <div class="album-cloud">
@@ -614,6 +609,43 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 <div style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-bottom:10px">БАРЛЫҚ ТІЛЕКТЕР — <span id="wishTotal">0</span> ТІЛЕК ♥</div>
 <div class="wish-wall" id="wishWall"></div>
 </div>
+
+<div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
+<!-- ===== ИНСТАГРАМ - @erbolstan / @zhanelya.kn ===== -->
+<section id="insta" style="padding-top:6px;padding-bottom:6px">
+  <div class="album-cloud">
+    <div class="album-cloud-inner">
+      <span class="cloud-mini" style="left:12px;top:8px">📸</span>
+      <span class="cloud-mini" style="right:14px;top:8px">♥</span>
+      <div class="mini-tag">БІЗДІ ИНСТАГРАМНАН ТАБЫҢЫЗ</div>
+      <b>Біздің <em>парақшалар ✨</em></b>
+      <p>Жазылыңыздар, күнделікті сәттерімізді бірге көріңіздер <span>♥</span></p>
+    </div>
+  </div>
+  <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;max-width:660px;margin:0 auto">
+    <a class="insta-card" href="https://instagram.com/erbolstan" target="_blank" style="background:linear-gradient(135deg,#405DE6,#833AB4,#FD1D1D,#FCB045)">
+      <div class="insta-inner">
+        <div class="insta-ava" style="background:linear-gradient(135deg,#405DE6,#FD1D1D,#FCB045)"><div class="insta-ava-in">💙</div></div>
+        <b style="display:block;margin-top:12px;font-size:1.25rem;color:#5D4037">Ербол</b>
+        <span style="color:#833AB4;font-weight:700">@erbolstan</span>
+        <span style="display:block;margin-top:4px;font-size:12px;color:#8a6f6a">Алматы • Ербол</span>
+        <span style="display:block;margin-top:10px;background:linear-gradient(135deg,#405DE6,#FD1D1D);color:#fff;padding:12px;border-radius:999px;font-weight:800;font-size:14px">📸 Инстаграмға өту →</span>
+      </div>
+    </a>
+    <a class="insta-card" href="https://instagram.com/zhanelya.kn" target="_blank" style="background:linear-gradient(135deg,#833AB4,#FD1D1D,#FCB045)">
+      <div class="insta-inner">
+        <div class="insta-ava" style="background:linear-gradient(135deg,#FD1D1D,#FCB045,#FFDC80)"><div class="insta-ava-in">💖</div></div>
+        <b style="display:block;margin-top:12px;font-size:1.25rem;color:#5D4037">Жанель</b>
+        <span style="color:#d95b78;font-weight:700">@zhanelya.kn</span>
+        <span style="display:block;margin-top:4px;font-size:12px;color:#8a6f6a">Қызылорда • Жанель</span>
+        <span style="display:block;margin-top:10px;background:linear-gradient(135deg,#FD1D1D,#FCB045);color:#fff;padding:12px;border-radius:999px;font-weight:800;font-size:14px">📸 Инстаграмға өту →</span>
+      </div>
+    </a>
+  </div>
+  <p style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:12px">БАСҚАНДА ИНСТАГРАМ АШЫЛАДЫ ♥</p>
+</section>
+<!-- ===== / ИНСТАГРАМ ===== -->
+
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
 <div style="max-width:660px;margin:0 auto;padding:0 18px 10px;position:relative;z-index:2;text-align:center">
   <div class="visit-box">
@@ -624,7 +656,7 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
     <div style="font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:8px">СЕН ДЕ БІЗДІҢ ТАРИХЫМЫЗДЫҢ БІР БӨЛІГІСІҢ ✨</div>
   </div>
 </div>
-<footer>ЕРБОЛ ♥ ЖАНЕЛЬ · БІЗДІҢ КІШКЕНТАЙ ӘЛЕМІМІЗ</footer>
+<footer>ЕРБОЛ ♥ ЖАНЕЛЬ · БІЗДІҢ КІШКЕНТАЙ ӘЛЕМІМІЗ<br><a href="https://instagram.com/erbolstan" target="_blank" style="color:#833AB4;text-decoration:none;font-weight:700">@erbolstan</a> ♥ <a href="https://instagram.com/zhanelya.kn" target="_blank" style="color:#d95b78;text-decoration:none;font-weight:700">@zhanelya.kn</a></footer>
 <div class="modal" id="m" onclick="if(event.target==this)this.classList.remove('open')"><div><div style="font-size:2rem">♥</div><h3>Саған арналған сөз</h3><p style="margin-top:10px">Сен бар жерде — менің ең әдемі естеліктерім бар. ♥</p><button class="btn" onclick="document.getElementById('m').classList.remove('open')">Жабу</button></div></div>
 <div id="lightbox" style="position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:200;padding:20px" onclick="this.style.display='none'"><img id="lightImg" style="max-width:90vw;max-height:85vh;border-radius:12px;border:4px solid #fff;box-shadow:0 20px 50px rgba(0,0,0,.5)"><div id="lightCap" style="position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#fff;font-family:'Caveat',cursive;font-size:1.8rem"></div></div>
 <script>
@@ -941,7 +973,6 @@ map.fitBounds([almaty,kyzylorda],{padding:[40,40]});
 }catch(e){ var mm=document.getElementById("map"); if(mm) mm.innerHTML="<p style='padding:140px 0'>Алматы ♥ Кызылорда<br>≈ 1 200 км</p>"; }
 </script>
 <script>
-// ===== ЧАТ - КАРТАНЫҢ АСТЫНДА, .PNG ҮЛКЕН ӘРІП, КРЕАТИВТІ =====
 var CHAT_TOTAL = 17;
 var chatCur = 1;
 var chatImgEl = document.getElementById('chatImg');
