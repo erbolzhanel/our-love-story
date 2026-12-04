@@ -51,8 +51,7 @@ section{padding:28px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .hero-names h1{font-size:clamp(2.6rem,9vw,4rem);line-height:1;color:#5D4037;text-shadow:0 4px 20px rgba(255,255,255,.8)}
 .hero-names h1 span{color:#d95b78}
 .hero-slogan{position:relative;z-index:2;margin-top:10px;font-family:'Caveat',cursive;font-size:2.1rem;line-height:1.1;color:#7A4A3A}
-/* ✈️ ALMATY - QYZYLORDA - ШЕҢБЕР ЖОҚ, БІР ҚАТАРДА */
-.route-box{position:relative;z-index:2;margin-top:14px;width:min(92vw,420px);background:rgba(255,255,255,.92);border-radius:0;border-top:1px solid #FFE0C7;border-bottom:1px solid #FFE0C7;padding:12px 10px;display:flex;align-items:center;gap:10px;box-shadow:0 6px 16px rgba(255,138,101,.15)}
+.route-box{position:relative;z-index:2;margin-top:14px;width:min(92vw,420px);background:rgba(255,255,255,.92);border-top:1px solid #FFE0C7;border-bottom:1px solid #FFE0C7;padding:12px 10px;display:flex;align-items:center;gap:10px;box-shadow:0 6px 16px rgba(255,138,101,.15)}
 .route-city{flex-shrink:0;text-align:center;line-height:1.2}
 .route-city b{font-size:12px;letter-spacing:1.5px;color:#5D4037;display:block}
 .route-city small{font-size:9px;letter-spacing:1px;color:#8a6f6a}
@@ -122,6 +121,33 @@ section{padding:28px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .fly-right i:nth-child(2){top:48%;right:2px;font-size:14px;animation-delay:1.6s}
 .fly-right i:nth-child(3){top:72%;right:10px;font-size:16px;animation-delay:2.4s}
 @keyframes flySide{0%{transform:translateY(18px) rotate(-12deg) scale(.7);opacity:0}25%{opacity:1}100%{transform:translateY(-22px) rotate(12deg) scale(1.1);opacity:0}}
+/* 🌧️ САҒЫНЫШ ЖАҢБЫРЫ */
+.rain-heart{position:fixed;top:-30px;z-index:999;pointer-events:none;animation:rainFall linear forwards}
+@keyframes rainFall{0%{transform:translateY(0) rotate(0);opacity:1}100%{transform:translateY(110vh) rotate(320deg);opacity:.2}}
+.miss-card-new{background:linear-gradient(135deg,#fff0f3,#FFF0E0);border:1px solid #FFE0C7;border-radius:28px;padding:32px 22px;max-width:660px;margin:0 auto;box-shadow:0 16px 36px rgba(255,138,101,.18);position:relative;overflow:hidden;color:#2f2422}
+.miss-big{font-size:3.2rem;font-family:'Cormorant Garamond',serif;font-weight:700;color:#d95b78;line-height:1}
+.miss-big small{display:block;font-size:11px;letter-spacing:2px;color:#8a6f6a;font-family:Montserrat,sans-serif;font-weight:600;margin-top:4px}
+/* 🕰️ УАҚЫТ КАПСУЛАСЫ - БҰЛТ СТИЛІ */
+.capsule-sec{max-width:920px;margin:0 auto;padding:10px 18px 30px;position:relative;z-index:2;text-align:center}
+.capsule-head{position:relative;max-width:560px;margin:4px auto 18px;animation:floatCloud 3.6s ease-in-out infinite}
+.capsule-head-inner{position:relative;background:linear-gradient(135deg,#fff,#FFF0E0);border-radius:26px;padding:18px 22px 16px;box-shadow:0 14px 28px rgba(255,138,101,.2),0 0 0 1px #FFE0C7;text-align:center}
+.capsule-head-inner::before{content:"";position:absolute;left:44px;top:-13px;width:34px;height:34px;background:#fff;border-radius:50%;box-shadow:-2px -2px 0 #FFE0C7}
+.capsule-head-inner::after{content:"";position:absolute;left:68px;top:-8px;width:22px;height:22px;background:#fff;border-radius:50%}
+.capsule-head-inner .mini-tag{font-size:10px;letter-spacing:3px;color:#E76F51;font-weight:700;position:relative;z-index:2}
+.capsule-head-inner b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.6rem;line-height:1.2;color:#5D4037;margin-top:2px;position:relative;z-index:2}
+.capsule-head-inner b em{color:#d95b78;font-style:italic}
+.capsule-head-inner p{font-size:.83rem;color:#8a6f6a;margin-top:4px;line-height:1.45;position:relative;z-index:2}
+.capsule-box{max-width:660px;margin:0 auto;background:#fff;border:1px solid #FFE0C7;border-radius:24px;padding:28px 22px;box-shadow:0 14px 30px rgba(255,138,101,.15);position:relative;overflow:hidden;color:#2f2422}
+.capsule-lock{font-size:56px;line-height:1;animation:lockShake 2.5s infinite}
+@keyframes lockShake{0%,100%{transform:rotate(0)}25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
+.capsule-open{font-size:56px;line-height:1;animation:heartbeat 1.4s infinite}
+.capsule-letter{display:none;text-align:left;background:#FFFEF9;border:1.5px dashed #FFB6C9;border-radius:18px;padding:20px 18px;margin-top:16px;animation:fadeIn .5s}
+.capsule-letter.show{display:block}
+.capsule-letter h3{font-size:1.4rem;color:#5D4037;text-align:center}
+.capsule-letter p{font-family:'Caveat',cursive;font-size:1.6rem;line-height:1.35;color:#4a2f2b;margin-top:10px;text-align:center}
+.capsule-btn{background:linear-gradient(135deg,#FF8A65,#d95b78);color:#fff;border:none;padding:15px 32px;border-radius:999px;font-size:1.05rem;font-weight:700;cursor:pointer;box-shadow:0 10px 22px rgba(255,138,101,.35);margin-top:14px}
+.capsule-btn:disabled{background:#ccc;box-shadow:none;cursor:not-allowed}
+.capsule-count{margin-top:12px;font-size:11px;letter-spacing:1.5px;color:#8a6f6a}
 .timer{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:22px 0 10px}
 .time-circle{width:96px;height:96px;border-radius:50%;background:#fff0f3;border:3px solid #ffb6c9;box-shadow:0 0 0 4px #fff,0 0 0 6px #ffd1dc,0 10px 22px rgba(217,91,120,.22);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
 .time-circle::before{content:"🌸";position:absolute;top:-10px;left:50%;transform:translateX(-50%);font-size:16px;background:#fff;border-radius:50%;padding:2px}
@@ -181,7 +207,6 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 .sky-msg{position:absolute;left:50%;top:62%;transform:translate(-50%,0);background:rgba(255,255,255,.96);color:#5D4037;padding:12px 18px;border-radius:16px;font-family:'Caveat',cursive;font-size:1.5rem;line-height:1.2;z-index:10;max-width:85%;box-shadow:0 10px 30px rgba(0,0,0,.4);display:none;text-align:center}
 .sky-hint{position:absolute;left:0;right:0;bottom:62px;text-align:center;color:rgba(255,255,255,.75);font-size:11px;letter-spacing:2px;z-index:5;pointer-events:none}
 .miss-sec{max-width:920px;margin:0 auto;padding:10px 18px 40px;text-align:center;position:relative;z-index:2}
-.miss-card{background:linear-gradient(135deg,#fff0f3,#FFF0E0);border:1px solid #FFE0C7;border-radius:28px;padding:36px 22px;max-width:660px;margin:0 auto;box-shadow:0 16px 36px rgba(255,138,101,.18);position:relative;overflow:hidden;color:#2f2422}
 .miss-btn{background:linear-gradient(135deg,#FF8A65,#d95b78);color:#fff;border:none;padding:16px 32px;border-radius:999px;font-size:1.05rem;font-weight:600;cursor:pointer;box-shadow:0 10px 25px rgba(255,138,101,.35);margin:18px 0 8px}
 .miss-text{min-height:72px;display:flex;align-items:center;justify-content:center;font-family:'Caveat',cursive;font-size:1.9rem;line-height:1.25;color:#5D4037;padding:6px 10px}
 .miss-count{font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:6px}
@@ -268,7 +293,6 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 </div>
 <div class="hero-names"><h1>Ербол <span>♥</span> Жанель</h1></div>
 <div class="hero-slogan">Екі қала, бір жүрек</div>
-<!-- ✈️ БІР ҚАТАРДА, ШЕҢБЕР ЖОҚ -->
 <div class="route-box">
 <div class="route-city"><b>ALMATY</b><small>Ербол</small></div>
 <div class="route-line"><div class="route-plane">✈️</div></div>
@@ -428,14 +452,49 @@ footer{padding:30px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 <p style="font-size:11px;letter-spacing:2px;color:#B08968;margin-top:10px">ӘН САЙТТЫҢ ІШІНДЕ ОЙНАЙДЫ 🎧 СЫРТҚА ШЫҚПАЙСЫҢ</p>
 </div>
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
+<!-- 🌧️ САҒЫНЫШ - ЖАҢБЫР + ЕСЕПТЕГІШ -->
 <div class="miss-sec">
-<div class="miss-card">
+<div class="miss-card-new">
 <span class="tag">МЕНІ САҒЫНСАҢ...</span>
-<h2 class="title" style="margin-bottom:6px;color:#5D4037">Сағынғанда <em>бас 💌</em></h2>
-<p class="sub" style="margin-bottom:0;color:#8a6f6a">Сағынған сәтте осы батырманы бас, мен сені сонда да жылытамын</p>
+<h2 class="title" style="margin-bottom:6px">Сағынғанда <em>бас 💌</em></h2>
+<p class="sub" style="margin-bottom:10px">Сағынған сәтте осы батырманы бас - аспаннан жүрек жаңбыры жауады!</p>
+<div class="miss-big" id="missBig">0<small>РЕТ САҒЫНДЫҢ ♥</small></div>
 <div class="miss-text" id="missText">Батырманы басшы... ♥</div>
-<button class="miss-btn" id="missBtn">💌 Сағынғанда бас</button>
+<button class="miss-btn" id="missBtn">💌 Сағындым - Жаңбыр жаудыр 🌧️</button>
 <div class="miss-count" id="missCount">Бүгін 0 рет сағындың ♥</div>
+<div style="font-size:11px;color:#B08968;margin-top:8px">БАРЛЫҒЫ САҚТАЛАДЫ - БЕТТІ ЖАУЫП КЕТСЕҢ ДЕ ЖОҒАЛМАЙДЫ ✨</div>
+</div>
+</div>
+<div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
+<!-- 🕰️ УАҚЫТ КАПСУЛАСЫ - ӘР АЙДЫҢ 3-ІНДЕ АШЫЛАДЫ -->
+<div class="capsule-sec" id="capsule">
+<div class="capsule-head">
+<div class="capsule-head-inner">
+<span class="cloud-mini" style="left:14px;top:8px">🕰️</span>
+<span class="cloud-mini" style="right:14px;top:8px">♥</span>
+<div class="mini-tag">УАҚЫТ КАПСУЛАСЫ • ӘР АЙДЫҢ 3-ІНДЕ</div>
+<b>Бұл хат <em>тек 3-інде</em> ашылады</b>
+<p>Біздің тарихымыздың басталу күні - әр айдың 3-і. Сол күні осында жаңа хат пайда болады.</p>
+</div>
+</div>
+<div class="capsule-box" id="capsuleBox">
+<div id="capsuleLocked">
+<div class="capsule-lock">🔒</div>
+<h3 style="font-size:1.5rem;color:#5D4037;margin-top:10px">Капсула әлі құлыпты</h3>
+<p style="color:#8a6f6a;font-size:.9rem;margin-top:6px">Шыдашы, жаным... Хат өзіңді күтіп тұр ♥</p>
+<div class="capsule-count" id="capsuleCountdown">Келесі ашылуға қалды: ...</div>
+<button class="capsule-btn" id="capsuleBtnLocked" disabled>🔒 Әлі ашылмайды</button>
+</div>
+<div id="capsuleOpened" style="display:none">
+<div class="capsule-open">💌</div>
+<h3 style="font-size:1.5rem;color:#d95b78;margin-top:10px">Капсула ашылды! 🎉</h3>
+<p style="color:#8a6f6a;font-size:.9rem;margin-top:6px">Бүгін - біздің күн! Осы айдың хатын оқы ♥</p>
+<button class="capsule-btn" id="capsuleBtnOpen">💌 Хатты оқу</button>
+<div class="capsule-letter" id="capsuleLetter">
+<h3>Жанельге - осы айдың хаты ♥</h3>
+<p id="capsuleLetterText">Жаным, тағы бір ай өтті...<br><br>Сен менің өмірімдегі ең әдемі өзгеріссің. Қанша алыс болсақ та, мен сені күн сайын бұрынғыдан да қатты жақсы көремін.<br><br>Бұл ай да біз үшін тек бақыт әкелсін. Кездесетін күнге тағы бір ай жақындадық ♥<br><br>— Сенің Ерболың</p>
+</div>
+</div>
 </div>
 </div>
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
@@ -571,19 +630,74 @@ skyBox.appendChild(sh);setTimeout(function(){sh.remove()},1300);
 setInterval(shootingStar,4000);
 setTimeout(shootingStar,1500);
 skyBox.onclick=function(){showSky(skyTexts[Math.floor(Math.random()*skyTexts.length)])};
+// 🌧️ САҒЫНЫШ ЖАҢБЫРЫ + ЕСЕПТЕГІШ (САҚТАЛАДЫ)
 var missWords=["Сағындым... дәл қазір қасыңда болғым кеп тұр 🥺","Сен ойлаған сайын, жүрегім жылдам соғады ♥","Арамыз алыс болса да, ойымда әр секунд сенсің","Сенің күлкіңді естігенше, күнім толық емес","Қазір аспанға қарашы, біз бір аспанға қарап тұрмыз ✨","Мен сені ойламайтын бір минут та жоқ","Сен менің ең әдемі естелігімсің","Дауысыңды естігім келіп тұр... хабарласшы? 🥹","Сен бар кезде бәрі әдемі, сен жоқта бәрі сұр","Ертең сені көретін күнге бір күн жақындадық ♥","Құшақтағым келіп тұр, қатты-қатты!","Сен менің тыныштығымсың, қуанышымсың","Бүгін де сен туралы 100 рет ойладым","Сен ұйықтап жатсаң да, мен сені ойлап отырмын 🌙","Сені жақсы көремін. Бүгін де, ертең де, әрқашан","Сенің бір ауыз сөзің менің бүкіл күнімді жасайды","Қызылордадан Алматыға дейінгі ең жылы сезім - сенсің","Сен менің бақытымның себебісің","Сағындым деген сөз аздық етеді, қатты сағындым!","Жанель, сен - менің ең жақсы таңдауымсың ♥"];
-var missCount=0, lastMiss=-1;
-document.getElementById("missBtn").onclick=function(){
+var missCount = parseInt(localStorage.getItem('missCountTotal') || '0');
+var missToday = parseInt(localStorage.getItem('missCountToday') || '0');
+var missTodayDate = localStorage.getItem('missDate') || '';
+var todayStr = new Date().toDateString();
+if(missTodayDate !== todayStr){ missToday = 0; localStorage.setItem('missDate', todayStr); }
+function updateMissUI(){
+document.getElementById('missBig').innerHTML = missCount + '<small>РЕТ САҒЫНДЫҢ ♥ (БАРЛЫҒЫ)</small>';
+document.getElementById('missCount').textContent = 'Бүгін ' + missToday + ' рет сағындың ♥ | Барлығы: ' + missCount + ' рет';
+}
+updateMissUI();
+var lastMiss=-1;
+function rainHearts(count){
+for(var k=0;k<count;k++){
+setTimeout(function(){
+var h=document.createElement('div');h.className='rain-heart';
+h.textContent=['❤️','💖','💗','💓','♥','💞'][Math.floor(Math.random()*6)];
+h.style.left=Math.random()*100+'vw';h.style.fontSize=(16+Math.random()*26)+'px';
+var dur=1.2+Math.random()*1.4;h.style.animationDuration=dur+'s';
+document.body.appendChild(h);setTimeout(function(){h.remove()}, (dur+0.3)*1000);
+}, k*90);
+}
+}
+document.getElementById('missBtn').onclick=function(){
 var idx; do{ idx=Math.floor(Math.random()*missWords.length); }while(idx===lastMiss);
 lastMiss=idx;
-document.getElementById("missText").textContent=missWords[idx];
-missCount++;
-document.getElementById("missCount").textContent="Бүгін "+missCount+" рет сағындың ♥";
-for(var k=0;k<12;k++){
-var h=document.createElement("div");h.className="fall-heart";h.textContent=["❤️","💖","💗","💓","♥"][Math.floor(Math.random()*5)];
-h.style.left=Math.random()*100+"vw";h.style.fontSize=(16+Math.random()*22)+"px";
-document.body.appendChild(h);(function(el){setTimeout(function(){el.remove()},3000)})(h);
+document.getElementById('missText').textContent=missWords[idx];
+missCount++; missToday++;
+localStorage.setItem('missCountTotal', missCount);
+localStorage.setItem('missCountToday', missToday);
+localStorage.setItem('missDate', todayStr);
+updateMissUI();
+rainHearts(28);
+};
+// 🕰️ УАҚЫТ КАПСУЛАСЫ - ӘР АЙДЫҢ 3-І
+var capsuleLetters=[
+"Жаным, тағы бір ай өтті...<br><br>Сен менің өмірімдегі ең әдемі өзгеріссің. Қанша алыс болсақ та, мен сені күн сайын бұрынғыдан да қатты жақсы көремін.<br><br>Бұл ай да біз үшін тек бақыт әкелсін. Кездесетін күнге тағы бір ай жақындадық ♥<br><br>— Сенің Ерболың",
+"Бүгін - біздің күн! ♥<br><br>3 қазанда басталған тарихымыз тағы бір айға ұзарды. Сен туралы ойламайтын бір күнім де жоқ.<br><br>Бір күні осы күндерді күліп еске аламыз. Қасыңда болу - менің ең үлкен арманым.<br><br>— Ерболың",
+"Жанель, сен бар кезде бәрі әдемі.<br><br>Осы айда да сені қатты сағындым, қатты ойладым, қатты жақсы көрдім.<br><br>Келесі айда да, келесі жылда да, әрқашан - сен ғана ♥<br><br>— Сені сүйетін Ербол"
+];
+function checkCapsule(){
+var now=new Date();
+var isThird = now.getDate()===3;
+var locked=document.getElementById('capsuleLocked');
+var opened=document.getElementById('capsuleOpened');
+if(isThird){
+locked.style.display='none'; opened.style.display='block';
+var monthIdx = now.getMonth() % capsuleLetters.length;
+document.getElementById('capsuleLetterText').innerHTML = capsuleLetters[monthIdx];
+}else{
+locked.style.display='block'; opened.style.display='none';
+var next=new Date(now.getFullYear(), now.getMonth(), 3);
+if(now.getDate()>3 || (now.getDate()===3 && now.getHours()>=0 && false)){ next=new Date(now.getFullYear(), now.getMonth()+1, 3); }
+if(now.getDate()>3){ next=new Date(now.getFullYear(), now.getMonth()+1, 3); }
+var diff = next - now;
+var d=Math.floor(diff/(1000*60*60*24));
+var h=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+var m=Math.floor((diff%(1000*60*60))/(1000*60));
+document.getElementById('capsuleCountdown').textContent='Келесі ашылуға қалды: '+d+' күн '+h+' сағат '+m+' минут • '+next.toLocaleDateString('kk-KZ',{day:'numeric',month:'long'})+' ♥';
 }
+}
+checkCapsule(); setInterval(checkCapsule, 60000);
+document.getElementById('capsuleBtnOpen').onclick=function(){
+var l=document.getElementById('capsuleLetter');
+l.classList.toggle('show');
+document.getElementById('capsuleBtnOpen').textContent = l.classList.contains('show') ? '💌 Хатты жабу' : '💌 Хатты оқу';
+if(l.classList.contains('show')){ rainHearts(18); }
 };
 function playSong(card){
 var id=card.getAttribute("data-id");
