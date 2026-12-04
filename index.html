@@ -355,6 +355,41 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 </div>
 </div>
 </section>
+
+<div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
+
+<!-- ===== БӘРІ ОСЫЛАЙ БАСТАЛҒАН - ЧАТ СЛАЙД / 17 PNG ===== -->
+<section id="chat-sec" style="padding-top:6px;padding-bottom:6px">
+  <div class="album-cloud">
+    <div class="album-cloud-inner">
+      <span class="cloud-mini" style="left:12px;top:8px">💬</span>
+      <span class="cloud-mini" style="right:14px;top:8px">♥</span>
+      <div class="mini-tag">БІЗДІҢ ӘҢГІМЕ</div>
+      <b>Бәрі осылай <em>басталған...</em></b>
+      <p>Бір қарапайым "сәлемнен" басталған әңгіме.<br>Бас — толық көресің <span>♥</span></p>
+    </div>
+  </div>
+  <div style="max-width:660px;margin:0 auto;background:#fff;border:1px solid #FFE0C7;border-radius:24px;padding:14px;box-shadow:0 14px 30px rgba(255,138,101,.18)">
+    <div id="chatStage" style="width:100%;height:520px;background:#000;border-radius:16px;display:flex;align-items:center;justify-content:center;overflow:hidden;cursor:pointer">
+      <img id="chatImg" src="chat1.png" style="max-width:100%;max-height:100%;object-fit:contain;display:block" alt="Чат">
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin:12px 4px 0">
+      <b id="chatCounter" style="color:#5D4037">1 / 17</b>
+      <span style="font-size:12px;color:#8a6f6a">Суретті бас — үлкейеді 🔍</span>
+    </div>
+    <div style="display:flex;gap:10px;margin-top:10px">
+      <button onclick="chatPrev()" style="flex:1;border:0;padding:13px;border-radius:999px;background:#FFE0C7;color:#5D4037;font-weight:700;cursor:pointer">← Алдыңғы</button>
+      <button onclick="chatNext()" style="flex:1;border:0;padding:13px;border-radius:999px;background:linear-gradient(135deg,#FF8A65,#d95b78);color:#fff;font-weight:700;cursor:pointer">Келесі →</button>
+    </div>
+    <div id="chatDots" style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:12px"></div>
+  </div>
+</section>
+<div id="chatLightbox" onclick="this.style.display='none'" style="position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:300;padding:16px">
+  <img id="chatBigImg" style="max-width:96vw;max-height:90vh;border-radius:12px;border:3px solid #fff">
+  <button onclick="document.getElementById('chatLightbox').style.display='none'" style="position:absolute;top:14px;right:16px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;font-size:20px;cursor:pointer">✕</button>
+</div>
+<!-- ===== / ЧАТ СЛАЙД ===== -->
+
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
 <section id="time">
 <div class="cloud-wrap-2">
@@ -864,6 +899,49 @@ var heart=L.divIcon({className:"",html:'<div class="heart-beat">❤️</div>',ic
 L.marker(curve[Math.floor(curve.length/2)],{icon:heart,interactive:false,zIndexOffset:1000}).addTo(map);
 map.fitBounds([almaty,kyzylorda],{padding:[40,40]});
 }catch(e){ var mm=document.getElementById("map"); if(mm) mm.innerHTML="<p style='padding:140px 0'>Алматы ♥ Кызылорда<br>≈ 1 200 км</p>"; }
+</script>
+<script>
+// ===== ЧАТ СЛАЙД - 17 PNG, СУРЕТ ӨЗ ҚАЛПЫНДА =====
+var CHAT_TOTAL = 17;
+var chatCur = 1;
+var chatImgEl = document.getElementById('chatImg');
+var chatCounterEl = document.getElementById('chatCounter');
+var chatDotsEl = document.getElementById('chatDots');
+for(var ci=1; ci<=CHAT_TOTAL; ci++){
+  (function(n){
+    var d = document.createElement('button');
+    d.style.cssText = 'width:8px;height:8px;border-radius:50%;border:0;background:#FFE0C7;cursor:pointer;padding:0';
+    d.onclick = function(){ chatGo(n); };
+    chatDotsEl.appendChild(d);
+  })(ci);
+}
+function chatGo(n){
+  chatCur = n;
+  chatImgEl.src = 'chat' + n + '.png';
+  chatCounterEl.textContent = n + ' / ' + CHAT_TOTAL;
+  var dots = chatDotsEl.children;
+  for(var i=0;i<dots.length;i++){
+    dots[i].style.background = (i+1===n) ? '#d95b78' : '#FFE0C7';
+    dots[i].style.width = (i+1===n) ? '22px' : '8px';
+    dots[i].style.borderRadius = '999px';
+  }
+}
+function chatNext(){ chatGo(chatCur < CHAT_TOTAL ? chatCur+1 : 1); }
+function chatPrev(){ chatGo(chatCur > 1 ? chatCur-1 : CHAT_TOTAL); }
+chatGo(1);
+chatImgEl.onclick = function(){
+  document.getElementById('chatBigImg').src = this.src;
+  document.getElementById('chatLightbox').style.display = 'flex';
+};
+var chatStartX = 0;
+var chatStage = document.getElementById('chatStage');
+chatStage.addEventListener('touchstart', function(e){ chatStartX = e.touches[0].clientX; });
+chatStage.addEventListener('touchend', function(e){
+  var dx = e.changedTouches[0].clientX - chatStartX;
+  if(dx < -40) chatNext();
+  if(dx > 40) chatPrev();
+});
+for(var pi=1; pi<=CHAT_TOTAL; pi++){ var p=new Image(); p.src='chat'+pi+'.png'; }
 </script>
 </body>
 </html>
