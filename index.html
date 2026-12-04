@@ -71,7 +71,6 @@ section{padding:14px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .route-km{flex-shrink:0;font-size:10px;color:#d95b78;font-weight:700;white-space:nowrap}
 .hero-scroll{position:relative;z-index:2;margin-top:18px;font-size:11px;letter-spacing:3px;color:#B08968}
 .hero-scroll span{display:block;font-size:22px;margin-top:4px;animation:heartbeat 1.6s infinite}
-.pill{display:inline-flex;gap:10px;padding:8px 22px;border-radius:999px;background:rgba(255,255,255,.92);color:#2f2422;font-size:12px;letter-spacing:2.5px}
 .card{background:rgba(255,255,255,.96);color:#2f2422;border:1px solid #FFE0C7;border-radius:24px;padding:22px 20px;max-width:660px;margin:0 auto 6px;box-shadow:0 14px 36px rgba(255,138,101,.18)}
 .card .tag{color:#d95b78}.card .title{color:#5D4037}.card .sub{color:#8a6f6a}
 .cloud-wrap{position:relative;max-width:520px;margin:6px auto 12px;animation:floatCloud 3.5s ease-in-out infinite}
@@ -103,6 +102,40 @@ section{padding:14px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .album-cloud-inner b em{color:#d95b78;font-style:italic}
 .album-cloud-inner p{font-size:.83rem;color:#8a6f6a;margin-top:4px;line-height:1.45;position:relative;z-index:2}
 .album-cloud-inner p span{color:#d95b78;font-weight:600}
+
+/* ===== ЖАҢА: БӘРІ ОСЫЛАЙ БАСТАЛҒАН - КРЕАТИВТІ ЧАТ ===== */
+.chat-fancy{position:relative;max-width:720px;margin:0 auto;background:linear-gradient(180deg,#fff,#FFF0E0);border:1px solid #FFE0C7;border-radius:30px;padding:22px 16px 16px;box-shadow:0 20px 50px rgba(255,138,101,.25);overflow:hidden}
+.chat-fancy::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 10%,rgba(255,182,193,.35),transparent 40%),radial-gradient(circle at 90% 20%,rgba(255,220,180,.5),transparent 45%);pointer-events:none}
+.chat-title{position:relative;z-index:2;text-align:center}
+.chat-title .mini-tag{font-size:10px;letter-spacing:3px;color:#E76F51;font-weight:700}
+.chat-title h2{font-size:clamp(1.9rem,6vw,2.6rem);line-height:1.1;color:#5D4037;margin:6px 0}
+.chat-title h2 em{color:#d95b78;font-style:italic}
+.chat-title p{font-size:.88rem;color:#8a6f6a;line-height:1.5;max-width:460px;margin:0 auto}
+.chat-frame{position:relative;z-index:2;margin:16px auto 0;max-width:520px;background:#fff;padding:12px 12px 10px;border-radius:22px;box-shadow:0 16px 35px rgba(217,91,120,.25),0 0 0 1px #FFE0C7;transform:rotate(-.6deg)}
+.chat-frame::before{content:"";position:absolute;top:-11px;left:50%;transform:translateX(-50%) rotate(-3deg);width:90px;height:24px;background:rgba(255,220,200,.95);border-left:1px dashed #ffb6c9;border-right:1px dashed #ffb6c9;z-index:3}
+.chat-stage{position:relative;width:100%;height:540px;background:#0b141a;border-radius:16px;overflow:hidden;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.chat-stage img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.chat-caption{font-family:'Caveat',cursive;font-size:1.7rem;line-height:1.1;color:#5D4037;text-align:center;margin-top:10px}
+.chat-caption small{display:block;font-family:Montserrat,sans-serif;font-size:11px;letter-spacing:2px;color:#8a6f6a;margin-top:2px}
+.chat-float{position:absolute;z-index:3;pointer-events:none;animation:chatFloat 3.2s ease-in-out infinite;filter:drop-shadow(0 4px 8px rgba(217,91,120,.35))}
+@keyframes chatFloat{0%,100%{transform:translateY(0) rotate(-6deg) scale(1)}50%{transform:translateY(-10px) rotate(6deg) scale(1.12)}}
+.chat-float.h1{left:10px;top:88px;font-size:28px}
+.chat-float.h2{right:12px;top:120px;font-size:24px;animation-delay:.5s}
+.chat-float.h3{left:16px;bottom:130px;font-size:20px;animation-delay:1s}
+.chat-float.h4{right:14px;bottom:150px;font-size:26px;animation-delay:1.4s}
+.chat-float.l1{left:6px;top:220px;font-size:26px;animation-delay:.3s}
+.chat-float.l2{right:6px;top:260px;font-size:26px;animation-delay:.8s}
+.chat-float.s1{left:22px;top:150px;font-size:18px;animation-delay:.6s}
+.chat-float.s2{right:22px;top:200px;font-size:16px;animation-delay:1.1s}
+.chat-controls{position:relative;z-index:2;display:flex;gap:10px;max-width:520px;margin:14px auto 0}
+.chat-controls button{flex:1;border:0;padding:14px;border-radius:999px;font-weight:800;font-size:15px;cursor:pointer}
+.chat-prev{background:#FFE0C7;color:#5D4037}
+.chat-next{background:linear-gradient(135deg,#FF8A65,#d95b78);color:#fff;box-shadow:0 8px 20px rgba(255,138,101,.35)}
+.chat-dots{position:relative;z-index:2;display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.chat-dot{width:8px;height:8px;border-radius:50%;background:#FFE0C7;border:0;cursor:pointer;padding:0}
+.chat-dot.active{background:#d95b78;width:24px;border-radius:999px}
+.chat-counter{position:relative;z-index:2;text-align:center;margin-top:10px;font-size:12px;letter-spacing:2px;color:#8a6f6a;font-weight:700}
+
 .song-cloud{position:relative;max-width:560px;margin:4px auto 14px;animation:floatCloud2 3.8s ease-in-out infinite}
 .song-cloud-inner{position:relative;background:linear-gradient(135deg,#2a1a4a,#4A2C6B);border-radius:26px;padding:18px 22px 16px;box-shadow:0 14px 28px rgba(74,44,107,.35),0 0 0 1px #FFE0C7;text-align:center;overflow:visible;color:#fff}
 .song-cloud-inner::before{content:"";position:absolute;left:44px;top:-13px;width:34px;height:34px;background:#2a1a4a;border-radius:50%}
@@ -184,7 +217,7 @@ section{padding:14px 18px;max-width:920px;margin:0 auto;position:relative;z-inde
 .time-circle::after{content:"";position:absolute;inset:6px;border:1.5px dashed #ffb6c9;border-radius:50%}
 .time-circle .num{font-family:'Cormorant Garamond',serif;font-size:2.3rem;font-weight:700;color:#c62828;line-height:1;display:block}
 .time-circle .unit{font-size:9px;letter-spacing:2px;color:#8a6f6a;font-weight:600;margin-top:2px}
-@media(max-width:480px){.time-circle{width:78px;height:78px}.time-circle .num{font-size:1.8rem}.fly-left,.fly-right{width:36px}.capsule-count-big b{font-size:1.3rem}}
+@media(max-width:480px){.time-circle{width:78px;height:78px}.time-circle .num{font-size:1.8rem}.fly-left,.fly-right{width:36px}.capsule-count-big b{font-size:1.3rem}.chat-stage{height:460px}}
 .cal-wrap{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;max-width:660px;margin:0 auto 6px}
 .cal-card{flex:1;min-width:260px;max-width:320px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px rgba(255,138,101,.18);border:1px solid #FFE0C7;position:relative;color:#2f2422}
 .cal-card::before{content:"📌";position:absolute;top:-2px;left:50%;transform:translateX(-50%);font-size:22px;z-index:3}
@@ -355,41 +388,6 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 </div>
 </div>
 </section>
-
-<div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
-
-<!-- ===== БӘРІ ОСЫЛАЙ БАСТАЛҒАН - ЧАТ / .PNG ҮЛКЕН ӘРІП ===== -->
-<section id="chat-sec" style="padding-top:6px;padding-bottom:6px">
-  <div class="album-cloud">
-    <div class="album-cloud-inner">
-      <span class="cloud-mini" style="left:12px;top:8px">💬</span>
-      <span class="cloud-mini" style="right:14px;top:8px">♥</span>
-      <div class="mini-tag">БІЗДІҢ ӘҢГІМЕ</div>
-      <b>Бәрі осылай <em>басталған...</em></b>
-      <p>Бір қарапайым "сәлемнен" басталған әңгіме.<br>Бас — толық көресің <span>♥</span></p>
-    </div>
-  </div>
-  <div style="max-width:660px;margin:0 auto;background:#fff;border:1px solid #FFE0C7;border-radius:24px;padding:14px;box-shadow:0 14px 30px rgba(255,138,101,.18)">
-    <div id="chatStage" style="width:100%;height:520px;background:#000;border-radius:16px;display:flex;align-items:center;justify-content:center;overflow:hidden;cursor:pointer">
-      <img id="chatImg" src="chat1.PNG" style="max-width:100%;max-height:100%;object-fit:contain;display:block" alt="Чат">
-    </div>
-    <div style="display:flex;justify-content:space-between;align-items:center;margin:12px 4px 0">
-      <b id="chatCounter" style="color:#5D4037">1 / 17</b>
-      <span style="font-size:12px;color:#8a6f6a">Суретті бас — үлкейеді 🔍</span>
-    </div>
-    <div style="display:flex;gap:10px;margin-top:10px">
-      <button onclick="chatPrev()" style="flex:1;border:0;padding:13px;border-radius:999px;background:#FFE0C7;color:#5D4037;font-weight:700;cursor:pointer">← Алдыңғы</button>
-      <button onclick="chatNext()" style="flex:1;border:0;padding:13px;border-radius:999px;background:linear-gradient(135deg,#FF8A65,#d95b78);color:#fff;font-weight:700;cursor:pointer">Келесі →</button>
-    </div>
-    <div id="chatDots" style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:12px"></div>
-  </div>
-</section>
-<div id="chatLightbox" onclick="this.style.display='none'" style="position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:300;padding:16px">
-  <img id="chatBigImg" style="max-width:96vw;max-height:90vh;border-radius:12px;border:3px solid #fff">
-  <button onclick="document.getElementById('chatLightbox').style.display='none'" style="position:absolute;top:14px;right:16px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;font-size:20px;cursor:pointer">✕</button>
-</div>
-<!-- ===== / ЧАТ ===== -->
-
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
 <section id="time">
 <div class="cloud-wrap-2">
@@ -410,6 +408,48 @@ footer{padding:20px;font-size:11px;letter-spacing:3px;color:#B08968;text-align:c
 </div>
 </div>
 </section>
+
+<div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
+
+<!-- ===== КАРТАНЫҢ АСТЫНДА: БӘРІ ОСЫЛАЙ БАСТАЛҒАН - КРЕАТИВТІ ЧАТ ===== -->
+<section id="chat-sec" style="padding-top:6px;padding-bottom:6px">
+  <div class="chat-fancy">
+    <div class="chat-float h1">💖</div>
+    <div class="chat-float h2">💗</div>
+    <div class="chat-float h3">💕</div>
+    <div class="chat-float h4">♥</div>
+    <div class="chat-float l1">💌</div>
+    <div class="chat-float l2">✉️</div>
+    <div class="chat-float s1">✨</div>
+    <div class="chat-float s2">🌸</div>
+
+    <div class="chat-title">
+      <div class="mini-tag">БІЗДІҢ ӘҢГІМЕ • 26.08.2026</div>
+      <h2>Бәрі осылай<br><em>басталған...</em></h2>
+      <p>Бір қарапайым "сәлемнен" басталған әңгіме.<br>Ал қазір — ең жылы естелікке айналды ♥<br>Төмен қарай жылжыт, әр сурет — бір сәт.</p>
+    </div>
+
+    <div class="chat-frame">
+      <div class="chat-stage" id="chatStage">
+        <img id="chatImg" src="chat1.PNG" alt="Чат">
+      </div>
+      <div class="chat-caption" id="chatCaption">Алғашқы "сәлем" ♥<small>ЕСТЕЛІК №1 • БАС — ҮЛКЕЙЕДІ</small></div>
+    </div>
+
+    <div class="chat-controls">
+      <button class="chat-prev" onclick="chatPrev()">← Алдыңғы</button>
+      <button class="chat-next" onclick="chatNext()">Келесі →</button>
+    </div>
+    <div class="chat-dots" id="chatDots"></div>
+    <div class="chat-counter" id="chatCounter">1 / 17 ♥</div>
+  </div>
+</section>
+<div id="chatLightbox" onclick="this.style.display='none'" style="position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:300;padding:16px">
+  <img id="chatBigImg" style="max-width:96vw;max-height:90vh;border-radius:12px;border:3px solid #fff">
+  <button onclick="document.getElementById('chatLightbox').style.display='none'" style="position:absolute;top:14px;right:16px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;font-size:20px;cursor:pointer">✕</button>
+</div>
+<!-- ===== / ЧАТ ===== -->
+
 <div class="divider"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
 <section id="album-sec">
 <div class="album-cloud">
@@ -901,16 +941,20 @@ map.fitBounds([almaty,kyzylorda],{padding:[40,40]});
 }catch(e){ var mm=document.getElementById("map"); if(mm) mm.innerHTML="<p style='padding:140px 0'>Алматы ♥ Кызылорда<br>≈ 1 200 км</p>"; }
 </script>
 <script>
-// ===== ЧАТ СЛАЙД - .PNG ҮЛКЕН ӘРІП =====
+// ===== ЧАТ - КАРТАНЫҢ АСТЫНДА, .PNG ҮЛКЕН ӘРІП, КРЕАТИВТІ =====
 var CHAT_TOTAL = 17;
 var chatCur = 1;
 var chatImgEl = document.getElementById('chatImg');
 var chatCounterEl = document.getElementById('chatCounter');
 var chatDotsEl = document.getElementById('chatDots');
+var chatCaptionEl = document.getElementById('chatCaption');
+var chatTitles = [
+  'Алғашқы "сәлем" ♥','Таныстық...','Әңгіме қыза бастады','Күн сайын ойлаймын','Сен күлгенде...','Сағындым 🥺','Жүрек соғады ♥','Түнде де ойдасың','Бірге күлеміз','Ең жылы сөздер','Сен — бақытым','Қасыңда болғым келеді','Армандар...','Сені сүйем ♥','Мәңгі бірге','Біздің тарих','Бәрі осылай басталған... ♥'
+];
 for(var ci=1; ci<=CHAT_TOTAL; ci++){
   (function(n){
     var d = document.createElement('button');
-    d.style.cssText = 'width:8px;height:8px;border-radius:50%;border:0;background:#FFE0C7;cursor:pointer;padding:0';
+    d.className = 'chat-dot' + (n===1 ? ' active' : '');
     d.onclick = function(){ chatGo(n); };
     chatDotsEl.appendChild(d);
   })(ci);
@@ -918,13 +962,10 @@ for(var ci=1; ci<=CHAT_TOTAL; ci++){
 function chatGo(n){
   chatCur = n;
   chatImgEl.src = 'chat' + n + '.PNG';
-  chatCounterEl.textContent = n + ' / ' + CHAT_TOTAL;
+  chatCounterEl.textContent = n + ' / ' + CHAT_TOTAL + ' ♥';
+  if(chatCaptionEl) chatCaptionEl.innerHTML = chatTitles[n-1] + '<small>ЕСТЕЛІК №' + n + ' • БАС — ҮЛКЕЙЕДІ</small>';
   var dots = chatDotsEl.children;
-  for(var i=0;i<dots.length;i++){
-    dots[i].style.background = (i+1===n) ? '#d95b78' : '#FFE0C7';
-    dots[i].style.width = (i+1===n) ? '22px' : '8px';
-    dots[i].style.borderRadius = '999px';
-  }
+  for(var i=0;i<dots.length;i++){ dots[i].classList.toggle('active', i+1===n); }
 }
 function chatNext(){ chatGo(chatCur < CHAT_TOTAL ? chatCur+1 : 1); }
 function chatPrev(){ chatGo(chatCur > 1 ? chatCur-1 : CHAT_TOTAL); }
